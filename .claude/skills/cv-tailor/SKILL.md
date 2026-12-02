@@ -6,7 +6,7 @@ description: Write the English CV for one target role from profile/career.yaml, 
 # Tailor a CV
 
 Needs `profile/career.yaml` (else run `/cv-interview`).
-Example: `examples/joe-doe/cv/forward-deployed-engineer/`.
+Example: `examples/john-doe/cv/forward-deployed-engineer/`.
 
 ## 1. Role
 Create `cv/<role-slug>/`. If the user pasted a posting, save it as `posting.md`.
@@ -41,7 +41,7 @@ nor capitalized in the posting: check these yourself.
 
 ## 4. Build and fit
 `python -m cvkit validate`, then `python -m cvkit build --role <role> --lang en`.
-Over 2 pages: delegate to the `page-fitter` agent. Never edit the template, fonts, margins
+The build already switches to compact margins when needed. Still over 2 pages: delegate to the `page-fitter` agent. Never edit the template, fonts, margins
 or spacing. After 3 failed rounds, ask the user what to cut. If translations exist, redo
 them with `/cv-translate`.
 

@@ -6,7 +6,7 @@ description: Interview the user about their career and write profile/career.yaml
 # CV interview
 
 Goal: a truthful `profile/career.yaml`. Copy the shape from
-`examples/joe-doe/profile/career.yaml`; the schema is `Profile` in `src/cvkit/models.py`.
+`examples/john-doe/profile/career.yaml`; the schema is `Profile` in `src/cvkit/models.py`.
 
 ## Privacy first
 Run `gh repo view --json visibility`. If the repository is public, or visibility cannot be

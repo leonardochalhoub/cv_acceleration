@@ -53,7 +53,7 @@ checks() {
   ruff format --check .
   mypy src
   pytest -q
-  python -m cvkit check --root examples/joe-doe
+  python -m cvkit check --root examples/john-doe
 }
 
 repo_exists() { gh repo view "$1" >/dev/null 2>&1; }
@@ -66,8 +66,8 @@ cmd_scratch() {
   say "Build a scratch copy shaped like a user's repository (fictional data only)"
   dir="$(mktemp -d)"; TMP_FILES+=("$dir")
   git archive HEAD | tar -x -C "$dir"
-  cp -r examples/joe-doe/profile "$dir/profile"
-  cp -r examples/joe-doe/cv "$dir/cv"
+  cp -r examples/john-doe/profile "$dir/profile"
+  cp -r examples/john-doe/cv "$dir/cv"
   ( cd "$dir"
     git init -q -b main && git add -A
     git -c user.name="CI test" -c user.email="ci-test@example.com" commit -q -m "Scratch copy (fictional data)"
@@ -142,15 +142,13 @@ JSON
   if gh release view "$TAG" --repo "$REPO" >/dev/null 2>&1; then
     echo "release $TAG already exists"
   else
-    run gh release create "$TAG" --repo "$REPO" --verify-tag --title "$TAG" --notes "First version. See CHANGELOG.md. The attached PDFs are the fictional Joe Doe example."
+    run gh release create "$TAG" --repo "$REPO" --verify-tag --title "$TAG" --notes "First version. See CHANGELOG.md. The attached PDFs are the fictional John Doe example."
   fi
 
   say "Attach the example PDFs so visitors can see a result"
   out="$(mktemp -d)"; TMP_FILES+=("$out")
-  for role in forward-deployed-engineer senior-data-engineer; do
-    for lang in en pt-br; do
-      run python -m cvkit build --root examples/joe-doe --role "$role" --lang "$lang" --out "$out"
-    done
+  for cv in forward-deployed-engineer:en senior-data-engineer:en senior-data-engineer:pt-br; do
+    run python -m cvkit build --root examples/john-doe --role "${cv%:*}" --lang "${cv#*:}" --out "$out"
   done
   if [ "${DRY_RUN:-0}" != "1" ]; then
     run gh release upload "$TAG" "$out"/*.pdf --repo "$REPO" --clobber

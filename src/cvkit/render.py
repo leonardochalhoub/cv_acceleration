@@ -10,6 +10,7 @@ from pathlib import Path
 import jinja2
 
 from cvkit.models import (
+    DEFAULT_MARGINS,
     TOOL_ROOT,
     Cv,
     CvError,
@@ -86,7 +87,7 @@ class Document:
     headline: str
     contact: list[list[Part]]
     sections: list[Section]
-    margins: Margins | None = None
+    margins: Margins = field(default_factory=lambda: DEFAULT_MARGINS)
 
     def strings(self) -> list[str]:
         """Every visible string, in the order the template prints it."""
@@ -319,7 +320,8 @@ def build_document(bundle: RoleBundle, language: str) -> Document:
             sections.append(Section(labels.headings[key], value))
         sections += [note_section(n) for n in cv.notes if n.after == key]
     sections += [note_section(n) for n in cv.notes if n.after is None]
-    return Document(person.name, cv.headline, contact, sections, bundle.role.margins)
+    margins = bundle.role.margins or DEFAULT_MARGINS
+    return Document(person.name, cv.headline, contact, sections, margins)
 
 
 def render_tex(document: Document) -> str:

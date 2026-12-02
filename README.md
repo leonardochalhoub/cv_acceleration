@@ -90,9 +90,9 @@ Type these inside Claude, one after the other.
 - 📄 Each language is a **separate PDF**. The name of the file says which one:
 
   ```text
-  2026-12-02_CV_Joe_Doe_Senior-Data-Engineer_EN.pdf
-  2026-12-02_CV_Joe_Doe_Senior-Data-Engineer_PTBR.pdf
-  2026-12-02_CV_Joe_Doe_Senior-Data-Engineer_ES.pdf
+  2026-12-02_CV_John_Doe_Senior-Data-Engineer_EN.pdf
+  2026-12-02_CV_John_Doe_Senior-Data-Engineer_PTBR.pdf
+  2026-12-02_CV_John_Doe_Senior-Data-Engineer_ES.pdf
   ```
 
 - 📦 All languages of a job go out **together**. If one language is not ready, the job waits.
@@ -124,6 +124,14 @@ gh release download cv-latest --dir output --clobber
 - 🗑️ If you delete or rename a job, its old files stay. Delete them with `gh release delete-asset cv-latest <file>`.
 - 🔒 Your copy is private. A recruiter cannot open your link. **Download the PDF and send it yourself.**
 - 🪟 On WSL, `wslview output/<file>.pdf` opens the PDF.
+
+## 📐 How your CV looks
+
+Section titles in capital letters with a line under them, a line between companies, and a `Tech:` line under each job. Margins are 1.3 cm. If your CV would not fit in 2 pages, the program makes the margins smaller by itself (0.6 cm at the top and bottom, 1.2 cm at the sides). The letters never get smaller. To see a full one, build the made-up John Doe:
+
+```bash
+python -m cvkit build --root examples/john-doe --role forward-deployed-engineer
+```
 
 ## 🎯 What the score means
 
@@ -199,7 +207,7 @@ python -m cvkit score --role <job> --lang en      # after the reviewer filled th
 python -m cvkit check                             # everything GitHub checks
 ```
 
-Add `--root examples/joe-doe` to try them on the made-up example person. `python -m cvkit publish` is for GitHub only. Use `/cv-release` instead.
+Add `--root examples/john-doe` to try them on the made-up example person. `python -m cvkit publish` is for GitHub only. Use `/cv-release` instead.
 
 What is where:
 
@@ -209,7 +217,7 @@ cv/<job>/                the job, its ad, CVs, scores (you create it)
 templates/               the page layout, the words per language, languages.yaml
 rubric/rubric.yaml       the score rules
 src/cvkit/               the program that checks, builds and scores
-examples/joe-doe/        a made-up example person (free to use)
+examples/john-doe/        a made-up example person (free to use)
 tests/                   the tests
 .claude/                 the commands and helpers for Claude
 scripts/setup.sh         the one-command installer

@@ -13,7 +13,7 @@ carry no points.
 | P2 | No ligature characters (gate) | - | code | PJ |
 | P3 | No images, tables, columns or text boxes (gate) | - | code | M1, W |
 | P4 | At most 2 pages (gate) | - | code | PJ |
-| P5 | Font at least 10 pt, margins at least 0.5 in (gate) | - | code | M1, M2 |
+| P5 | Font at least 10 pt (gate) | - | code | M1, M2 |
 | P6 | Experiences newest first | 8 | code | M2, H, W |
 | C1 | Role keyword coverage, full points at 80% | 22 | code | M1, M2, H |
 | C2 | No keyword more than 6 times in the headline, summary and bullets | 4 | code | M1 |
@@ -42,9 +42,11 @@ Per-bullet criteria give points in proportion to the bullets that pass.
   which does not prove how a specific ATS behaves.
 - W asks for day-month-year dates; M2 asks for month and year. This project follows M2.
 
-## Margins you choose
-`role.yaml` may set `margins: {side, vertical}` in cm. Values under 1.27 are allowed as your
-own decision; the report warns about them.
+## Margins
+Margins are 1.3 cm. A CV that would go over 2 pages with them is rebuilt automatically with
+compact margins: 1.2 cm at the sides, 0.6 cm at top and bottom. `role.yaml` may set
+`margins: {side, vertical}` in cm instead; that turns the automatic step off. Margins under
+0.5 in (1.27 cm), which MIT advises against, are reported as a warning and not scored.
 
 ## What the checks cannot catch
 - A tool that is in neither the profile, `keywords` nor `gaps` and is not detected in the

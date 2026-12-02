@@ -26,6 +26,17 @@ def test_roles_select_different_content(root):
     assert ids(FDE) != ids(SDE)
 
 
+@pytest.mark.parametrize(
+    ("headline", "blocked"),
+    [("Engenheiro de IA", True), ("Forward Deployed Engineer | Engenharia Agêntica com IA", False)],
+)
+def test_forward_deployed_engineer_is_never_translated(root, headline, blocked):
+    edit(root / "cv" / FDE / "en.yaml", lambda d: d.update(headline="Forward Deployed Engineer"))
+    edit(root / "cv" / FDE / "pt-br.yaml", lambda d: d.update(headline=headline))
+    found = "headline: keep 'Forward Deployed Engineer' in English" in problems(root, "pt-br")
+    assert found is blocked
+
+
 def first_bullet(data):
     return data["experiences"][0]["bullets"][0]
 

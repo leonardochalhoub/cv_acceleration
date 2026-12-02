@@ -44,3 +44,7 @@ Edit only the labels file and the CV from steps 3 and 4. When another translator
 touch only your language's files. Do not edit `role.yaml` or `en.yaml`. Return the keyword
 translations you recommend (native term and the form used in job postings), and say if the
 build exceeds 2 pages.
+
+"Forward Deployed Engineer" is never translated or renamed (not "AI Engineer" or any local
+equivalent): keep it in English in every language. `cvkit validate` blocks a translation that
+drops it.

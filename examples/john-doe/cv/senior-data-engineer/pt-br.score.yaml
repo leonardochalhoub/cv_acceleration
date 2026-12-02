@@ -1,0 +1,179 @@
+judgments:
+- item: headline
+  text: Engenheiro de Dados Sênior | Spark, SQL e Databricks
+  fingerprint: 8ac81c44e92ffa623fa66a732b9c5455e87465c602866fbbda22ad0714c9ecb3
+  supported: true
+- item: summary
+  text: Engenheiro de dados que constrói pipelines Spark e SQL no Databricks com Delta Lake, projeta modelos
+    de dados dimensionais, constrói verificações de qualidade de dados e orienta engenheiros. Mestrado
+    (MSc) em Finanças.
+  fingerprint: c401f0d7876e12463a2979c56d460858886e12565980b4063bee13c0ff2b3e2c
+  supported: true
+- item: sde-mainframe
+  text: Migrei bancos de dados COBOL de mainframes locais para o Databricks com PySpark e workflows agendados,
+    com totais validados nos centavos pelas áreas de negócio e por administradores de banco de dados.
+  fingerprint: fa66741587a3b795da53378359159dbbcdf4974647a2eaa8e3938d919c03c888
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: sde-quality
+  text: Construí e documentei uma biblioteca Python interna de verificações de qualidade de dados que
+    os times de engenharia instalam nos clusters em um único passo.
+  fingerprint: 5541f5c6dcad48c4343c17b33ead01f48e7dde6445094fa5943eef90a29dc2c8
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: sde-team
+  text: Liderei um time de 6 engenheiros em um banco regulado, orientando-o em programação funcional,
+    pytest e desenvolvimento assistido por IA até que passasse a trabalhar sem direção diária.
+  fingerprint: fa26c92af2508fd8f574a085ff1c9f3a939582b32875ccf261e9c48629a456b1
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: sde-deploys
+  text: Estruturei o branching Git e os deploys via Azure DevOps em 3 ambientes e automatizei relatórios
+    financeiros manuais com rotinas em lote, reduzindo o risco operacional na conciliação.
+  fingerprint: d0766da3dd377492307271844cc70c68e26768a077617cbe084905b08414e973
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: sde-billions
+  text: Projetei pipelines Spark em arquitetura Medallion com carga incremental por data e dimensões de
+    mudança lenta em tabelas com 2 bilhões de linhas, publicando tabelas Gold governadas com linhagem
+    e controle de acesso.
+  fingerprint: ca875827f87a928ca842aa5afdb0f35739a17cb6fe3ba50ab6da8f893eee4c65
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: sde-workflows
+  text: Migrei 4 fluxos manuais em desktop que falhavam quase diariamente para rotinas PySpark automatizadas,
+    validadas em 1.500 casos, para que a análise de vendas comece antes.
+  fingerprint: 0190faac68d86ea42d13b62fd5e3edc6e8a1972d8cb2d4cefda2170cd25de72f
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: sde-assets
+  text: Desenvolvi novos ativos de dados da ingestão bruta até tabelas Gold em Delta Lake, transformando
+    processos manuais em rotinas Airflow agendadas e monitoradas.
+  fingerprint: cdef022f0856c52ea251a30892c66285e33ee764dfb78c48ae0df2cb501de378
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: sde-ingest
+  text: Construí a ingestão de CSV e Parquet com Azure Data Factory, PySpark e SQL, com deploy por CI/CD,
+    para que novas fontes cheguem aos analistas em 2 dias em vez de 3 semanas.
+  fingerprint: cd268224b80cb94189801981e74baa24ebad789c1cb6fbf9f2df69d29d188fac
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: sde-scratch
+  text: Construí do zero um Lakehouse que integra 5 fontes de dados em arquitetura Medallion, dando aos
+    analistas uma fonte única e governada.
+  fingerprint: 0ea7b7bcf0d7f7115f1f19da4faddc466fab2cc939813d23ef999d4bb75e59c4
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: sde-models
+  text: Projetei modelos de fatos e dimensões para Power BI e automatizei a catalogação de metadados,
+    a orquestração e a criptografia de segredos, para que os relatórios se apoiem em tabelas documentadas.
+  fingerprint: 6ff3d753e9ab96d94a268f1603e51016f3498d5016bdd3737482508e05826786
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: sde-training
+  text: Ministrei treinamentos de Lakehouse e governança de dados e orientei engenheiros juniores a ajustar
+    suas próprias rotinas Spark.
+  fingerprint: df9d804604d6c22156b942290e9914489dac5476105cfd9eeb874a9c3cdce08d
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: sde-readable
+  text: Transformei scripts SQL emaranhados em modelos de dados dimensionais que os analistas conseguem
+    ler.
+  fingerprint: 5e46054b189a637553b8baf32d52b25384923ffda30961558e85dc10a1301507
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: sde-layers
+  text: Desenvolvi o processamento das camadas Silver e Gold com validação de schema e regras de negócio,
+    gerando agregados de autoatendimento para usuários de Power BI.
+  fingerprint: 8213bb11e900cb515052bdd00f96d45ef8cd2678ed92d5145c7752c7407fcc0a
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: title:credit
+  text: Engenheiro de Dados de IA Especialista
+  fingerprint: edb8d88ce89bc80d0d280107961b8add491098bf35b439f1db582bab91b4be91
+  supported: true
+- item: title:bank
+  text: Tech Lead de Engenharia de Dados de IA
+  fingerprint: 5c8efddfdb739cbd456fb0ef67a951e24a643201a16287b0d876a9971f042b0e
+  supported: true
+- item: title:foods
+  text: Engenheiro de Dados Especialista
+  fingerprint: 94f4f0b15b0677c1d21e62132f662f6c32da5b0c0c29c245985af4fe0231563d
+  supported: true
+- item: title:drinks
+  text: Engenheiro de Dados Líder
+  fingerprint: ad32e4ee3a34d8c89f55c16e07f0e755a559e526287569c3dec5a10a8412d210
+  supported: true
+- item: title:pharma
+  text: Engenheiro de Dados Líder
+  fingerprint: 0e363cc6f9707a3c7cd231050bfcc6ee743e6e3f295b329d1e33267477973d38
+  supported: true
+- item: title:energy
+  text: Engenheiro de Dados Sênior
+  fingerprint: b64c65d51be4b48c823ca5d9355c8060048816cd68a1a37169e0218236201190
+  supported: true
+- item: title:msc
+  text: Mestrado em Finanças
+  fingerprint: 314036c549b7fc28a6f3fad8136cc4b51bcda65ecf6e81e7e6655691d20398ca
+  supported: true
+- item: title:bsc
+  text: Bacharelado em Administração
+  fingerprint: 99f6e9db5e686d604be3d4fe74bcee0aa1edba43aafe7d17eb66b618fafcc228
+  supported: true
+- item: title:english
+  text: Inglês
+  fingerprint: 273f7e5931f9ee4b18e23ea0f6d4ca53039d7ab588b845ed4a10bd64ca2b13af
+  supported: true
+- item: title:portuguese
+  text: Português
+  fingerprint: f8679edeeb4a07c606586ad14e51105aef2645194e33f7d3b94fe9d6d8df595a
+  supported: true
+- item: skills
+  text: 'Linguagens: Python, PySpark, SQL; Plataforma de Dados: Spark, Delta Lake, Databricks, Unity Catalog,
+    Airflow, Azure Data Factory; Práticas: Modelagem de dados, Qualidade de dados, CI/CD, Azure DevOps,
+    pytest, Monitoramento, Mentoria'
+  fingerprint: 976b7fb020704e0ca302d1067edf85316586c7c79e2bad2a6fe3d0f314605ac8
+  supported: true
+- item: languages
+  text: 'Inglês: Fluente; Português: Intermediário'
+  fingerprint: 54fa11a56197628abf7eccae84a71cffac3a17d71cf7a8ec3d96e606a98b29e8
+  supported: true

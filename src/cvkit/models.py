@@ -180,10 +180,15 @@ class Keyword(Strict):
 
 
 class Margins(Strict):
-    """Page margins in cm. Below 1.27 (0.5 in) is the user's own choice and is warned about."""
+    """Page margins in cm. Below 1.27 (0.5 in) is warned about."""
 
     side: float = Field(ge=0.5, le=3)
     vertical: float = Field(ge=0.5, le=3)
+
+
+DEFAULT_MARGINS = Margins(side=1.3, vertical=1.3)
+# Used automatically when the default margins would go over the page limit.
+COMPACT_MARGINS = Margins(side=1.2, vertical=0.6)
 
 
 class Role(Strict):

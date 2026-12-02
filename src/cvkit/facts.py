@@ -56,6 +56,8 @@ _UNITS = {
     "mos": "month",
 }
 _YEAR_WORDS = {"year"}
+# Job titles that are never translated.
+_FIXED_TITLES = ("Forward Deployed Engineer",)
 _ENGLISH_MAGNITUDES = {
     "k": 10**3,
     "thousand": 10**3,
@@ -422,6 +424,16 @@ def check_parity(bundle: RoleBundle, language: str) -> list[str]:
         ("headline", english.headline, cv.headline),
         ("summary", english.summary, cv.summary),
         ("courses-summary", english.courses_summary or "", cv.courses_summary or ""),
+    ]
+    originals = {e.id: e.title for e in bundle.profile.experiences}
+    titles = [
+        (f"title:{e.id}", originals.get(e.id, ""), e.title) for e in cv.experiences if e.title
+    ]
+    problems += [
+        f"{item}: keep '{name}' in English"
+        for item, before, after in [*pairs, *titles]
+        for name in _FIXED_TITLES
+        if contains_term(before, name) and not contains_term(after, name)
     ]
     labels = load_labels(language)
     problems += [

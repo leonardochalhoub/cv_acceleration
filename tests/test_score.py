@@ -179,7 +179,6 @@ def test_first_person_check(root, tmp_path, suffix, passes):
     "template",
     [
         r"\documentclass[9pt]{article} margin=2cm",
-        r"\documentclass[10pt]{article} margin=1cm",
         r"\documentclass[10pt]{article} margin=2cm \small",
     ],
 )

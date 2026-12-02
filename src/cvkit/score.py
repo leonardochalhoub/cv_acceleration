@@ -3,7 +3,7 @@
 import math
 import re
 import tempfile
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from pathlib import Path
 
 import yaml
@@ -17,6 +17,7 @@ from cvkit.facts import (
     has_result_number,
 )
 from cvkit.models import (
+    COMPACT_MARGINS,
     TOOL_ROOT,
     CvError,
     Judgment,
@@ -261,12 +262,9 @@ def first_person_used(prose: str, pronouns: list[str]) -> list[str]:
 
 def template_font_problems(template: str) -> list[str]:
     size = re.search(r"\\documentclass\[(\d+)pt", template)
-    margin = re.search(r"margin=([\d.]+)cm", template)
     problems = []
     if not size or int(size.group(1)) < 10 or re.search(_SMALL_FONTS, template):
         problems.append("template uses a font below 10 pt")
-    if not margin or float(margin.group(1)) < 1.27:
-        problems.append("template margins are below 0.5 in")
     return problems
 
 
@@ -368,9 +366,10 @@ def evaluate(
     ]
 
     warnings = []
-    margins = bundle.role.margins
-    if margins and min(margins.side, margins.vertical) < 1.27:
-        warnings.append("role.yaml sets margins below 0.5 in (your choice; not scored)")
+    margins = document.margins
+    if min(margins.side, margins.vertical) < 1.27:
+        why = "set in role.yaml" if bundle.role.margins else "made compact to fit"
+        warnings.append(f"margins below 0.5 in, {why} (not scored)")
     advanced = any(DEGREE.search(e.degree) for e in bundle.profile.education)
     if pdf.pages > 1 and experience_years(bundle.profile) < 10 and not advanced:
         warnings.append(
@@ -392,7 +391,11 @@ def evaluate(
 def build_pdf(bundle: RoleBundle, language: str, directory: Path) -> tuple[Path, Document]:
     _require_valid(bundle, language)
     document = build_document(bundle, language)
-    pdf = compile_pdf(render_tex(document), directory, f"{bundle.name}.{language}")
+    stem = f"{bundle.name}.{language}"
+    pdf = compile_pdf(render_tex(document), directory, stem)
+    if bundle.role.margins is None and inspect(pdf).pages > load_rubric().max_pages:
+        document = replace(document, margins=COMPACT_MARGINS)
+        pdf = compile_pdf(render_tex(document), directory, stem)
     return pdf, document
 
 

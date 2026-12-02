@@ -10,7 +10,7 @@ criteria:
   P2: {points: 0, gate: true, name: No ligature characters, sources: [PJ]}
   P3: {points: 0, gate: true, name: "No images, tables, columns or text boxes", sources: [M1, W]}
   P4: {points: 0, gate: true, name: Within the page limit, sources: [PJ]}
-  P5: {points: 0, gate: true, name: Font and margins large enough, sources: [M1, M2]}
+  P5: {points: 0, gate: true, name: Font large enough, sources: [M1, M2]}
   P6: {points: 8, gate: false, name: Reverse chronological order, sources: [M2, H, W]}
   C1: {points: 22, gate: false, name: Role keyword coverage, sources: [M1, M2, H]}
   C2: {points: 4, gate: false, name: No keyword stuffing, sources: [M1]}

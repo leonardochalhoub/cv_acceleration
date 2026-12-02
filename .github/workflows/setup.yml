@@ -27,5 +27,5 @@ jobs:
         shell: bash -l {0}
       - run: scripts/setup.sh --check
         shell: bash -l {0}
-      - run: conda run -n cvkit python -m cvkit check --root examples/joe-doe
+      - run: conda run -n cvkit python -m cvkit check --root examples/john-doe
         shell: bash -l {0}

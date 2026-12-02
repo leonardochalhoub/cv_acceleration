@@ -15,10 +15,10 @@ OPS = "operations-manager"
     "contact",
     [
         [
-            "joe.doe@example.com",
+            "john.doe@example.com",
             "Springfield",
-            "LinkedIn: https://www.linkedin.com/in/joe-doe-example-123456",
-            "GitHub: https://github.com/joe-doe-example",
+            "LinkedIn: https://www.linkedin.com/in/john-doe-example-123456",
+            "GitHub: https://github.com/john-doe-example",
         ],
         [
             "maria.silva@example.com",

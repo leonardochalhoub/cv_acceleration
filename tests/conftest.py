@@ -7,7 +7,7 @@ import yaml
 from cvkit.score import items_to_judge
 
 REPO = Path(__file__).resolve().parents[1]
-EXAMPLE = REPO / "examples" / "joe-doe"
+EXAMPLE = REPO / "tests" / "fixtures" / "john-doe"
 FDE = "forward-deployed-engineer"
 SDE = "senior-data-engineer"
 
@@ -30,7 +30,7 @@ def pinned_labels(monkeypatch):
 @pytest.fixture
 def root(tmp_path: Path) -> Path:
     if not EXAMPLE.is_dir():
-        pytest.skip("examples/ was removed")
+        pytest.skip("the example fixture was removed")
     return Path(shutil.copytree(EXAMPLE, tmp_path / "root"))
 
 

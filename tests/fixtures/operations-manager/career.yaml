@@ -1,5 +1,5 @@
 # Fictional fixture for a non-data role.
-person: {name: Joe Doe, email: joe.doe@example.com, location: Springfield}
+person: {name: John Doe, email: john.doe@example.com, location: Springfield}
 experiences:
   - id: warehouse
     employer: Northwind Example Logistics

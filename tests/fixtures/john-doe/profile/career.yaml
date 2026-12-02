@@ -1,11 +1,11 @@
 # Fictional example. Every person, company and result here is invented.
 person:
-  name: Joe Doe
+  name: John Doe
   grammatical_gender: masculine
-  email: joe.doe@example.com
+  email: john.doe@example.com
   location: Springfield
   links:
-    - {url: "https://example.com/joe-doe"}
+    - {url: "https://example.com/john-doe"}
 experiences:
   - id: northwind
     employer: Northwind Example Co

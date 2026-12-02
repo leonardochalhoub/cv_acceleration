@@ -6,7 +6,8 @@ description: Translate a role's English CV into other Latin-script languages wit
 # Translate a CV
 
 1. Require `cv/<role>/en.yaml`. If missing, stop and run `/cv-tailor` first.
-2. Latin-script languages only. Name languages like `pt-br` or `es`.
+2. Latin-script languages only. Name languages like `pt-br` or `es`. "Forward Deployed
+   Engineer" stays in English in every language.
 3. `person.grammatical_gender` is mandatory only for languages that mark gender on people
    (the labels file says so with `marks_gender: true`; you know which languages do). If it is missing from `profile/career.yaml`, ask the user the question in `cv-interview`
    (man, woman or non-binary; for non-binary also how they want to be written) and save it

@@ -58,4 +58,4 @@ def test_year_only_dates_and_chosen_margins_render():
     margins = Margins(side=1.2, vertical=0.6)
     tex = render_tex(Document("n", "h", [], [], margins))
     assert "hmargin=1.2cm,vmargin=0.6cm" in tex
-    assert "margin=1.3cm" in render_tex(Document("n", "h", [], []))
+    assert "hmargin=1.3cm,vmargin=1.3cm" in render_tex(Document("n", "h", [], []))

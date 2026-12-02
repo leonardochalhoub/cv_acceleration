@@ -276,8 +276,8 @@ def test_a_course_name_with_digits_does_not_hide_invented_numbers(root):
 
 
 def test_release_replaces_old_files_for_codes_with_digits():
-    old = "2026-11-01_CV_Joe_Doe_Role_ES419.pdf"
-    new = "2026-12-02_CV_Joe_Doe_Role_ES419.pdf"
+    old = "2026-11-01_CV_John_Doe_Role_ES419.pdf"
+    new = "2026-12-02_CV_John_Doe_Role_ES419.pdf"
     assert release.replaced_assets([old, new], "Role", [new]) == [old]
 
 

@@ -54,7 +54,7 @@ def test_gendered_wording_needs_marks_gender():
 def test_english_only_users_never_need_it(root):
     edit(root / "profile" / "career.yaml", lambda d: d["person"].pop("grammatical_gender"))
     (root / "cv" / FDE / "pt-br.yaml").unlink()
-    assert build_document(load_bundle(root, FDE), "en").name == "Joe Doe"
+    assert build_document(load_bundle(root, FDE), "en").name == "John Doe"
 
 
 def test_skill_names_use_the_labels_file(root):

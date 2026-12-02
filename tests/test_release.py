@@ -5,7 +5,7 @@ from cvkit import release
 from cvkit.cli import main
 from cvkit.models import CvError
 
-OLD = "2026-01-01_CV_Joe_Doe_{}_EN.pdf"
+OLD = "2026-01-01_CV_John_Doe_{}_EN.pdf"
 
 
 def test_asset_name():
