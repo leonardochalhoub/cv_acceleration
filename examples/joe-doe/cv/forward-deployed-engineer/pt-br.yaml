@@ -1,0 +1,24 @@
+language: pt-br
+headline: Engenheiro de Dados de IA | Engenharia Agêntica com IA
+summary: Engenheiro de Dados de IA que construiu em Python um agente de triagem de suporte com engenharia agêntica com IA, RAG e LLM evaluation, adicionou guardrails e revisão human-in-the-loop e conduziu workshops de descoberta com partes interessadas.
+skills: [Agentic AI, RAG, LLM evaluation, Guardrails, Human-in-the-loop, Python, SQL, Spark, Databricks, Delta Lake, CI/CD, GitHub Actions, Prototyping, Stakeholder management]
+experiences:
+  - id: northwind
+    title: Engenheiro de Dados de IA
+    bullets:
+      - {id: fde-triage, facts: [nw-agents], text: "Construí em Python um agente de triagem de suporte com supervisor, RAG e LLM evaluation, reduzindo o tempo mediano de triagem de 30 para 8 minutos."}
+      - {id: fde-discovery, facts: [nw-discovery], text: "Conduzi workshops de descoberta com partes interessadas de 4 áreas de negócio e transformei suas necessidades em protótipos; 3 protótipos chegaram à produção."}
+      - {id: fde-review, facts: [nw-review], text: "Adicionei revisão human-in-the-loop e guardrails ao agente, com entrega por CI/CD em GitHub Actions, reduzindo respostas rejeitadas em 40%."}
+      - {id: fde-pipelines, facts: [nw-pipelines], text: "Construí pipelines Spark e SQL no Databricks com Delta Lake para a base de conhecimento do agente, passando a atualização de diária para horária."}
+  - id: contoso
+    title: Engenheiro de Dados
+    bullets:
+      - {id: fde-migration, facts: [ct-migration], text: "Migrei 12 rotinas noturnas em lote para Spark no Databricks, reduzindo a execução de 5 horas para 1 hora."}
+projects:
+  - id: open-eval
+    bullets:
+      - {id: fde-eval, facts: [oe-library], text: "Publiquei uma biblioteca Python de LLM evaluation com exemplos em pytest, usada por 2 times internos."}
+education: [{id: bsc, title: Bacharelado em Ciência da Computação}]
+certifications: [{id: genai-cert}, {id: cloud-de}]
+courses: [{id: llm-course}]
+languages: [{id: english, title: Inglês}, {id: portuguese, title: Português}]

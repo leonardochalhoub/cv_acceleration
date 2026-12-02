@@ -1,0 +1,25 @@
+name: Bug report
+description: Something fails or blocks honest CV text
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Do not paste your real CV, profile or job posting.** Reduce the problem to
+        fictional text. Report security problems privately (see SECURITY.md).
+  - type: textarea
+    id: what
+    attributes: {label: What happened, description: "The command, the full message, and what you expected"}
+    validations: {required: true}
+  - type: textarea
+    id: repro
+    attributes: {label: Minimal fictional example, description: "A few lines of fictional profile or CV text that reproduce it"}
+  - type: input
+    id: env
+    attributes: {label: "OS and cvkit version", placeholder: "Ubuntu 24.04 (WSL), 0.1.0"}
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: This report contains no real personal data
+          required: true

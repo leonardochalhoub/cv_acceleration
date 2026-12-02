@@ -1,0 +1,88 @@
+# Fictional example. Every person, company and result here is invented.
+person:
+  name: Joe Doe
+  grammatical_gender: masculine
+  email: joe.doe@example.com
+  location: Springfield
+  links:
+    - {url: "https://example.com/joe-doe"}
+experiences:
+  - id: northwind
+    employer: Northwind Example Co
+    title: AI Data Engineer
+    location: Remote
+    start: 2024-02
+    facts:
+      - id: nw-agents
+        text: Built a support triage agent in Python with a supervisor, retrieval augmented generation (RAG) and LLM evaluation
+        result: cut median triage time from 30 to 8 minutes
+        technologies: [Python, RAG, LLM evaluation, Agentic AI]
+      - id: nw-discovery
+        text: Ran discovery workshops with stakeholders from 4 business teams and turned their needs into prototypes
+        result: 3 prototypes reached production
+        technologies: [Prototyping, Stakeholder management]
+      - id: nw-pipelines
+        text: Built Spark and SQL pipelines on Databricks with Delta Lake for the agent knowledge base
+        result: data refresh went from daily to hourly
+        technologies: [Spark, SQL, Databricks, Delta Lake]
+      - id: nw-review
+        text: Added human-in-the-loop review and guardrails to the agent, deployed through CI/CD with GitHub Actions
+        result: rejected answers fell by 40%
+        technologies: [Human-in-the-loop, Guardrails, CI/CD, GitHub Actions]
+  - id: contoso
+    employer: Contoso Example Ltd
+    title: Data Engineer
+    location: Springfield
+    start: 2021-03
+    end: 2024-01
+    facts:
+      - id: ct-migration
+        text: Migrated 12 nightly batch jobs from a legacy database to Spark on Databricks
+        result: runtime fell from 5 hours to 1 hour
+        technologies: [Spark, Databricks]
+      - id: ct-model
+        text: Designed dimensional data models in SQL for finance reporting with data quality checks
+        result: reconciliation errors fell by 60%
+        technologies: [SQL, Data modeling, Data quality]
+      - id: ct-orchestration
+        text: Orchestrated pipelines with Airflow and added monitoring and alerting
+        result: failed runs found in under 10 minutes
+        technologies: [Airflow, Monitoring]
+      - id: ct-mentor
+        text: Mentored 3 junior engineers on code review and testing with pytest
+        result: test coverage rose from 20% to 75%
+        technologies: [Code review, pytest, Mentoring]
+  - id: fabrikam
+    employer: Fabrikam Example Inc
+    title: Data Analyst
+    location: Springfield
+    start: 2019-01
+    end: 2021-02
+    facts:
+      - id: fb-reports
+        text: Automated weekly sales reports in Python and SQL
+        result: saved 6 hours of manual work per week
+        technologies: [Python, SQL]
+projects:
+  - id: open-eval
+    name: Open Eval Kit (fictional)
+    url: https://example.com/open-eval-kit
+    facts:
+      - id: oe-library
+        text: Published a small Python library for LLM evaluation with pytest examples
+        result: used in 2 internal teams
+        technologies: [Python, LLM evaluation, pytest]
+technologies: [Python, SQL, Spark, Databricks, Delta Lake, Airflow, RAG, LLM evaluation, Agentic AI, CI/CD, GitHub Actions, Data modeling, Data quality, pytest, Monitoring, Guardrails, Human-in-the-loop, Prototyping, Stakeholder management, Code review, Mentoring]
+education:
+  - {id: bsc, institution: Example State University, degree: BSc in Computer Science, start: 2015-02, end: 2018-12}
+courses:
+  - {id: llm-course, name: Building LLM Applications, provider: Example Academy, year: 2024, hours: 40}
+  - {id: spark-course, name: Spark Performance Tuning, provider: Example Academy, year: 2022, hours: 24}
+certifications:
+  - {id: cloud-de, name: Example Cloud Professional Data Engineer, issuer: Example Cloud, year: 2023}
+  - {id: genai-cert, name: Example Generative AI Associate, issuer: Example Cloud, year: 2025}
+languages:
+  - {id: english, name: English, level: Fluent}
+  - {id: portuguese, name: Portuguese, level: Intermediate}
+action_verbs: [Built, Migrated, Designed, Led, Automated, Mentored]
+target_roles: [Forward Deployed Engineer, Senior Data Engineer]

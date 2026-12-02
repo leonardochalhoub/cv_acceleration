@@ -1,0 +1,21 @@
+language: en
+headline: Data Engineer | Spark, SQL and Databricks
+summary: Data engineer who builds Spark and SQL pipelines on Databricks, and previously designed data models with data quality checks and automated reports in Python and SQL.
+skills: [Spark, SQL, Python, Databricks, Delta Lake, Airflow, Data modeling, Data quality, CI/CD, GitHub Actions, pytest, Monitoring, Mentoring, Code review]
+experiences:
+  - id: northwind
+    bullets:
+      - {id: sde-pipelines, facts: [nw-pipelines], text: "Built Spark and SQL pipelines on Databricks with Delta Lake, moving data refresh from daily to hourly."}
+  - id: contoso
+    bullets:
+      - {id: sde-migration, facts: [ct-migration], text: "Migrated 12 nightly batch jobs from a legacy database to Spark on Databricks, cutting runtime from 5 hours to 1 hour."}
+      - {id: sde-model, facts: [ct-model], text: "Designed dimensional data models in SQL with data quality checks, reducing finance reconciliation errors by 60%."}
+      - {id: sde-airflow, facts: [ct-orchestration], text: "Orchestrated pipelines with Airflow and added monitoring and alerting, finding failed runs in under 10 minutes."}
+      - {id: sde-mentor, facts: [ct-mentor], text: "Mentored 3 junior engineers on code review and pytest testing, raising test coverage from 20% to 75%."}
+  - id: fabrikam
+    bullets:
+      - {id: sde-reports, facts: [fb-reports], text: "Automated weekly sales reports in Python and SQL, saving 6 hours of manual work per week."}
+education: [{id: bsc}]
+certifications: [{id: cloud-de}]
+courses: [{id: spark-course}]
+languages: [{id: english}, {id: portuguese}]

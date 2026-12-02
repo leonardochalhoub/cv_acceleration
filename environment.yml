@@ -1,0 +1,10 @@
+name: cvkit
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - tectonic=0.15.0
+  - poppler=26.02.0
+  - gh
+  - pip

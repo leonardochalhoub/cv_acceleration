@@ -1,0 +1,99 @@
+judgments:
+- item: headline
+  text: Engenheiro de Dados | Spark, SQL e Databricks
+  fingerprint: a5fbb94cc87588b443888da6a7ccebb7cb5315523c96916a0c563179700f47f2
+  supported: true
+- item: summary
+  text: Engenheiro de Dados que constrói pipelines Spark e SQL no Databricks e que anteriormente projetou
+    modelos de dados com checagens de qualidade de dados e automatizou relatórios em Python e SQL.
+  fingerprint: 33a76cc93c8c7828b22c1ccffe6c453fc54f6f33c9df3e6b921ae63a2142399d
+  supported: true
+- item: sde-pipelines
+  text: Construí pipelines Spark e SQL no Databricks com Delta Lake, passando a atualização de dados de
+    diária para horária.
+  fingerprint: 1fb28451cee610e31259087cca0caf94389bf5bfd77fb25f4510222cce3451b5
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: sde-migration
+  text: Migrei 12 rotinas noturnas em lote de um banco legado para Spark no Databricks, reduzindo a execução
+    de 5 horas para 1 hora.
+  fingerprint: d5038ae5bf3ab9a878985a9260e0067168c34fa2f918e39e86723eab74a0be29
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: sde-model
+  text: Projetei modelos de dados dimensionais em SQL com checagens de qualidade, reduzindo erros de conciliação
+    financeira em 60%.
+  fingerprint: abb9cadbb34805093b68bbc6dd33e721f28741b1e857408364dd18b6a46e4b28
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: sde-airflow
+  text: Orquestrei pipelines com Airflow e adicionei monitoramento e alertas, identificando falhas em
+    menos de 10 minutos.
+  fingerprint: 6af0833d2a68906e47e72f474a66e5743bdeaa0bfd9e780164104e6dcf8513d0
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: sde-mentor
+  text: Orientei 3 pessoas engenheiras júnior em code review e testes com pytest, elevando a cobertura
+    de testes de 20% para 75%.
+  fingerprint: 58388808a87273e6fab9ebbb2cfd0e5b7346a57e339d823d9fa70d2dcca61a92
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: sde-reports
+  text: Automatizei relatórios semanais de vendas em Python e SQL, economizando 6 horas de trabalho manual
+    por semana.
+  fingerprint: 648ea44ff08c1448d4704dbc7b230998cb4607df258560fe882711fdaf0e5db6
+  supported: true
+  reason: Weekly sales report automation is analyst work, not data-engineering pipelines, so its fit for
+    a Senior Data Engineer role is doubtful.
+  action_verb: true
+  result: true
+  relevant: false
+  concise: true
+- item: title:northwind
+  text: Engenheiro de Dados de IA
+  fingerprint: 41ac7924da13d0486ebc33a659f4718746833c28b85d6c449831edcf451ce459
+  supported: true
+- item: title:contoso
+  text: Engenheiro de Dados
+  fingerprint: 12c1e2878f026771081a7648716d957b89143d72324e059087b7ff28f7e9f5e2
+  supported: true
+- item: title:fabrikam
+  text: Analista de Dados
+  fingerprint: 27d058371f95c2dbfac5afb05b779d9ba935c4dcebb6158e935336ff70452088
+  supported: true
+- item: title:bsc
+  text: Bacharelado em Ciência da Computação
+  fingerprint: 11831d9acb1fdb539ae6a81074c3e1b1e9fa271b760bfce08e36925fea5dc7f1
+  supported: true
+- item: title:english
+  text: Inglês
+  fingerprint: 273f7e5931f9ee4b18e23ea0f6d4ca53039d7ab588b845ed4a10bd64ca2b13af
+  supported: true
+- item: title:portuguese
+  text: Português
+  fingerprint: f8679edeeb4a07c606586ad14e51105aef2645194e33f7d3b94fe9d6d8df595a
+  supported: true
+- item: skills
+  text: Spark, SQL, Python, Databricks, Delta Lake, Airflow, Modelagem de dados, Qualidade de dados, CI/CD,
+    GitHub Actions, pytest, Monitoramento, Mentoria, Revisão de código
+  fingerprint: 508943e240a43eff3b46eebe2a49f79ce6604f4a4ae6c19ab48c932a35ea52cb
+  supported: true
+- item: languages
+  text: 'Inglês: Fluente; Português: Intermediário'
+  fingerprint: 54fa11a56197628abf7eccae84a71cffac3a17d71cf7a8ec3d96e606a98b29e8
+  supported: true

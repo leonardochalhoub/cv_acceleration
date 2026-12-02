@@ -1,0 +1,93 @@
+judgments:
+- item: headline
+  text: Engenheiro de Dados de IA | Engenharia Agêntica com IA
+  fingerprint: 5de402ea950fb1953bbb619f6026f5594eecfdff0383c6d7a7d2544ada39e0e0
+  supported: true
+- item: summary
+  text: Engenheiro de Dados de IA que construiu em Python um agente de triagem de suporte com engenharia
+    agêntica com IA, RAG e LLM evaluation, adicionou guardrails e revisão human-in-the-loop e conduziu
+    workshops de descoberta com partes interessadas.
+  fingerprint: 697b2092af54dbe9e7ace4d15ea6b9018dc5a074dd579fedc7f8f38423694d32
+  supported: true
+- item: fde-triage
+  text: Construí em Python um agente de triagem de suporte com supervisor, RAG e LLM evaluation, reduzindo
+    o tempo mediano de triagem de 30 para 8 minutos.
+  fingerprint: fdb902ec0db03bb7431aebb1a86d372875d0ca731f0523e9a29e407c51780d44
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: fde-discovery
+  text: Conduzi workshops de descoberta com partes interessadas de 4 áreas de negócio e transformei suas
+    necessidades em protótipos; 3 protótipos chegaram à produção.
+  fingerprint: 7a242ad5a2552d297a7e0b11c3b5d5d2e6d200014ff1b5414e52605438ecd17e
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: fde-review
+  text: Adicionei revisão human-in-the-loop e guardrails ao agente, com entrega por CI/CD em GitHub Actions,
+    reduzindo respostas rejeitadas em 40%.
+  fingerprint: 45915684b233fed77187f176db6c4193f03540ac5748fadcc9caffd815d7db79
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: fde-pipelines
+  text: Construí pipelines Spark e SQL no Databricks com Delta Lake para a base de conhecimento do agente,
+    passando a atualização de diária para horária.
+  fingerprint: 44bcb462688645d930e7843d3db498a8aa4031f276c612cb8275a666d4c05d8f
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: fde-migration
+  text: Migrei 12 rotinas noturnas em lote para Spark no Databricks, reduzindo a execução de 5 horas para
+    1 hora.
+  fingerprint: 8b0bc134a6833c3302bef97dd569ba9ffbdb0c9f9be5be2c9e4eb85a807bbe66
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: fde-eval
+  text: Publiquei uma biblioteca Python de LLM evaluation com exemplos em pytest, usada por 2 times internos.
+  fingerprint: 7cb562df4d2e387ac867ef4831010185b65f9027151fcca8198085229f8257e4
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: title:northwind
+  text: Engenheiro de Dados de IA
+  fingerprint: c2762639f3658711e76f1d7685153ba6738a1608a9503c062e3bdeae3bb99fbd
+  supported: true
+- item: title:contoso
+  text: Engenheiro de Dados
+  fingerprint: af21c08ca9796b0176d415c9cfbe856bbe13b213e056677a0d8cd2e99ced7388
+  supported: true
+- item: title:bsc
+  text: Bacharelado em Ciência da Computação
+  fingerprint: c6a920547ef1c627686db53525eddd143e323ad71560e6a73bbca9d91a0c6369
+  supported: true
+- item: title:english
+  text: Inglês
+  fingerprint: 597b329a9d436449caac1c12b7e46df09d2c5eea43f3309e92bc5d049506bc14
+  supported: true
+- item: title:portuguese
+  text: Português
+  fingerprint: 77dc89087eac216e661e0ce8a118e677882358569f6d5653a441b7a55972a1a7
+  supported: true
+- item: skills
+  text: Engenharia Agêntica com IA, RAG, LLM evaluation, Guardrails, Human-in-the-loop, Python, SQL, Spark,
+    Databricks, Delta Lake, CI/CD, GitHub Actions, Prototipagem, Gestão de partes interessadas
+  fingerprint: 68ffb865f2f1238a0174cbebf2a0f676347f12b0833cb77d06cbee5151f6cbd5
+  supported: true
+- item: languages
+  text: 'Inglês: Fluente; Português: Intermediário'
+  fingerprint: 89bfb34b076665070abd49f1093e10bb82a335c90bedfaced3677d013b1a7bda
+  supported: true

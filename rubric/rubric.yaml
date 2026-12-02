@@ -1,0 +1,23 @@
+# Gates are pass/fail and carry no points; the other points sum to 100.
+# Weights and thresholds are project judgment. Sources are listed in docs/rubric.md.
+threshold: 90
+max_pages: 2
+keyword_full_coverage: 0.8
+keyword_max_repeats: 6
+quantified_full_share: 0.6
+criteria:
+  P1: {points: 0, gate: true, name: All content text extracts in order, sources: [M1]}
+  P2: {points: 0, gate: true, name: No ligature characters, sources: [PJ]}
+  P3: {points: 0, gate: true, name: "No images, tables, columns or text boxes", sources: [M1, W]}
+  P4: {points: 0, gate: true, name: Within the page limit, sources: [PJ]}
+  P5: {points: 0, gate: true, name: Font and margins large enough, sources: [M1, M2]}
+  P6: {points: 8, gate: false, name: Reverse chronological order, sources: [M2, H, W]}
+  C1: {points: 22, gate: false, name: Role keyword coverage, sources: [M1, M2, H]}
+  C2: {points: 4, gate: false, name: No keyword stuffing, sources: [M1]}
+  C3: {points: 10, gate: false, name: Bullets start with an action verb, sources: [M1, M2, H]}
+  C4: {points: 12, gate: false, name: Experiences show a numeric result, sources: [M2, H]}
+  C5: {points: 5, gate: false, name: No first-person pronouns, sources: [M2, H]}
+  C6: {points: 5, gate: false, name: No vague words, sources: [M1]}
+  C7: {points: 13, gate: false, name: Bullets state a result or purpose, sources: [M2, H]}
+  C8: {points: 12, gate: false, name: Selected items are relevant to the role, sources: [H, M2]}
+  C9: {points: 9, gate: false, name: "Bullets are specific, active and concise", sources: [H]}

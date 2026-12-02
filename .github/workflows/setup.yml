@@ -1,0 +1,31 @@
+name: Setup script
+# Runs scripts/setup.sh exactly as a new user would, on Linux and Apple Silicon.
+on:
+  push:
+    branches: [main]
+    paths: [environment.yml, constraints.txt, scripts/setup.sh, pyproject.toml]
+  pull_request:
+    paths: [environment.yml, constraints.txt, scripts/setup.sh, pyproject.toml]
+  workflow_dispatch: {}
+permissions:
+  contents: read
+jobs:
+  setup:
+    if: github.repository == 'leonardochalhoub/cv_acceleration' || github.event_name == 'workflow_dispatch'
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {persist-credentials: false}
+      - uses: conda-incubator/setup-miniconda@be893c923ea9cf1cf7cd510fbdde27c7e18cbdcb # v4.1.0
+        with: {miniforge-version: 26.9.4-2}
+      - run: scripts/setup.sh
+        shell: bash -l {0}
+      - run: scripts/setup.sh --check
+        shell: bash -l {0}
+      - run: conda run -n cvkit python -m cvkit check --root examples/joe-doe
+        shell: bash -l {0}

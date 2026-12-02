@@ -1,0 +1,108 @@
+# Reference: does the language mark gender on people in a CV?
+# Written from general linguistic knowledge, not from an official source; correct it if a
+# native speaker says otherwise.
+#
+# gender:
+#   marked    titles, adjectives or past-tense verbs referring to the person change with their
+#             gender. person.grammatical_gender is then mandatory.
+#   unmarked  no such agreement. person.grammatical_gender is ignored.
+#   partial   it depends (a few titles, formal or older forms, optional feminine suffixes). The
+#             translator decides and writes marks_gender: true or false in the labels file.
+# An unlisted language, or a "partial" one, needs marks_gender in its labels file.
+# supported: false means the template font does not cover the script; a build would fail.
+# The build names any glyph the font cannot show, so check those after the first build.
+languages:
+  # Romance
+  pt: {name: Portuguese, script: Latin, supported: true, gender: marked, where: "job titles, adjectives, past participles (engenheiro/engenheira, formado/formada)", neutral: "no standard form; options are a periphrasis (pessoa engenheira) or an -e ending (engenheire), so ask the person"}
+  pt-br: {name: Portuguese (Brazil), script: Latin, supported: true, gender: marked, where: "job titles, adjectives, past participles (engenheiro/engenheira, formado/formada)", neutral: "no standard form; options are a periphrasis (pessoa engenheira) or an -e ending (engenheire), so ask the person"}
+  es: {name: Spanish, script: Latin, supported: true, gender: marked, where: "job titles, adjectives, past participles (ingeniero/ingeniera, graduado/graduada)", neutral: "options are a periphrasis (persona ingeniera), -e endings (ingeniere) or doubled forms; ask the person"}
+  ca: {name: Catalan, script: Latin, supported: true, gender: marked, where: "job titles, adjectives, participles", neutral: "options are a periphrasis or an -e ending; ask the person"}
+  gl: {name: Galician, script: Latin, supported: true, gender: marked, where: "job titles, adjectives, participles", neutral: "ask the person"}
+  fr: {name: French, script: Latin, supported: true, gender: marked, where: "job titles, adjectives, past participles (ingénieur/ingénieure, diplômé/diplômée)", neutral: "inclusive writing (ingénieur·e) or a periphrasis; ask the person"}
+  it: {name: Italian, script: Latin, supported: true, gender: marked, where: "job titles, adjectives, past participles (ingegnere/ingegnera is rare; laureato/laureata)", neutral: "schwa (ingegnerə) or a periphrasis; ask the person"}
+  ro: {name: Romanian, script: Latin, supported: true, gender: marked, where: "job titles, adjectives, participles (inginer/inginer, absolvent/absolventă)", neutral: "ask the person"}
+  oc: {name: Occitan, script: Latin, supported: true, gender: marked, where: "job titles, adjectives, participles", neutral: "ask the person"}
+  co: {name: Corsican, script: Latin, supported: true, gender: marked, where: "job titles, adjectives, participles", neutral: "ask the person"}
+  ast: {name: Asturian, script: Latin, supported: true, gender: marked, where: "job titles, adjectives, participles", neutral: "ask the person"}
+  sc: {name: Sardinian, script: Latin, supported: true, gender: marked, where: "job titles, adjectives, participles", neutral: "ask the person"}
+  rm: {name: Romansh, script: Latin, supported: true, gender: marked, where: "job titles, adjectives, participles", neutral: "ask the person"}
+  la: {name: Latin, script: Latin, supported: true, gender: marked, where: "adjectives and participles", neutral: "none"}
+
+  # Germanic
+  en: {name: English, script: Latin, supported: true, gender: unmarked, where: "none for people in a CV", neutral: "not needed"}
+  de: {name: German, script: Latin, supported: true, gender: marked, where: "job titles (Ingenieur/Ingenieurin), adjectives and nouns for the person", neutral: "gender-inclusive forms (Ingenieur:in, Ingenieur*in) or a neutral phrase; ask the person"}
+  nl: {name: Dutch, script: Latin, supported: true, gender: partial, where: "most titles are unmarked; a few have feminine forms (lerares, actrice)", neutral: "use the unmarked form"}
+  af: {name: Afrikaans, script: Latin, supported: true, gender: unmarked, where: "none", neutral: "not needed"}
+  fy: {name: Frisian, script: Latin, supported: true, gender: partial, where: "a few titles have feminine forms", neutral: "use the unmarked form"}
+  lb: {name: Luxembourgish, script: Latin, supported: true, gender: marked, where: "job titles and some adjectives, as in German", neutral: "ask the person"}
+  sv: {name: Swedish, script: Latin, supported: true, gender: unmarked, where: "none for people in a CV", neutral: "not needed"}
+  da: {name: Danish, script: Latin, supported: true, gender: unmarked, where: "none for people in a CV", neutral: "not needed"}
+  nb: {name: Norwegian Bokmål, script: Latin, supported: true, gender: unmarked, where: "none for people in a CV", neutral: "not needed"}
+  nn: {name: Norwegian Nynorsk, script: Latin, supported: true, gender: unmarked, where: "none for people in a CV", neutral: "not needed"}
+  is: {name: Icelandic, script: Latin, supported: true, gender: marked, where: "adjectives and participles that refer to the person (menntaður/menntuð)", neutral: "the neuter form is used for mixed or unknown gender; ask the person"}
+  fo: {name: Faroese, script: Latin, supported: true, gender: marked, where: "adjectives and participles", neutral: "ask the person"}
+
+  # Slavic (Latin script)
+  pl: {name: Polish, script: Latin, supported: true, gender: marked, where: "past-tense verbs (zbudowałem/zbudowałam), adjectives, many titles (inżynier/inżynierka)", neutral: "no standard form; ask the person"}
+  cs: {name: Czech, script: Latin, supported: true, gender: marked, where: "past-tense verbs, adjectives, titles (inženýr/inženýrka)", neutral: "no standard form; ask the person"}
+  sk: {name: Slovak, script: Latin, supported: true, gender: marked, where: "past-tense verbs, adjectives, titles", neutral: "no standard form; ask the person"}
+  sl: {name: Slovenian, script: Latin, supported: true, gender: marked, where: "past-tense verbs, adjectives, titles", neutral: "no standard form; ask the person"}
+  hr: {name: Croatian, script: Latin, supported: true, gender: marked, where: "past-tense verbs, adjectives, titles (inženjer/inženjerka)", neutral: "no standard form; ask the person"}
+  bs: {name: Bosnian, script: Latin, supported: true, gender: marked, where: "past-tense verbs, adjectives, titles", neutral: "no standard form; ask the person"}
+  sr-latn: {name: Serbian (Latin), script: Latin, supported: true, gender: marked, where: "past-tense verbs, adjectives, titles", neutral: "no standard form; ask the person"}
+  hsb: {name: Upper Sorbian, script: Latin, supported: true, gender: marked, where: "past-tense verbs, adjectives, titles", neutral: "ask the person"}
+  csb: {name: Kashubian, script: Latin, supported: true, gender: marked, where: "past-tense verbs, adjectives, titles", neutral: "ask the person"}
+
+  # Baltic, Celtic, Albanian, others in Europe
+  lt: {name: Lithuanian, script: Latin, supported: true, gender: marked, where: "adjectives, participles, titles", neutral: "ask the person"}
+  lv: {name: Latvian, script: Latin, supported: true, gender: marked, where: "adjectives, participles, titles", neutral: "ask the person"}
+  sq: {name: Albanian, script: Latin, supported: true, gender: marked, where: "adjectives, participles, some titles", neutral: "ask the person"}
+  ga: {name: Irish, script: Latin, supported: true, gender: partial, where: "noun gender exists, but few person-referring words change in a CV", neutral: "the translator decides"}
+  gd: {name: Scottish Gaelic, script: Latin, supported: true, gender: partial, where: "noun gender exists, but few person-referring words change in a CV", neutral: "the translator decides"}
+  cy: {name: Welsh, script: Latin, supported: true, gender: partial, where: "noun gender exists, but few person-referring words change in a CV", neutral: "the translator decides"}
+  br: {name: Breton, script: Latin, supported: true, gender: partial, where: "noun gender exists, few person-referring words change", neutral: "the translator decides"}
+  mt: {name: Maltese, script: Latin, supported: true, gender: marked, where: "adjectives and participles that refer to the person", neutral: "ask the person"}
+  eu: {name: Basque, script: Latin, supported: true, gender: unmarked, where: "none for people in a CV", neutral: "not needed"}
+  eo: {name: Esperanto, script: Latin, supported: true, gender: partial, where: "titles are unmarked; the suffix -ino is optional for women", neutral: "use the unmarked form"}
+
+  # Uralic, Turkic, Austronesian and others (no grammatical gender)
+  fi: {name: Finnish, script: Latin, supported: true, gender: unmarked, where: "none (no grammatical gender)", neutral: "not needed"}
+  et: {name: Estonian, script: Latin, supported: true, gender: unmarked, where: "none (no grammatical gender)", neutral: "not needed"}
+  hu: {name: Hungarian, script: Latin, supported: true, gender: unmarked, where: "none (no grammatical gender)", neutral: "not needed"}
+  tr: {name: Turkish, script: Latin, supported: true, gender: unmarked, where: "none (no grammatical gender)", neutral: "not needed"}
+  az: {name: Azerbaijani, script: Latin, supported: true, gender: unmarked, where: "none (no grammatical gender)", neutral: "not needed"}
+  uz: {name: Uzbek (Latin), script: Latin, supported: true, gender: unmarked, where: "none (no grammatical gender)", neutral: "not needed"}
+  tk: {name: Turkmen, script: Latin, supported: true, gender: unmarked, where: "none (no grammatical gender)", neutral: "not needed"}
+  id: {name: Indonesian, script: Latin, supported: true, gender: unmarked, where: "none (no grammatical gender)", neutral: "not needed"}
+  ms: {name: Malay, script: Latin, supported: true, gender: unmarked, where: "none (no grammatical gender)", neutral: "not needed"}
+  fil: {name: Filipino, script: Latin, supported: true, gender: unmarked, where: "none (no grammatical gender)", neutral: "not needed"}
+  jv: {name: Javanese, script: Latin, supported: true, gender: unmarked, where: "none (no grammatical gender)", neutral: "not needed"}
+  su: {name: Sundanese, script: Latin, supported: true, gender: unmarked, where: "none (no grammatical gender)", neutral: "not needed"}
+  vi: {name: Vietnamese, script: Latin, supported: true, gender: unmarked, where: "none for people in a CV", neutral: "not needed; check that the font shows every tone mark"}
+  sw: {name: Swahili, script: Latin, supported: true, gender: unmarked, where: "none (noun classes are not gender)", neutral: "not needed"}
+  ha: {name: Hausa, script: Latin, supported: true, gender: marked, where: "titles, adjectives and pronouns agree with the person's gender", neutral: "ask the person"}
+  yo: {name: Yoruba, script: Latin, supported: true, gender: unmarked, where: "none (no grammatical gender)", neutral: "not needed; check tone marks in the font"}
+  ig: {name: Igbo, script: Latin, supported: true, gender: unmarked, where: "none (no grammatical gender)", neutral: "not needed"}
+  zu: {name: Zulu, script: Latin, supported: true, gender: unmarked, where: "none (noun classes are not gender)", neutral: "not needed"}
+  xh: {name: Xhosa, script: Latin, supported: true, gender: unmarked, where: "none (noun classes are not gender)", neutral: "not needed"}
+  so: {name: Somali, script: Latin, supported: true, gender: partial, where: "noun gender exists; a few person-referring words change", neutral: "the translator decides"}
+  ht: {name: Haitian Creole, script: Latin, supported: true, gender: unmarked, where: "none (no grammatical gender)", neutral: "not needed"}
+  mi: {name: Maori, script: Latin, supported: true, gender: unmarked, where: "none (no grammatical gender)", neutral: "not needed; check macrons in the font"}
+  haw: {name: Hawaiian, script: Latin, supported: true, gender: unmarked, where: "none (no grammatical gender)", neutral: "not needed; the okina may be missing from the font"}
+  sm: {name: Samoan, script: Latin, supported: true, gender: unmarked, where: "none (no grammatical gender)", neutral: "not needed"}
+  qu: {name: Quechua, script: Latin, supported: true, gender: unmarked, where: "none (no grammatical gender)", neutral: "not needed"}
+  gn: {name: Guarani, script: Latin, supported: true, gender: unmarked, where: "none (no grammatical gender)", neutral: "not needed"}
+
+  # Not Latin script: listed so that nobody guesses; the template font does not cover them
+  ru: {name: Russian, script: Cyrillic, supported: false, gender: marked, where: "past-tense verbs, adjectives, titles", neutral: "none"}
+  uk: {name: Ukrainian, script: Cyrillic, supported: false, gender: marked, where: "past-tense verbs, adjectives, titles", neutral: "none"}
+  bg: {name: Bulgarian, script: Cyrillic, supported: false, gender: marked, where: "past-tense verbs, adjectives, titles", neutral: "none"}
+  sr: {name: Serbian (Cyrillic), script: Cyrillic, supported: false, gender: marked, where: "past-tense verbs, adjectives, titles", neutral: "none"}
+  el: {name: Greek, script: Greek, supported: false, gender: marked, where: "titles, adjectives, participles", neutral: "none"}
+  he: {name: Hebrew, script: Hebrew, supported: false, gender: marked, where: "verbs, adjectives, titles", neutral: "none"}
+  ar: {name: Arabic, script: Arabic, supported: false, gender: marked, where: "verbs, adjectives, titles", neutral: "none"}
+  hi: {name: Hindi, script: Devanagari, supported: false, gender: marked, where: "verbs, adjectives, titles", neutral: "none"}
+  ja: {name: Japanese, script: Japanese, supported: false, gender: unmarked, where: "none", neutral: "not needed"}
+  zh: {name: Chinese, script: Han, supported: false, gender: unmarked, where: "none", neutral: "not needed"}
+  ko: {name: Korean, script: Hangul, supported: false, gender: unmarked, where: "none", neutral: "not needed"}
+  th: {name: Thai, script: Thai, supported: false, gender: partial, where: "polite particles differ by speaker gender", neutral: "the translator decides"}

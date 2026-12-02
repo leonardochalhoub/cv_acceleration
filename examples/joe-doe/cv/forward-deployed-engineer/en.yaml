@@ -1,0 +1,22 @@
+language: en
+headline: AI Data Engineer | Agentic AI
+summary: AI data engineer who built an agentic AI support triage agent in Python with RAG and LLM evaluation, added guardrails and human-in-the-loop review, and ran discovery workshops with stakeholders.
+skills: [Agentic AI, RAG, LLM evaluation, Guardrails, Human-in-the-loop, Python, SQL, Spark, Databricks, Delta Lake, CI/CD, GitHub Actions, Prototyping, Stakeholder management]
+experiences:
+  - id: northwind
+    bullets:
+      - {id: fde-triage, facts: [nw-agents], text: "Built a Python support triage agent with a supervisor, RAG and LLM evaluation, cutting median triage time from 30 to 8 minutes."}
+      - {id: fde-discovery, facts: [nw-discovery], text: "Ran discovery workshops with stakeholders from 4 business teams and turned their needs into prototypes; 3 prototypes reached production."}
+      - {id: fde-review, facts: [nw-review], text: "Added human-in-the-loop review and guardrails to the agent, shipped through CI/CD with GitHub Actions, reducing rejected answers by 40%."}
+      - {id: fde-pipelines, facts: [nw-pipelines], text: "Built Spark and SQL pipelines on Databricks with Delta Lake for the agent knowledge base, moving data refresh from daily to hourly."}
+  - id: contoso
+    bullets:
+      - {id: fde-migration, facts: [ct-migration], text: "Migrated 12 nightly batch jobs to Spark on Databricks, cutting runtime from 5 hours to 1 hour."}
+projects:
+  - id: open-eval
+    bullets:
+      - {id: fde-eval, facts: [oe-library], text: "Published a Python library for LLM evaluation with pytest examples, used by 2 internal teams."}
+education: [{id: bsc}]
+certifications: [{id: genai-cert}, {id: cloud-de}]
+courses: [{id: llm-course}]
+languages: [{id: english}, {id: portuguese}]

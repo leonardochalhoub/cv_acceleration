@@ -1,0 +1,13 @@
+headings:
+  summary: Summary
+  skills: Skills
+  experiences: Professional Experience
+  projects: Projects
+  education: Education
+  certifications: Certifications
+  courses: Courses
+  languages: Languages
+months: [Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec]
+present: Present
+first_person: [I, me, my, mine, myself, we, our, ours]
+vague: [various, multiple, several, etc]

@@ -1,0 +1,41 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,
+  ItalicFont=lmroman10-italic.otf, Ligatures=NoCommon]
+\usepackage[margin=1.3cm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\pagestyle{empty}
+\hyphenpenalty=10000 \exhyphenpenalty=10000 \emergencystretch=3em
+\setlength{\parindent}{0pt}
+\raggedright
+\setlength{\parskip}{2pt}
+\setlist[itemize]{leftmargin=*,topsep=0pt,itemsep=0pt,parsep=1pt}
+\begin{document}
+\begin{center}
+{\Huge\bfseries \MakeUppercase{((( doc.name )))}}\\[3pt]
+{\large ((( doc.headline )))}\\[4pt]
+((* for line in doc.contact *))
+((* for part in line *))((* if part.url *))\href{((( part.url | link_target )))}{((( part.text )))}((* else *))((( part.text )))((* endif *))((* if not loop.last *)) \quad\textbullet\quad ((* endif *))((* endfor *))((* if not loop.last *))\\((* endif *))
+
+((* endfor *))
+\end{center}
+((* for section in doc.sections *))
+\vspace{4pt}{\bfseries ((( section.heading )))}\par\vspace{1pt}\hrule\vspace{3pt}
+((* for block in section.blocks *))
+((* if block.title *))
+\textbf{((( block.title )))}((* if block.detail *)) ((( block.detail )))((* endif *))\par
+((* endif *))
+((* if block.text *))
+((( block.text )))\par
+((* endif *))
+((* if block.bullets *))
+\begin{itemize}
+((* for bullet in block.bullets *))
+\item{} ((( bullet )))
+((* endfor *))
+\end{itemize}
+((* endif *))
+((* endfor *))
+((* endfor *))
+\end{document}

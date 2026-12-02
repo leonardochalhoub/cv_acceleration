@@ -1,0 +1,29 @@
+# Fictional fixture for a non-data role.
+person: {name: Joe Doe, email: joe.doe@example.com, location: Springfield}
+experiences:
+  - id: warehouse
+    employer: Northwind Example Logistics
+    title: Operations Supervisor
+    start: 2020-05
+    facts:
+      - id: wh-team
+        text: Supervised 25 warehouse staff across two shifts with weekly safety training
+        result: recordable incidents fell by 50%
+        technologies: [Team leadership, Safety training]
+      - id: wh-inventory
+        text: Introduced cycle counting for inventory control
+        result: stock accuracy rose from 91% to 99%
+        technologies: [Inventory control, Cycle counting]
+      - id: wh-process
+        text: Applied Lean process improvement to the picking route
+        result: order picking time fell by 18%
+        technologies: [Lean, Process improvement]
+      - id: wh-vendor
+        text: Managed vendor relations and a budget for packaging supplies
+        result: packaging cost fell by 12%
+        technologies: [Vendor management, Budgeting, Scheduling]
+technologies: [Team leadership, Safety training, Inventory control, Cycle counting, Lean, Process improvement, Vendor management, Budgeting, Scheduling]
+topics_none: [education, courses, certifications]
+languages: [{id: english, name: English, level: Fluent}]
+action_verbs: [Supervised, Introduced, Applied, Managed]
+target_roles: [Operations Manager]

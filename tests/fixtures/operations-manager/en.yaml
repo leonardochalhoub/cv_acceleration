@@ -1,0 +1,12 @@
+language: en
+headline: Operations Manager | Warehouse and Logistics
+summary: Operations supervisor focused on team leadership, safety training, inventory control and Lean process improvement.
+skills: [Team leadership, Safety training, Inventory control, Lean, Process improvement, Vendor management, Budgeting, Scheduling]
+experiences:
+  - id: warehouse
+    bullets:
+      - {id: ops-team, facts: [wh-team], text: "Supervised 25 warehouse staff across two shifts with weekly safety training, cutting recordable incidents by 50%."}
+      - {id: ops-inventory, facts: [wh-inventory], text: "Introduced cycle counting for inventory control, raising stock accuracy from 91% to 99%."}
+      - {id: ops-process, facts: [wh-process], text: "Applied Lean process improvement to the picking route, reducing order picking time by 18%."}
+      - {id: ops-vendor, facts: [wh-vendor], text: "Managed vendor relations and the packaging budget, lowering packaging cost by 12%."}
+languages: [{id: english}]

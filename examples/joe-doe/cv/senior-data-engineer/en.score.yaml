@@ -1,0 +1,63 @@
+judgments:
+- item: headline
+  text: Data Engineer | Spark, SQL and Databricks
+  fingerprint: 69404b01289c43f647036ea0f80a37df834508ef32f6eeb575136aff887a7708
+  supported: true
+- item: summary
+  text: Data engineer who builds Spark and SQL pipelines on Databricks, and previously designed data models
+    with data quality checks and automated reports in Python and SQL.
+  fingerprint: 3e022d87e1378d87200eb7b328b112cd99c5240a8bcce5b2513d10f6a3ce5082
+  supported: true
+- item: sde-pipelines
+  text: Built Spark and SQL pipelines on Databricks with Delta Lake, moving data refresh from daily to
+    hourly.
+  fingerprint: 9ac5ff13700dbaa6add5e855323fa5316923637fe4ee3504b072446f4e939d25
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: sde-migration
+  text: Migrated 12 nightly batch jobs from a legacy database to Spark on Databricks, cutting runtime
+    from 5 hours to 1 hour.
+  fingerprint: c52f58220dc8d105e41b223d9a34d081dfdfb5b57d69f23eca6e9e8ae92dfac4
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: sde-model
+  text: Designed dimensional data models in SQL with data quality checks, reducing finance reconciliation
+    errors by 60%.
+  fingerprint: 25c649a4a5657c0029b90225fc5dc096721e749b22b1b04b868bfa51d9db399b
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: sde-airflow
+  text: Orchestrated pipelines with Airflow and added monitoring and alerting, finding failed runs in
+    under 10 minutes.
+  fingerprint: fbe8f35028b499591c1bddb3444d2a92f10b22709f4ed198b8a3abdeb9faf4fd
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: sde-mentor
+  text: Mentored 3 junior engineers on code review and pytest testing, raising test coverage from 20%
+    to 75%.
+  fingerprint: 7423ae223bbb039b40ba6fa540fad27be98b9c73c5e65600ec5fcface32ad34a
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: sde-reports
+  text: Automated weekly sales reports in Python and SQL, saving 6 hours of manual work per week.
+  fingerprint: e3423a1fcb7ec662917af94bbe16378c74cf2ecdceea73cb7dfc5124aa26f1a4
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true

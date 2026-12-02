@@ -1,0 +1,28 @@
+marks_gender: true
+magnitudes: {mil: 1000, milhão: 1000000, milhões: 1000000, mi: 1000000, bilhão: 1000000000, bilhões: 1000000000, bi: 1000000000}
+percent_words: [por cento]
+headings:
+  summary: Resumo
+  skills: Competências
+  experiences: Experiência Profissional
+  projects: Projetos
+  education: Formação Acadêmica
+  certifications: Certificações
+  courses: Cursos
+  languages: Idiomas
+months: [jan, fev, mar, abr, mai, jun, jul, ago, set, out, nov, dez]
+present: Atual
+first_person: [eu, meu, minha, meus, minhas, nós, nosso, nossa, nossos, nossas]
+levels:
+  Fluent: Fluente
+  Intermediate: {masculine: Intermediário, feminine: Intermediária}
+terms:
+  Agentic AI: Engenharia Agêntica com IA
+  Data modeling: Modelagem de dados
+  Data quality: Qualidade de dados
+  Monitoring: Monitoramento
+  Mentoring: Mentoria
+  Code review: Revisão de código
+  Prototyping: Prototipagem
+  Stakeholder management: Gestão de partes interessadas
+vague: [vários, várias, diversos, diversas, múltiplos, múltiplas, etc]

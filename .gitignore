@@ -1,0 +1,13 @@
+output/
+*.pdf
+*.aux
+*.log
+*.out
+__pycache__/
+.pytest_cache/
+.env*
+.claude/settings.local.json
+.claude/worktrees/
+.DS_Store
+*.egg-info/
+.ruff_cache/

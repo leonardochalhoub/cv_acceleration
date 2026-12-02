@@ -1,0 +1,64 @@
+judgments:
+- item: headline
+  text: AI Data Engineer | Agentic AI
+  fingerprint: 658608a2c017008649b28215b658f9fb2419fd3c3dd85ac6dbe4817d59317065
+  supported: true
+- item: summary
+  text: AI data engineer who built an agentic AI support triage agent in Python with RAG and LLM evaluation,
+    added guardrails and human-in-the-loop review, and ran discovery workshops with stakeholders.
+  fingerprint: 4b6b642a922a267f0d6812f09e6d0d193c96fc268fcb512543baf5f6606b1d24
+  supported: true
+- item: fde-triage
+  text: Built a Python support triage agent with a supervisor, RAG and LLM evaluation, cutting median
+    triage time from 30 to 8 minutes.
+  fingerprint: d8a67d42b41cadbf36d313ce3d28720172ed8046cd9e79f621f3a52133194ea2
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: fde-discovery
+  text: Ran discovery workshops with stakeholders from 4 business teams and turned their needs into prototypes;
+    3 prototypes reached production.
+  fingerprint: bce8530c135a73872359f6fef8d07b1d22d6ececd99f6f624662ee3185a20ec5
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: fde-review
+  text: Added human-in-the-loop review and guardrails to the agent, shipped through CI/CD with GitHub
+    Actions, reducing rejected answers by 40%.
+  fingerprint: 327374631718880579f6ee7eba5cc8fd488932626286244f437b3472ad72ff6c
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: fde-pipelines
+  text: Built Spark and SQL pipelines on Databricks with Delta Lake for the agent knowledge base, moving
+    data refresh from daily to hourly.
+  fingerprint: ae65e3ec6c732a4447c8d5c62682e651035e67b2702de19f29548de7f9be8788
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: fde-migration
+  text: Migrated 12 nightly batch jobs to Spark on Databricks, cutting runtime from 5 hours to 1 hour.
+  fingerprint: a6893c4802e3f59581fd93c34909378344b5ab52228b8ff7b0a4b7b800c9e5df
+  supported: true
+  reason: Legacy batch-job migration is a generic data-engineering task, not customer-facing or agentic
+    work for this role.
+  action_verb: true
+  result: true
+  relevant: false
+  concise: true
+- item: fde-eval
+  text: Published a Python library for LLM evaluation with pytest examples, used by 2 internal teams.
+  fingerprint: d2029849ad0e25e24584ab44c05c56a86f5cbed529434d795a27bbc9acb2c731
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true

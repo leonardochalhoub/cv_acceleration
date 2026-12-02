@@ -1,0 +1,24 @@
+language: pt-br
+headline: Engenheiro de Dados | Spark, SQL e Databricks
+summary: Engenheiro de Dados que constrói pipelines Spark e SQL no Databricks e que anteriormente projetou modelos de dados com checagens de qualidade de dados e automatizou relatórios em Python e SQL.
+skills: [Spark, SQL, Python, Databricks, Delta Lake, Airflow, Data modeling, Data quality, CI/CD, GitHub Actions, pytest, Monitoring, Mentoring, Code review]
+experiences:
+  - id: northwind
+    title: Engenheiro de Dados de IA
+    bullets:
+      - {id: sde-pipelines, facts: [nw-pipelines], text: "Construí pipelines Spark e SQL no Databricks com Delta Lake, passando a atualização de dados de diária para horária."}
+  - id: contoso
+    title: Engenheiro de Dados
+    bullets:
+      - {id: sde-migration, facts: [ct-migration], text: "Migrei 12 rotinas noturnas em lote de um banco legado para Spark no Databricks, reduzindo a execução de 5 horas para 1 hora."}
+      - {id: sde-model, facts: [ct-model], text: "Projetei modelos de dados dimensionais em SQL com checagens de qualidade, reduzindo erros de conciliação financeira em 60%."}
+      - {id: sde-airflow, facts: [ct-orchestration], text: "Orquestrei pipelines com Airflow e adicionei monitoramento e alertas, identificando falhas em menos de 10 minutos."}
+      - {id: sde-mentor, facts: [ct-mentor], text: "Orientei 3 pessoas engenheiras júnior em code review e testes com pytest, elevando a cobertura de testes de 20% para 75%."}
+  - id: fabrikam
+    title: Analista de Dados
+    bullets:
+      - {id: sde-reports, facts: [fb-reports], text: "Automatizei relatórios semanais de vendas em Python e SQL, economizando 6 horas de trabalho manual por semana."}
+education: [{id: bsc, title: Bacharelado em Ciência da Computação}]
+certifications: [{id: cloud-de}]
+courses: [{id: spark-course}]
+languages: [{id: english, title: Inglês}, {id: portuguese, title: Português}]
