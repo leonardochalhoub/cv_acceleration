@@ -1,0 +1,202 @@
+language: pt-br
+headline: Forward Deployed Engineer | Applied AI | Python
+summary: Forward Deployed Engineer que trabalha ao lado dos clientes e transforma seus problemas em software funcionando. Construiu em Python um assistente de IA agêntica com RAG, projeta LLM evaluation e guardrails, e traz experiência em dados em saúde, portos, varejo, transporte e energia solar.
+skill_groups:
+- name: IA Aplicada
+  skills:
+  - Agentic AI
+  - RAG
+  - LLM evaluation
+  - Guardrails
+  - Human-in-the-loop
+  - Machine learning
+- name: Engenharia
+  skills:
+  - Python
+  - SQL
+  - R
+  - CI/CD
+  - GitHub Actions
+  - pytest
+- name: Plataformas de Dados
+  skills:
+  - Databricks
+  - Spark
+  - Delta Lake
+  - Airflow
+  - Apache Kafka
+  - Power BI
+  - MySQL
+- name: Trabalho com Clientes
+  skills:
+  - Prototyping
+  - Stakeholder management
+  - Documentation
+  - Mentoring
+experiences:
+- id: lumen
+  title: Forward Deployed Engineer
+  bullets:
+  - id: fde-clinic
+    facts:
+    - f-clinic
+    text: Construí em Python um assistente de agendamento de IA agêntica com RAG sobre políticas das clínicas, levando-o de protótipo a 14 clínicas em 5 meses.
+  - id: fde-evals
+    facts:
+    - f-evals
+    text: Projetei suítes de LLM evaluation, guardrails e uma fila human-in-the-loop, reduzindo respostas erradas de agendamento de 9% para 2%.
+  - id: fde-onsite
+    facts:
+    - f-onsite
+    text: Trabalhei presencialmente com partes interessadas da enfermagem e da gestão das clínicas, transformando 40 dores observadas em um backlog priorizado de protótipos.
+  - id: fde-ship
+    facts:
+    - f-ship
+    text: Publiquei versões por CI/CD com GitHub Actions e jobs no Databricks, passando de entregas mensais para semanais.
+  tech:
+  - Python
+  - RAG
+  - Agentic AI
+  - LLM evaluation
+- id: port
+  title: Engenheiro de Dados Líder
+  bullets:
+  - id: fde-berth
+    facts:
+    - f-berth
+    text: Reconstruí os pipelines de chegada de navios com Spark e Delta Lake no Databricks, reduzindo o atraso do relatório de atracação de 6 horas para 20 minutos.
+  - id: fde-dags
+    facts:
+    - f-dags
+    text: Substituí 70 scripts cron por workflows em Airflow com monitoramento, para que falhas noturnas cheguem ao engenheiro de plantão em até 5 minutos.
+  - id: fde-coach
+    facts:
+    - f-coach
+    text: Orientei 4 engenheiros com pareamento e revisão de código, capacitando 2 deles a liderar as próprias entregas.
+  - id: fde-customs
+    facts:
+    - f-customs
+    text: Adicionei verificações de qualidade de dados em SQL aos manifestos alfandegários, detectando 300 registros malformados antes da primeira temporada de declarações.
+  tech:
+  - Spark
+  - Delta Lake
+  - Airflow
+  - Databricks
+- id: grocer
+  title: Engenheiro de Dados Sênior
+  bullets:
+  - id: fde-stock
+    facts:
+    - f-stock
+    text: Projetei modelos de dados de estoque e desperdício em SQL, dando a 120 gerentes de loja uma visão compartilhada das perdas por deterioração.
+  - id: fde-forecast
+    facts:
+    - f-forecast
+    text: Desenvolvi em Python uma previsão de demanda para hortifrúti, reduzindo o desperdício semanal em 11%.
+  - id: fde-cost
+    facts:
+    - f-cost
+    text: Ajustei o tamanho dos clusters Spark e a organização dos arquivos, cortando a conta mensal de computação em 34%.
+  - id: fde-docs
+    facts:
+    - f-docs
+    text: Escrevi guias de integração e conduzi plantões semanais de dúvidas, reduzindo pela metade o tempo para novos analistas publicarem o primeiro relatório.
+  tech:
+  - SQL
+  - Python
+  - Data modeling
+- id: transit
+  title: Engenheiro de Dados
+  bullets:
+  - id: fde-gps
+    facts:
+    - f-gps
+    text: Transmiti eventos de localização de ônibus com Apache Kafka e Python, alimentando painéis de chegada em 85 pontos.
+  - id: fde-fares
+    facts:
+    - f-fares
+    text: Conciliei registros de bilhetagem em SQL, recuperando 3% das viagens antes sem correspondência.
+  - id: fde-tests
+    facts:
+    - f-tests
+    text: Introduzi suítes pytest e verificações de CI/CD, impedindo que cargas de horários quebradas chegassem aos passageiros.
+  tech:
+  - Apache Kafka
+  - Python
+  - SQL
+- id: solar
+  title: Cientista de Dados
+  bullets:
+  - id: fde-panels
+    facts:
+    - f-panels
+    text: Treinei em Python modelos de detecção de falhas em inversores solares, sinalizando defeitos 3 dias antes das rondas manuais.
+  - id: fde-weather
+    facts:
+    - f-weather
+    text: Modelei em R os efeitos da cobertura de nuvens, estreitando as estimativas de geração do dia seguinte para uma margem de 6%.
+  - id: fde-field
+    facts:
+    - f-field
+    text: Apresentei os resultados de detecção de falhas a equipes de campo e investidores, garantindo recursos para mais 2 usinas.
+  tech:
+  - Python
+  - Machine learning
+  - R
+- id: orchard
+  title: Analista de Dados
+  bullets:
+  - id: fde-harvest
+    facts:
+    - f-harvest
+    text: Automatizei painéis de produtividade da colheita com SQL e Power BI, poupando 12 horas semanais dos agrônomos.
+  - id: fde-soil
+    facts:
+    - f-soil
+    text: Programei em Python a importação de amostras de solo, eliminando a digitação manual de 2.000 amostras por safra.
+  tech:
+  - SQL
+  - Power BI
+- id: solo
+  title: Desenvolvedor Freelancer
+  bullets:
+  - id: fde-shops
+    facts:
+    - f-shops
+    text: Entreguei ferramentas de estoque em Python e MySQL a 9 lojas de bairro, substituindo cadernos de papel.
+notes:
+- id: earlier
+  heading: Carreira Anterior
+  after: experiences
+  facts:
+  - f-earlier
+  lines:
+  - Professor de física no ensino médio na Maple Hill Example School (2011–2013). Guia em museu de astronomia (2009–2010).
+- id: side
+  heading: Comunidade e Projetos Pessoais
+  after: experiences
+  facts:
+  - f-side
+  lines:
+  - 'Tide Table (example.com/tide-table): biblioteca Python aberta que confere respostas de busca contra as páginas de origem, com 25 notebooks de exemplo.'
+  - Mentor voluntário em um clube de programação de fim de semana para adolescentes.
+- id: creds
+  heading: Certificações e Publicações
+  after: education
+  facts:
+  - f-creds
+  lines:
+  - 'Nuvem: Example Cloud Machine Learning Engineer (2024); Example Data Platform Associate (2022).'
+  - 'Publicações: Doe, J. (2023), Notes on Honest Chatbots, Example Engineering Magazine, edição 18.'
+education:
+- id: msc
+  title: Mestrado em Estatística Aplicada
+- id: cert
+  title: Especialização em Computação em Nuvem
+- id: bsc
+  title: Bacharelado em Física
+languages:
+- id: english
+  title: Inglês
+- id: portuguese
+  title: Português

@@ -1,125 +1,93 @@
 judgments:
 - item: headline
   text: Senior Data Engineer | Spark, SQL and Databricks
-  fingerprint: ed8718b3b5f7250e9523f0f2a980611d25ccf2ad085d6f46379d5bb91e7fdbfa
+  fingerprint: 08d3fd31d571fd2db5ccce8303817a5ba5ae40d0708f959d26b320155101acae
   supported: true
 - item: summary
-  text: Data engineer who builds Spark and SQL pipelines on Databricks with Delta Lake, designs dimensional
-    data models, builds data quality checks and mentors engineers. MSc in Finance.
-  fingerprint: 9a00136e9ccca750dcfa7a50e7a3d4b6676028fa254c1cef97f5d3532fb2d885
+  text: Data engineer who builds Spark pipelines on Databricks, designs data models in SQL, adds data
+    quality checks and mentors engineers.
+  fingerprint: 587c6a8f71ffd30e6fd48f13193e77a36fa072804e60d145e3656e3dbb31ee57
   supported: true
-- item: sde-mainframe
-  text: Migrated COBOL databases from on-premises mainframes to Databricks with PySpark and scheduled
-    workflows, with totals validated to the cent by business teams and database administrators.
-  fingerprint: 1f185cf89ce4567ec6f048e572018babfb8e43857290bef4c8bbaed4ccfabef0
-  supported: true
-  action_verb: true
-  result: true
-  relevant: true
-  concise: true
-- item: sde-quality
-  text: Built and documented an internal Python library for data quality checks that engineering teams
-    install on clusters in one step.
-  fingerprint: 71817dd9a94a88175826c8098edaf6ee39e5e39a7a83a65d2e2da70ef72d779b
+- item: sde-berth
+  text: Rebuilt vessel arrival pipelines with Spark and Delta Lake on Databricks, shrinking berth report
+    delay from 6 hours to 20 minutes.
+  fingerprint: 3ec8ab6595c567f9c1c64c4a9c1894a0d988f0329b07aa1bcff6a0a654c329e1
   supported: true
   action_verb: true
   result: true
   relevant: true
   concise: true
-- item: sde-team
-  text: Led a team of 6 engineers to work without daily direction by coaching functional programming,
-    pytest and AI-assisted development in a regulated bank.
-  fingerprint: 1564eeb1a37e10d7bc98340e5676cafe2e6cdbf9cd525842a5f05459c4a5d743
+- item: sde-dags
+  text: Replaced 70 cron scripts with Airflow workflows and monitoring, so night failures reach the on-call
+    engineer within 5 minutes.
+  fingerprint: 0f188a1ae0ab13b9ac1d0d810c09057f081dfa751ff6db693cc18a7e07b6c255
   supported: true
   action_verb: true
   result: true
   relevant: true
   concise: true
-- item: sde-deploys
-  text: Set up Git branching and Azure DevOps deployments across 3 environments and automated manual financial
-    reporting with batch jobs, lowering operational risk in reconciliation.
-  fingerprint: 2ef1d3b0ee920ac5361f2643cf108653b2ba2a6b21907e5785d8685cb31e3bd8
+- item: sde-coach
+  text: Mentored 4 engineers through pairing and code review, enabling 2 of them to lead their own releases.
+  fingerprint: e18f46163fe8621c3b081a58b32d705b80d8ee04459fe2f207e3332c55ed355e
   supported: true
   action_verb: true
   result: true
   relevant: true
   concise: true
-- item: sde-billions
-  text: Designed Spark pipelines on a Medallion architecture with date-based incremental loading and slowly
-    changing dimensions on tables with 2 billion rows, publishing governed Gold tables with lineage and
-    access control.
-  fingerprint: bde8e2c1a28a6e3ecf41df67d70d48ded0645764bc66b68d18e5c81ce7ae9c35
+- item: sde-customs
+  text: Added SQL data quality checks to customs manifests, catching 300 malformed records before the
+    first filing season.
+  fingerprint: f240af8488159926ecf59b04af4360c90d357da13755f5508728ae046c5d84b5
   supported: true
   action_verb: true
   result: true
   relevant: true
   concise: true
-- item: sde-workflows
-  text: Migrated 4 manual desktop workflows that failed almost daily to automated PySpark jobs, validated
-    across 1,500 cases, so sales analysis starts sooner.
-  fingerprint: 6ba383da9afacaae6dfb9e2302e90ec5ac394cf840eff8d0826e418bbe6b2e7d
+- item: sde-stock
+  text: Designed data models for stock and waste in SQL, giving 120 store managers one shared view of
+    spoilage.
+  fingerprint: f63c4ced1d52777644b5879e1669d1fed5a50534b4d6fc67ba4c0eea8ef74b2f
   supported: true
   action_verb: true
   result: true
   relevant: true
   concise: true
-- item: sde-assets
-  text: Engineered new data assets from raw ingestion to Gold tables in Delta Lake, turning manual processes
-    into scheduled and monitored Airflow jobs.
-  fingerprint: b9ee2b33463bcfd1955e4876d51f063b20ad4812a3a3f9e62f26b3ba3162d14d
+- item: sde-cost
+  text: Tuned Spark cluster sizes and file layouts, trimming the monthly compute bill by 34%.
+  fingerprint: bbd1ac3bc81d22765d7b1b3ae4c08d302ed912402c773f0e05ca02e55840559d
   supported: true
   action_verb: true
   result: true
   relevant: true
   concise: true
-- item: sde-ingest
-  text: Built CSV and Parquet ingestion with Azure Data Factory, PySpark and SQL, deployed through CI/CD,
-    so new sources reach analysts in 2 days instead of 3 weeks.
-  fingerprint: 6b4877a962ca30a7cbf8371c4f76a1bc60ff95bab65533822fe62136004977b4
+- item: sde-docs
+  text: Wrote onboarding guides and ran weekly clinics, halving the time new analysts need to publish
+    a first report.
+  fingerprint: 3ea6ffe8f02306e0e99e0f1b50c042a88ef8fcfd5aa66751d242b37551e55e5d
   supported: true
   action_verb: true
   result: true
   relevant: true
   concise: true
-- item: sde-scratch
-  text: Built a Lakehouse from scratch that integrates 5 data sources into a Medallion architecture, giving
-    analysts one governed source.
-  fingerprint: c4ae122dcd0278c5fa0c5fc240272af3f632ab08cc437581911f992d719284e3
+- item: sde-gps
+  text: Streamed bus location events with Apache Kafka and Python, feeding arrival boards at 85 stops.
+  fingerprint: 03034d98b9ee0a1610908fa0c91e8b374e880d86178146be976840227f088b85
   supported: true
   action_verb: true
   result: true
   relevant: true
   concise: true
-- item: sde-models
-  text: Designed fact and dimension models for Power BI and automated metadata cataloging, orchestration
-    and secret encryption, so reports rest on documented tables.
-  fingerprint: 203305d1070a0ae2a090047a270de8d7676ef0d160a696ee4d697f0cc0452ebb
+- item: sde-fares
+  text: Reconciled fare card records in SQL, recovering 3% of previously unmatched trips.
+  fingerprint: 19da1bc0d9bba9c42eab4b404d7d4448011b51b040ed2290d76bb14393a194ec
   supported: true
   action_verb: true
   result: true
   relevant: true
   concise: true
-- item: sde-training
-  text: Delivered Lakehouse and data governance training and mentored junior engineers to tune their own
-    Spark jobs.
-  fingerprint: 4fa57b15a9ee48bab805457caca071b9001a02aaaccc9b1470a02697e679d4fb
-  supported: true
-  action_verb: true
-  result: true
-  relevant: true
-  concise: true
-- item: sde-readable
-  text: Turned tangled SQL scripts into dimensional data models that analysts can read.
-  fingerprint: 990b5937465e5c39a536f9a188aa8795cccbf2ded6f78948fd5b472a98cc3385
-  supported: true
-  action_verb: true
-  result: true
-  relevant: true
-  concise: true
-- item: sde-layers
-  text: Developed Silver and Gold processing with schema enforcement and business rules, producing self-service
-    aggregates for Power BI users.
-  fingerprint: 3b1334aa2cbb436d795bfb266304f4e03314955797b6204f9a5585156633925d
+- item: sde-tests
+  text: Introduced pytest suites and CI/CD checks, stopping broken schedule loads from reaching riders.
+  fingerprint: b494fc96736acbe3cefaeba16b45452563e28a0fc09f3813e4260bf026d96565
   supported: true
   action_verb: true
   result: true

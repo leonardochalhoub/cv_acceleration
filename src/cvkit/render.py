@@ -215,7 +215,7 @@ def build_document(bundle: RoleBundle, language: str) -> Document:
     tech_label = labels.headings.get("tech", "Tech")
 
     def experience_blocks() -> list[Block]:
-        """Jobs with a client sit under one employer header; others stay on one line."""
+        """Every company gets its own header line; its roles sit under it."""
         found: list[Block] = []
         chosen = [(e, jobs[e.id]) for e in cv.experiences]
         for i, (entry, job) in enumerate(chosen):
@@ -224,38 +224,32 @@ def build_document(bundle: RoleBundle, language: str) -> Document:
             place = localized(job.location, cv, labels, gender)
             period = _period(job.start, job.end, labels)
             tech = (tech_label, _terms(entry.tech, cv, labels, gender)) if entry.tech else None
-            if job.client:
-                if new:
-                    group = []
-                    for _, other in chosen[i:]:
-                        if company(other.employer) != company(job.employer):
-                            break
-                        group.append(other)
-                    ends = [o.end for o in group]
-                    latest = None if None in ends else max(e for e in ends if e)
-                    span = _period(min(o.start for o in group), latest, labels)
-                    found.append(
-                        Block(
-                            title=name,
-                            detail=f"| {place}" if place else None,
-                            right=span,
-                            rule=i > 0,
-                        )
+            if new:
+                group = []
+                for _, other in chosen[i:]:
+                    if company(other.employer) != company(job.employer):
+                        break
+                    group.append(other)
+                ends = [o.end for o in group]
+                latest = None if None in ends else max(e for e in ends if e)
+                span = _period(min(o.start for o in group), latest, labels)
+                found.append(
+                    Block(
+                        title=name,
+                        detail=f"| {place}" if place else None,
+                        right=span,
+                        rule=i > 0,
                     )
-                title, detail, rule = entry.title or job.title, f"| {job.client}", False
-                alone = (
-                    len([o for _, o in chosen if company(o.employer) == company(job.employer)]) == 1
                 )
-                period = None if alone else period
-            else:
-                title, rule = entry.title or job.title, i > 0 and new
-                detail = "| " + _joined(name, place)
+            title = entry.title or job.title
+            detail = f"| {job.client}" if job.client else None
+            alone = len([o for _, o in chosen if company(o.employer) == company(job.employer)]) == 1
+            period = None if alone else period
             found.append(
                 Block(
                     title=title,
                     detail=detail,
                     right=period,
-                    rule=rule,
                     bullets=bullets(entry),
                     footer=tech,
                 )

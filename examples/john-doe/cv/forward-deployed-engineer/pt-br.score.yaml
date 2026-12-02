@@ -1,0 +1,284 @@
+judgments:
+- item: headline
+  text: Forward Deployed Engineer | Applied AI | Python
+  fingerprint: 1dbe4f036d04c36a5c0fd262c3c505c65d1e2e4921478a4e60ece8ea8cb9f06d
+  supported: true
+- item: summary
+  text: Forward Deployed Engineer que trabalha ao lado dos clientes e transforma seus problemas em software
+    funcionando. Construiu em Python um assistente de IA agêntica com RAG, projeta LLM evaluation e guardrails,
+    e traz experiência em dados em saúde, portos, varejo, transporte e energia solar.
+  fingerprint: 93ad53e9918d50ed801848cb0f5106a2b15ec5e8043f6f4f51c41023a0e281b0
+  supported: true
+- item: earlier
+  text: Professor de física no ensino médio na Maple Hill Example School (2011–2013). Guia em museu de
+    astronomia (2009–2010).
+  fingerprint: 59c4dd91ff757251902f38b7b78d5d065dca1675623a26940829ef7a329c3e38
+  supported: true
+- item: side
+  text: 'Tide Table (example.com/tide-table): biblioteca Python aberta que confere respostas de busca
+    contra as páginas de origem, com 25 notebooks de exemplo. . Mentor voluntário em um clube de programação
+    de fim de semana para adolescentes.'
+  fingerprint: 449641061ef9ab94f087750e26c388c83b1408787e856cfcbc6997eef0907682
+  supported: true
+- item: creds
+  text: 'Nuvem: Example Cloud Machine Learning Engineer (2024); Example Data Platform Associate (2022).
+    . Publicações: Doe, J. (2023), Notes on Honest Chatbots, Example Engineering Magazine, edição 18.'
+  fingerprint: 057c3dff965204716976465ef4f832b2138230ff3894d4c3ce29885f7172e9cc
+  supported: true
+- item: fde-clinic
+  text: Construí em Python um assistente de agendamento de IA agêntica com RAG sobre políticas das clínicas,
+    levando-o de protótipo a 14 clínicas em 5 meses.
+  fingerprint: d77c9a7f60870565871eb78a2ee9e6226ab391461d88b62cbaee16bc294e5c08
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: fde-evals
+  text: Projetei suítes de LLM evaluation, guardrails e uma fila human-in-the-loop, reduzindo respostas
+    erradas de agendamento de 9% para 2%.
+  fingerprint: f6b199b18525d02b91c584a8d177780d34e1158dfb7c6d160492be4377fea259
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: fde-onsite
+  text: Trabalhei presencialmente com partes interessadas da enfermagem e da gestão das clínicas, transformando
+    40 dores observadas em um backlog priorizado de protótipos.
+  fingerprint: 00e0d0672229d4ed9b3b18c2b904432501173697ec4dc19159941ce0f89f6312
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: fde-ship
+  text: Publiquei versões por CI/CD com GitHub Actions e jobs no Databricks, passando de entregas mensais
+    para semanais.
+  fingerprint: c12da6978dab40ae3617e460e7c1a5332ec8f3545a71f4c556856b1f800993b4
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: fde-berth
+  text: Reconstruí os pipelines de chegada de navios com Spark e Delta Lake no Databricks, reduzindo o
+    atraso do relatório de atracação de 6 horas para 20 minutos.
+  fingerprint: e702ef2742aa7048672c159959bdfe2786806f3570e5102f715b267a81281902
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: fde-dags
+  text: Substituí 70 scripts cron por workflows em Airflow com monitoramento, para que falhas noturnas
+    cheguem ao engenheiro de plantão em até 5 minutos.
+  fingerprint: 1fabccdf019d2268402c08becdde5fd0fe63d548bcab71c92f77793eb8fcd66e
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: fde-coach
+  text: Orientei 4 engenheiros com pareamento e revisão de código, capacitando 2 deles a liderar as próprias
+    entregas.
+  fingerprint: 3b96dd0a4b4359f7452e533f23b3fcdb0fc47ba982fc16eaf23a2e52b7dd9879
+  supported: true
+  reason: Internal mentoring of engineers has no clear link to the customer-facing AI delivery this role
+    targets.
+  action_verb: true
+  result: true
+  relevant: false
+  concise: true
+- item: fde-customs
+  text: Adicionei verificações de qualidade de dados em SQL aos manifestos alfandegários, detectando 300
+    registros malformados antes da primeira temporada de declarações.
+  fingerprint: 57435471779a6a6a1d42b0a1c63045fbddd38841640b1ae304a63588412c4f4b
+  supported: true
+  reason: SQL data quality checks on customs manifests match no role keyword and show no AI, prototyping
+    or customer-facing work.
+  action_verb: true
+  result: true
+  relevant: false
+  concise: true
+- item: fde-stock
+  text: Projetei modelos de dados de estoque e desperdício em SQL, dando a 120 gerentes de loja uma visão
+    compartilhada das perdas por deterioração.
+  fingerprint: 43b781ebb6267d663fcb7bc5deaed1222d87c84772f81c3e42bcd9764efe9f09
+  supported: true
+  reason: SQL data modeling for stock and waste matches no role keyword and shows no AI, prototyping or
+    direct customer-facing work.
+  action_verb: true
+  result: true
+  relevant: false
+  concise: true
+- item: fde-forecast
+  text: Desenvolvi em Python uma previsão de demanda para hortifrúti, reduzindo o desperdício semanal
+    em 11%.
+  fingerprint: 4dde4132c45573ea2f7be6cbb7e8bf23d00045bbd1d5c1019cc3262a7a1fa0b6
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: fde-cost
+  text: Ajustei o tamanho dos clusters Spark e a organização dos arquivos, cortando a conta mensal de
+    computação em 34%.
+  fingerprint: 3659fcc705ebdc121f45d353a20f44a93477a88b395484f972a06939a1829dd7
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: fde-docs
+  text: Escrevi guias de integração e conduzi plantões semanais de dúvidas, reduzindo pela metade o tempo
+    para novos analistas publicarem o primeiro relatório.
+  fingerprint: b98500ba976fc8024cfb76e88f862cbe160a30ac15f3a02a98892254fda808db
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: fde-gps
+  text: Transmiti eventos de localização de ônibus com Apache Kafka e Python, alimentando painéis de chegada
+    em 85 pontos.
+  fingerprint: 661e826502759774b40fe05d3749ec7fa60469e7d99a20a1bdb14d0c23e3f426
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: fde-fares
+  text: Conciliei registros de bilhetagem em SQL, recuperando 3% das viagens antes sem correspondência.
+  fingerprint: 27ffabb3a3638aad1dda01deaafc38c5500b3cf685d87fc2137607c5b9a23ea4
+  supported: true
+  reason: SQL reconciliation of fare records is only marginally relevant; it shows no AI, prototyping
+    or customer-facing work.
+  action_verb: true
+  result: true
+  relevant: false
+  concise: true
+- item: fde-tests
+  text: Introduzi suítes pytest e verificações de CI/CD, impedindo que cargas de horários quebradas chegassem
+    aos passageiros.
+  fingerprint: 982ee4cb43eebbb1183af6bf7e3ee1913711db31299d2f4132961318a37fd258
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: fde-panels
+  text: Treinei em Python modelos de detecção de falhas em inversores solares, sinalizando defeitos 3
+    dias antes das rondas manuais.
+  fingerprint: 48cb58e30cca451eff3035c7122f28d2cf8235dc04aa788d3874ade3258e8d59
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: fde-weather
+  text: Modelei em R os efeitos da cobertura de nuvens, estreitando as estimativas de geração do dia seguinte
+    para uma margem de 6%.
+  fingerprint: 324a123319cf35f47c144e1fcc25e0229cb66327612a00f0ee4d95b5a5c93a7e
+  supported: true
+  reason: Statistical modeling of cloud cover in R matches no role keyword and shows no customer-facing
+    or AI application delivery.
+  action_verb: true
+  result: true
+  relevant: false
+  concise: true
+- item: fde-field
+  text: Apresentei os resultados de detecção de falhas a equipes de campo e investidores, garantindo recursos
+    para mais 2 usinas.
+  fingerprint: c05a4bcc6702597d183d0ba1cdcd1909a95472b89c6e55dad42d1c00d8923252
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: fde-harvest
+  text: Automatizei painéis de produtividade da colheita com SQL e Power BI, poupando 12 horas semanais
+    dos agrônomos.
+  fingerprint: 884b5c33b01a3deeaa28f087f28550484761338dd204bb0c24b79304a9b4aef1
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: fde-soil
+  text: Programei em Python a importação de amostras de solo, eliminando a digitação manual de 2.000 amostras
+    por safra.
+  fingerprint: 1429a7658a0035210a959055ab723f85cd762e1a1d5b455a51e9c0dea69c8de7
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: fde-shops
+  text: Entreguei ferramentas de estoque em Python e MySQL a 9 lojas de bairro, substituindo cadernos
+    de papel.
+  fingerprint: 13f91009a3dd2222ac87a327b174f18d5837463a394239c0731b2b6a8abd5ab4
+  supported: true
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: title:lumen
+  text: Forward Deployed Engineer
+  fingerprint: b9b7bec420f03ed45601044b06752508af54f4ea2136f8e9cb321f53b20a123a
+  supported: true
+- item: title:port
+  text: Engenheiro de Dados Líder
+  fingerprint: 213bfddd866f9a7d4253970fb896fa3b2e4494a4eb9c136097a965d8e3b8398c
+  supported: true
+- item: title:grocer
+  text: Engenheiro de Dados Sênior
+  fingerprint: 82ddd1bb19cd72455b05b0be442929a3d91756da7d1f166f6f4d8f3981536a3c
+  supported: true
+- item: title:transit
+  text: Engenheiro de Dados
+  fingerprint: da804419b37b101ce57ccd942ecc7af2983dd372514035fe40b626a07f9d6d00
+  supported: true
+- item: title:solar
+  text: Cientista de Dados
+  fingerprint: 3daa0e2e713fb27af5a7ac1616e7910a5308340c02e37b5585fdedddd6fa48b9
+  supported: true
+- item: title:orchard
+  text: Analista de Dados
+  fingerprint: 7443ddb6907ba5c9f2491701688a2d88015f3957565b146968087ca282359bbb
+  supported: true
+- item: title:solo
+  text: Desenvolvedor Freelancer
+  fingerprint: 4e4d4464b70e1e5ea0a3042a8498145b2c63ef3ebccd1277897e59db2a019504
+  supported: true
+- item: title:msc
+  text: Mestrado em Estatística Aplicada
+  fingerprint: 462fad62e86eb4d5ff011809405426b5cabd8e64cde69d031d92bb5af82f29a0
+  supported: true
+- item: title:cert
+  text: Especialização em Computação em Nuvem
+  fingerprint: b79fda2d3fa01c0b7d996a01059eb932236ea7481b1c414891b407d4a62db310
+  supported: true
+- item: title:bsc
+  text: Bacharelado em Física
+  fingerprint: e9e5a7d112a9667a2d0450dc242725562fe241635d3ab655e9bf79a6290ef3e7
+  supported: true
+- item: title:english
+  text: Inglês
+  fingerprint: 597b329a9d436449caac1c12b7e46df09d2c5eea43f3309e92bc5d049506bc14
+  supported: true
+- item: title:portuguese
+  text: Português
+  fingerprint: 77dc89087eac216e661e0ce8a118e677882358569f6d5653a441b7a55972a1a7
+  supported: true
+- item: skills
+  text: 'IA Aplicada: IA Agêntica, RAG, LLM evaluation, Guardrails, Human-in-the-loop, Machine learning;
+    Engenharia: Python, SQL, R, CI/CD, GitHub Actions, pytest; Plataformas de Dados: Databricks, Spark,
+    Delta Lake, Airflow, Apache Kafka, Power BI, MySQL; Trabalho com Clientes: Prototipagem, Gestão de
+    partes interessadas, Documentation, Mentoria'
+  fingerprint: a3b75e065a6270443937251f6dffcae625daa2981ffb1e50da57b48b4ef33536
+  supported: true
+- item: languages
+  text: 'Inglês: Fluente; Português: Intermediário'
+  fingerprint: 89bfb34b076665070abd49f1093e10bb82a335c90bedfaced3677d013b1a7bda
+  supported: true

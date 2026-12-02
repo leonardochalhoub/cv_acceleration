@@ -1,308 +1,189 @@
 language: en
-headline: Forward Deployed Engineer Principal | Agentic AI | Databricks | Lakehouse
-summary: Forward Deployed Engineer Principal with 15+ years across finance, data science and data engineering, building agentic AI solutions on Databricks. Led a team of 6 engineers to independence while automating financial reporting at a bank, and migrated mainframe COBOL data for a credit client. Skilled in PySpark, Delta Lake, Unity Catalog and Azure; MSc in Finance.
+headline: Forward Deployed Engineer | Applied AI | Python
+summary: Forward Deployed Engineer who sits with customers and turns their problems into working software. Built an agentic AI assistant in Python with RAG, designs LLM evaluation and guardrails, and brings data experience from healthcare, ports, retail, transit and solar energy.
 skill_groups:
-- name: Languages
-  skills:
-  - Python
-  - PySpark
-  - SQL
-  - R
-  - TypeScript
-  - Bash
-- name: Big Data and Lakehouse
-  skills:
-  - Spark
-  - Delta Lake
-  - Apache Kafka
-  - Databricks
-  - Unity Catalog
-  - Medallion architecture
-  - Data modeling
-- name: Cloud
-  skills:
-  - Azure Data Factory
-  - Azure Data Lake Storage
-  - Azure Cosmos DB
-  - Azure DevOps
-  - Amazon S3
-  - Amazon Aurora
-- name: Engineering Practices
-  skills:
-  - CI/CD
-  - GitHub Actions
-  - Git
-  - pytest
-  - Code review
-  - Functional programming
-  - Scrum
-  - Kanban
-- name: AI and Generative AI
+- name: Applied AI
   skills:
   - Agentic AI
-  - Multi-agent orchestration
   - RAG
   - LLM evaluation
   - Guardrails
   - Human-in-the-loop
-  - Context engineering
-  - Prompt engineering
-  - AI-assisted development
-  - Prototyping
-- name: Data Quality and Governance
+  - Machine learning
+- name: Engineering
   skills:
-  - Data quality
-  - Data lineage
-  - Access control
-  - Monitoring
-  - Stakeholder management
-experiences:
-- id: northwind
-  bullets:
-  - id: fde-questions
-    facts:
-    - nw-agents
-    text: Build agentic AI solutions in Python on Databricks with RAG that turn plain-language questions from managers and executives into queries and data stories, with tables and charts suited to each question.
-  - id: fde-supervisor
-    facts:
-    - nw-supervisor
-    text: Design supervisor agents and specialist workers with context engineering, LLM evaluation and guardrails, alongside business stakeholders and 3 data engineers, so risky answers get human-in-the-loop review before release.
-  - id: fde-demos
-    facts:
-    - nw-demos
-    text: Presented working prototypes to executive sponsors in weekly demos, taking 2 prototypes to production in the first 8 weeks.
-  - id: fde-enable
-    facts:
-    - nw-enable
-    text: Coached client analysts to write their own questions and check the agents' answers, leaving 6 analysts able to use the solution without help.
-  tech:
+  - Python
+  - SQL
+  - R
+  - CI/CD
+  - GitHub Actions
+  - pytest
+- name: Data Platforms
+  skills:
   - Databricks
-  - Agentic AI
-  - RAG
-  - Context engineering
-  - LLM evaluation
-  - Human-in-the-loop
-- id: credit
-  bullets:
-  - id: fde-mainframe
-    facts:
-    - cr-mainframe
-    text: Migrated COBOL databases from on-premises mainframes to Databricks with PySpark and scheduled workflows, with totals validated to the cent by business teams and database administrators.
-  - id: fde-quality
-    facts:
-    - cr-quality
-    text: Built and documented an internal Python library for data quality checks that engineering teams install on clusters in one step.
-  - id: fde-streams
-    facts:
-    - cr-pipelines
-    text: Built Medallion pipelines that ingest Amazon S3 files into Unity Catalog, stream them through Apache Kafka into Amazon Aurora and model slowly changing dimensions on Silver, keeping dimension history for audit.
-  - id: fde-coverage
-    facts:
-    - cr-tests
-    text: Raised code quality with functional PySpark, documented functions and AI-assisted development, reaching 95% pytest coverage.
-  - id: fde-ritual
-    facts:
-    - cr-ritual
-    text: Ran Scrum planning and reviews for a data squad of 5 engineers, making delivery dates visible to business teams.
-  tech:
-  - PySpark
-  - Databricks
-  - Apache Kafka
-  - Data quality
-  - COBOL migration
-- id: bank
-  bullets:
-  - id: fde-team
-    facts:
-    - bk-team
-    text: Led a team of 6 engineers to work without daily direction by coaching functional programming, pytest and AI-assisted development in a regulated bank.
-  - id: fde-deploys
-    facts:
-    - bk-deploys
-    text: Set up Git branching and Azure DevOps deployments across 3 environments and automated manual financial reporting with batch jobs, lowering operational risk in reconciliation.
-  - id: fde-billions
-    facts:
-    - bk-lakehouse
-    text: Designed Spark pipelines on a Medallion architecture with date-based incremental loading and slowly changing dimensions on tables with 2 billion rows, publishing governed Gold tables with lineage and access control.
-  - id: fde-assist
-    facts:
-    - bk-genai
-    text: Added generative AI assistants to code generation, Spark query tuning and code review, shortening review cycles.
-  - id: fde-standard
-    facts:
-    - bk-hiring
-    text: Reviewed pull requests against a shared testing and naming standard, giving the 6 engineers one common way of working.
-  tech:
   - Spark
-  - SQL
-  - Databricks
-  - Delta Lake
-  - Azure DevOps
-  - Generative AI
-- id: foods
-  bullets:
-  - id: fde-workflows
-    facts:
-    - fd-migration
-    text: Migrated 4 manual desktop workflows that failed almost daily to automated PySpark jobs, validated across 1,500 cases, so sales analysis starts sooner.
-  - id: fde-assets
-    facts:
-    - fd-assets
-    text: Engineered new data assets from raw ingestion to Gold tables in Delta Lake, turning manual processes into scheduled and monitored Airflow jobs.
-  - id: fde-ingest
-    facts:
-    - fd-ingest
-    text: Built CSV and Parquet ingestion with Azure Data Factory, PySpark and SQL, deployed through CI/CD, so new sources reach analysts in 2 days instead of 3 weeks.
-  - id: fde-hiring
-    facts:
-    - fd-hiring
-    text: Partnered with the talent team to interview engineers and set a consistent technical hiring bar.
-  tech:
-  - PySpark
-  - SQL
   - Delta Lake
   - Airflow
-  - Azure Data Factory
-  - Azure DevOps
-- id: drinks
-  bullets:
-  - id: fde-scratch
-    facts:
-    - dr-lakehouse
-    text: Built a Lakehouse from scratch that integrates 5 data sources into a Medallion architecture, giving analysts one governed source.
-  - id: fde-models
-    facts:
-    - dr-models
-    text: Designed fact and dimension models for Power BI and automated metadata cataloging, orchestration and secret encryption, so reports rest on documented tables.
-  - id: fde-rewards
-    facts:
-    - dr-rewards
-    text: Ran daily Azure Cosmos DB ingestion for a loyalty platform used in 18 countries, delivering data to the loyalty team every day.
-  - id: fde-training
-    facts:
-    - dr-training
-    text: Delivered Lakehouse and data governance training and mentored junior engineers to tune their own Spark jobs.
-  - id: fde-access
-    facts:
-    - dr-access
-    text: Defined access control and data lineage rules for finance and loyalty tables, so audits trace every table to its source.
-  tech:
-  - Databricks
-  - Delta Lake
-  - Azure Cosmos DB
+  - Apache Kafka
   - Power BI
-- id: pharma
+  - MySQL
+- name: Working with Customers
+  skills:
+  - Prototyping
+  - Stakeholder management
+  - Documentation
+  - Mentoring
+experiences:
+- id: lumen
   bullets:
-  - id: fde-stabilize
+  - id: fde-clinic
     facts:
-    - ph-stabilize
-    text: Stabilized legacy SQL logic as technical lead during a leadership gap, keeping critical planning data flowing.
-  - id: fde-readable
+    - f-clinic
+    text: Built an agentic AI scheduling assistant in Python with RAG over clinic policies, taking it from prototype to 14 clinics in 5 months.
+  - id: fde-evals
     facts:
-    - ph-models
-    text: Turned tangled SQL scripts into dimensional data models that analysts can read.
-  - id: fde-handover
+    - f-evals
+    text: Designed LLM evaluation suites, guardrails and a human-in-the-loop queue, cutting wrong booking answers from 9% to 2%.
+  - id: fde-onsite
     facts:
-    - ph-handover
-    text: Documented the planning tables and handed them over to the permanent team, finishing the transfer in 2 weeks.
-  - id: fde-signoff
+    - f-onsite
+    text: Worked on site with nurse and clinic manager stakeholders, turning 40 observed pain points into a ranked prototype backlog.
+  - id: fde-ship
     facts:
-    - ph-validate
-    text: Compared old and new outputs of the planning logic with business owners until they signed off 12 critical reports.
-  tech:
-  - SQL
-  - Databricks
-- id: energy
-  bullets:
-  - id: fde-elt
-    facts:
-    - en-elt
-    text: Engineered a cross-cloud ELT framework with Azure Data Factory and watermarks that loads only new records into Azure Data Lake Storage on each run.
-  - id: fde-layers
-    facts:
-    - en-layers
-    text: Developed Silver and Gold processing with schema enforcement and business rules, producing self-service aggregates for Power BI users.
-  - id: fde-alerts
-    facts:
-    - en-alerts
-    text: Added load monitoring and alerts to the daily batches, so failed loads are seen within 15 minutes.
-  - id: fde-templates
-    facts:
-    - en-schema
-    text: Wrote reusable Azure Data Factory ingestion templates, so each new source is added in 1 day.
-  tech:
-  - SQL
-  - PySpark
-  - Azure Data Factory
-  - Azure Data Lake Storage
-- id: fleet
-  bullets:
-  - id: fde-resale
-    facts:
-    - fl-value
-    text: Built machine learning models with web scraping and Monte Carlo simulations to forecast used bus resale value, informing a new leasing business.
-  - id: fde-treasury
-    facts:
-    - fl-treasury
-    text: Automated the main treasury report in R and Power BI, cutting processing time from 2 weeks to 10 minutes, and built self-service data products for the board.
-  - id: fde-risk
-    facts:
-    - fl-risk
-    text: Presented depreciation and risk scenarios from the simulations to leadership, grounding pricing decisions in explicit risk ranges.
+    - f-ship
+    text: Shipped releases through CI/CD with GitHub Actions and Databricks jobs, moving from monthly to weekly deliveries.
   tech:
   - Python
-  - R
-  - Machine learning
-  - Monte Carlo simulation
-- id: freelance
+  - RAG
+  - Agentic AI
+  - LLM evaluation
+- id: port
   bullets:
-  - id: fde-freelance
+  - id: fde-berth
     facts:
-    - fr-clients
-    text: Delivered exploratory analysis, machine learning and automated reporting to trade clients from 12 countries and found a fuel theft scheme worth about US$400,000.
-  - id: fde-importer
+    - f-berth
+    text: Rebuilt vessel arrival pipelines with Spark and Delta Lake on Databricks, shrinking berth report delay from 6 hours to 20 minutes.
+  - id: fde-dags
     facts:
-    - fr-importer
-    text: Built Power BI, Excel and R reporting for a lighting importer during a supply crisis, letting owners track stock and cash every day.
-  - id: fde-teach
+    - f-dags
+    text: Replaced 70 cron scripts with Airflow workflows and monitoring, so night failures reach the on-call engineer within 5 minutes.
+  - id: fde-coach
     facts:
-    - fr-teach
-    text: Trained owners and staff of small trading firms in Excel and Power BI, so each firm could update its own reports.
+    - f-coach
+    text: Mentored 4 engineers through pairing and code review, enabling 2 of them to lead their own releases.
+  - id: fde-customs
+    facts:
+    - f-customs
+    text: Added SQL data quality checks to customs manifests, catching 300 malformed records before the first filing season.
+  tech:
+  - Spark
+  - Delta Lake
+  - Airflow
+  - Databricks
+- id: grocer
+  bullets:
+  - id: fde-stock
+    facts:
+    - f-stock
+    text: Designed data models for stock and waste in SQL, giving 120 store managers one shared view of spoilage.
+  - id: fde-forecast
+    facts:
+    - f-forecast
+    text: Developed a Python demand forecast for fresh produce, lowering weekly waste by 11%.
+  - id: fde-cost
+    facts:
+    - f-cost
+    text: Tuned Spark cluster sizes and file layouts, trimming the monthly compute bill by 34%.
+  - id: fde-docs
+    facts:
+    - f-docs
+    text: Wrote onboarding guides and ran weekly clinics, halving the time new analysts need to publish a first report.
+  tech:
+  - SQL
+  - Python
+  - Data modeling
+- id: transit
+  bullets:
+  - id: fde-gps
+    facts:
+    - f-gps
+    text: Streamed bus location events with Apache Kafka and Python, feeding arrival boards at 85 stops.
+  - id: fde-fares
+    facts:
+    - f-fares
+    text: Reconciled fare card records in SQL, recovering 3% of previously unmatched trips.
+  - id: fde-tests
+    facts:
+    - f-tests
+    text: Introduced pytest suites and CI/CD checks, stopping broken schedule loads from reaching riders.
+  tech:
+  - Apache Kafka
+  - Python
+  - SQL
+- id: solar
+  bullets:
+  - id: fde-panels
+    facts:
+    - f-panels
+    text: Trained fault detection models for solar inverters in Python, flagging failures 3 days earlier than manual rounds.
+  - id: fde-weather
+    facts:
+    - f-weather
+    text: Modeled cloud cover effects in R, narrowing next-day generation estimates to within 6%.
+  - id: fde-field
+    facts:
+    - f-field
+    text: Presented fault detection results to field crews and investors, securing funding for 2 further sites.
+  tech:
+  - Python
+  - Machine learning
+  - R
+- id: orchard
+  bullets:
+  - id: fde-harvest
+    facts:
+    - f-harvest
+    text: Automated harvest yield dashboards with SQL and Power BI, saving agronomists 12 hours each week.
+  - id: fde-soil
+    facts:
+    - f-soil
+    text: Scripted soil sample imports in Python, removing manual typing for 2,000 samples per season.
+  tech:
+  - SQL
+  - Power BI
+- id: solo
+  bullets:
+  - id: fde-shops
+    facts:
+    - f-shops
+    text: Delivered inventory tools in Python and MySQL to 9 neighborhood shops, replacing paper ledgers.
 notes:
 - id: earlier
   heading: Earlier Career
   after: experiences
   facts:
-  - hi-professor
-  - hi-contracts
-  - hi-systems
+  - f-earlier
   lines:
-  - Undergraduate finance professor at Example State University and Example City College (2014–2017). Contracts manager at Example Hydro Authority (2013–2018). Systems technician in Springfield, supporting Linux, MySQL and networks (2005–2010).
-- id: open-source
-  heading: Open-Source Projects
+  - High school physics teacher at Maple Hill Example School (2011–2013). Astronomy museum guide (2009–2010).
+- id: side
+  heading: Community and Side Projects
   after: experiences
   facts:
-  - oe-library
-  - oe-apps
+  - f-side
   lines:
-  - 'Open Eval Kit (example.com/open-eval-kit): open-source Python library for LLM evaluation with 80 worked examples and pytest helpers, used by 2 internal teams.'
-  - Also builds unreleased personal software products for budgeting and education with generative AI.
-- id: credentials
-  heading: Certifications (Selected)
+  - 'Tide Table (example.com/tide-table): open Python library that checks retrieval answers against source pages, with 25 sample notebooks.'
+  - Volunteer mentor at a weekend coding club for teenagers.
+- id: creds
+  heading: Certifications and Writing
   after: education
   facts:
-  - hi-certs
-  - hi-paper
+  - f-creds
   lines:
-  - 'Example Data Cloud: Data Engineer Professional (2025), Spark Developer (2026).'
-  - 'Example Cloud: Solutions Architect Expert, DevOps Engineer Expert, Data Engineer Associate (all 2022).'
-  - 'Finance and Language: Example brokerage markets certificate (2019); English test score 100/120 (2019).'
-  - 'Publications: Doe and Roe (2015), Cash Sources and Investment, Example Review of Finance 7, 100–120.'
+  - 'Cloud: Example Cloud Machine Learning Engineer (2024); Example Data Platform Associate (2022).'
+  - 'Writing: Doe, J. (2023), Notes on Honest Chatbots, Example Engineering Magazine, issue 18.'
 education:
-- id: ai-course
-- id: spark-ext
-- id: bsc-software
 - id: msc
+- id: cert
 - id: bsc
 languages:
 - id: english

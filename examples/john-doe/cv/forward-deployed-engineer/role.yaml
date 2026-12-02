@@ -1,12 +1,29 @@
 label: Forward Deployed Engineer
+margins:
+  side: 1.2
+  vertical: 0.6
 keywords:
-  - {term: Agentic AI, aliases: [agent], translations: {pt-br: Engenharia Agêntica com IA}}
-  - {term: RAG, aliases: [retrieval augmented generation]}
-  - {term: LLM evaluation}
-  - {term: Python}
-  - {term: Stakeholder management, aliases: [stakeholders], translations: {pt-br: partes interessadas}}
-  - {term: Prototyping, aliases: [prototypes], translations: {pt-br: protótipos}}
-  - {term: Guardrails}
-  - {term: Human-in-the-loop}
-  - {term: Databricks}
-  - {term: CI/CD}
+- term: Agentic AI
+  aliases:
+  - agent
+  translations:
+    pt-br: Engenharia Agêntica com IA
+- term: RAG
+  aliases:
+  - retrieval augmented generation
+- term: LLM evaluation
+- term: Python
+- term: Stakeholder management
+  aliases:
+  - stakeholders
+  translations:
+    pt-br: partes interessadas
+- term: Prototyping
+  aliases:
+  - prototypes
+  translations:
+    pt-br: protótipos
+- term: Guardrails
+- term: Human-in-the-loop
+- term: Databricks
+- term: CI/CD

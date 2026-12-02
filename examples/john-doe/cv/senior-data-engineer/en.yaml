@@ -1,128 +1,93 @@
 language: en
 headline: Senior Data Engineer | Spark, SQL and Databricks
-summary: Data engineer who builds Spark and SQL pipelines on Databricks with Delta Lake, designs dimensional data models, builds data quality checks and mentors engineers. MSc in Finance.
+summary: Data engineer who builds Spark pipelines on Databricks, designs data models in SQL, adds data quality checks and mentors engineers.
 skill_groups:
 - name: Languages
   skills:
   - Python
-  - PySpark
   - SQL
-- name: Data Platform
+- name: Platforms
   skills:
   - Spark
   - Delta Lake
   - Databricks
-  - Unity Catalog
   - Airflow
-  - Azure Data Factory
+  - Apache Kafka
 - name: Practices
   skills:
   - Data modeling
   - Data quality
   - CI/CD
-  - Azure DevOps
   - pytest
   - Monitoring
+  - Code review
   - Mentoring
+  - Cost optimization
 experiences:
-- id: credit
+- id: port
   bullets:
-  - id: sde-mainframe
+  - id: sde-berth
     facts:
-    - cr-mainframe
-    text: Migrated COBOL databases from on-premises mainframes to Databricks with PySpark and scheduled workflows, with totals validated to the cent by business teams and database administrators.
-  - id: sde-quality
+    - f-berth
+    text: Rebuilt vessel arrival pipelines with Spark and Delta Lake on Databricks, shrinking berth report delay from 6 hours to 20 minutes.
+  - id: sde-dags
     facts:
-    - cr-quality
-    text: Built and documented an internal Python library for data quality checks that engineering teams install on clusters in one step.
-  tech:
-  - PySpark
-  - Databricks
-  - Data quality
-- id: bank
-  bullets:
-  - id: sde-team
+    - f-dags
+    text: Replaced 70 cron scripts with Airflow workflows and monitoring, so night failures reach the on-call engineer within 5 minutes.
+  - id: sde-coach
     facts:
-    - bk-team
-    text: Led a team of 6 engineers to work without daily direction by coaching functional programming, pytest and AI-assisted development in a regulated bank.
-  - id: sde-deploys
+    - f-coach
+    text: Mentored 4 engineers through pairing and code review, enabling 2 of them to lead their own releases.
+  - id: sde-customs
     facts:
-    - bk-deploys
-    text: Set up Git branching and Azure DevOps deployments across 3 environments and automated manual financial reporting with batch jobs, lowering operational risk in reconciliation.
-  - id: sde-billions
-    facts:
-    - bk-lakehouse
-    text: Designed Spark pipelines on a Medallion architecture with date-based incremental loading and slowly changing dimensions on tables with 2 billion rows, publishing governed Gold tables with lineage and access control.
+    - f-customs
+    text: Added SQL data quality checks to customs manifests, catching 300 malformed records before the first filing season.
   tech:
   - Spark
-  - SQL
-  - Databricks
-  - Delta Lake
-  - Azure DevOps
-- id: foods
-  bullets:
-  - id: sde-workflows
-    facts:
-    - fd-migration
-    text: Migrated 4 manual desktop workflows that failed almost daily to automated PySpark jobs, validated across 1,500 cases, so sales analysis starts sooner.
-  - id: sde-assets
-    facts:
-    - fd-assets
-    text: Engineered new data assets from raw ingestion to Gold tables in Delta Lake, turning manual processes into scheduled and monitored Airflow jobs.
-  - id: sde-ingest
-    facts:
-    - fd-ingest
-    text: Built CSV and Parquet ingestion with Azure Data Factory, PySpark and SQL, deployed through CI/CD, so new sources reach analysts in 2 days instead of 3 weeks.
-  tech:
-  - PySpark
-  - SQL
   - Delta Lake
   - Airflow
-  - Azure Data Factory
-  - Azure DevOps
-- id: drinks
-  bullets:
-  - id: sde-scratch
-    facts:
-    - dr-lakehouse
-    text: Built a Lakehouse from scratch that integrates 5 data sources into a Medallion architecture, giving analysts one governed source.
-  - id: sde-models
-    facts:
-    - dr-models
-    text: Designed fact and dimension models for Power BI and automated metadata cataloging, orchestration and secret encryption, so reports rest on documented tables.
-  - id: sde-training
-    facts:
-    - dr-training
-    text: Delivered Lakehouse and data governance training and mentored junior engineers to tune their own Spark jobs.
-  tech:
   - Databricks
-  - Delta Lake
-  - Azure Cosmos DB
-  - Power BI
-- id: pharma
+- id: grocer
   bullets:
-  - id: sde-readable
+  - id: sde-stock
     facts:
-    - ph-models
-    text: Turned tangled SQL scripts into dimensional data models that analysts can read.
+    - f-stock
+    text: Designed data models for stock and waste in SQL, giving 120 store managers one shared view of spoilage.
+  - id: sde-cost
+    facts:
+    - f-cost
+    text: Tuned Spark cluster sizes and file layouts, trimming the monthly compute bill by 34%.
+  - id: sde-docs
+    facts:
+    - f-docs
+    text: Wrote onboarding guides and ran weekly clinics, halving the time new analysts need to publish a first report.
   tech:
   - SQL
-- id: energy
+  - Data modeling
+- id: transit
   bullets:
-  - id: sde-layers
+  - id: sde-gps
     facts:
-    - en-layers
-    text: Developed Silver and Gold processing with schema enforcement and business rules, producing self-service aggregates for Power BI users.
+    - f-gps
+    text: Streamed bus location events with Apache Kafka and Python, feeding arrival boards at 85 stops.
+  - id: sde-fares
+    facts:
+    - f-fares
+    text: Reconciled fare card records in SQL, recovering 3% of previously unmatched trips.
+  - id: sde-tests
+    facts:
+    - f-tests
+    text: Introduced pytest suites and CI/CD checks, stopping broken schedule loads from reaching riders.
   tech:
-  - PySpark
-  - Databricks
-  - Delta Lake
+  - Apache Kafka
+  - Python
+  - SQL
 education:
 - id: msc
+- id: cert
 - id: bsc
 certifications:
-- id: cloud-de
-- id: architect
+- id: mle
 languages:
 - id: english
 - id: portuguese

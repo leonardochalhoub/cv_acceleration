@@ -8,452 +8,253 @@ person:
   - url: https://example.com/in/john-doe
   - url: https://example.com/code/john-doe
 experiences:
-- id: northwind
-  employer: Northwind
-  title: Associate Manager – Forward Deployed Engineer Principal
+- id: lumen
+  employer: Lumenfield
+  title: Forward Deployed Engineer
   location: Remote
-  start: 2026-10
+  start: 2025-08
   facts:
-  - id: nw-agents
-    text: Build agentic AI solutions in Python on Databricks, using retrieval augmented generation (RAG), that turn plain-language questions from managers and executives into queries and data stories
-    result: stakeholders get tables and charts suited to their questions
+  - id: f-clinic
+    text: Built an agentic AI scheduling assistant in Python with RAG over clinic policies
+    result: taking it from prototype to 14 clinics in 5 months
     technologies:
     - Agentic AI
-    - Python
-    - Databricks
     - RAG
+    - Python
     - Prototyping
-    - Stakeholder management
-  - id: nw-supervisor
-    text: Design supervisor agents and specialist workers with LLM evaluation, guardrails and human-in-the-loop review, together with business stakeholders and 3 data engineers
-    result: risky answers get human review before release
+  - id: f-evals
+    text: Designed LLM evaluation suites, guardrails and a human-in-the-loop queue
+    result: cutting wrong booking answers from 9% to 2%
     technologies:
-    - Multi-agent orchestration
     - LLM evaluation
     - Guardrails
     - Human-in-the-loop
-    - Context engineering
-  - id: nw-demos
-    text: Presented working prototypes to executive sponsors in weekly demos
-    result: 2 prototypes reached production in the first 8 weeks
+  - id: f-onsite
+    text: Worked on site with nurse and clinic manager stakeholders
+    result: turning 40 observed pain points into a ranked prototype backlog
     technologies:
-    - Prototyping
-  - id: nw-enable
-    text: Coached client analysts to write their own questions and check the answers of the agents
-    result: 6 analysts now use the solution without help
-    technologies:
-    - Mentoring
     - Stakeholder management
-- id: credit
-  employer: Contoso Example Group
-  client: Fabrikam Example Credit, Springfield
-  title: Expert AI Data Engineer
-  location: Remote
-  start: 2026-06
-  end: 2026-09
-  facts:
-  - id: cr-mainframe
-    text: Migrated COBOL databases from on-premises mainframes to Databricks with PySpark and scheduled workflows
-    result: totals validated to the cent by business teams and database administrators
+    - Prototyping
+  - id: f-ship
+    text: Shipped releases through CI/CD with GitHub Actions and Databricks jobs
+    result: moving from monthly to weekly deliveries
     technologies:
-    - Databricks
-    - PySpark
-    - COBOL migration
-  - id: cr-quality
-    text: Built an internal Python library for data quality checks, with documentation, a stakeholder presentation and training
-    result: engineering teams install it on clusters in one step
-    technologies:
-    - Python
-    - Data quality
-  - id: cr-pipelines
-    text: Built Medallion pipelines that ingest Amazon S3 files into Unity Catalog, stream them through Apache Kafka into Amazon Aurora and model slowly changing dimensions on the Silver layer
-    result: history of every dimension is kept for audit
-    technologies:
-    - Databricks
-    - Medallion architecture
-    - Unity Catalog
-    - Apache Kafka
-    - Amazon S3
-    - Amazon Aurora
-    - Data modeling
-  - id: cr-tests
-    text: Raised code quality with functional PySpark, pytest, documented functions and AI-assisted development
-    result: test coverage reached 95%
-    technologies:
-    - PySpark
-    - pytest
-    - AI-assisted development
-  - id: cr-ritual
-    text: Ran Scrum planning and reviews for a data squad of 5 engineers
-    result: delivery dates became visible to business teams
-    technologies:
-    - Scrum
-- id: bank
-  employer: Contoso Example Group
-  client: Tailwind Example Bank, Springfield
-  title: AI Data Engineering Tech Lead
-  start: 2026-01
-  end: 2026-05
-  facts:
-  - id: bk-team
-    text: Led a team of 6 engineers through coaching on functional programming, pytest and AI-assisted development in a regulated bank
-    result: the team began working without daily direction
-    technologies:
-    - Mentoring
-    - pytest
-    - AI-assisted development
-    - Functional programming
-  - id: bk-deploys
-    text: Set up Git branching and Azure DevOps deployments across 3 environments and automated manual financial reporting with Databricks batch jobs
-    result: lower operational risk in reconciliation
-    technologies:
-    - Azure DevOps
     - CI/CD
+    - GitHub Actions
     - Databricks
-    - Git
-  - id: bk-lakehouse
-    text: Designed Spark pipelines on a Medallion architecture with date-based incremental loading and slowly changing dimensions on tables with 2 billion rows, published through Unity Catalog with lineage and access control
-    result: governed Gold tables for finance teams
-    technologies:
-    - Spark
-    - Medallion architecture
-    - Unity Catalog
-    - Data modeling
-    - Delta Lake
-    - SQL
-  - id: bk-genai
-    text: Added generative AI assistants to code generation, Spark query tuning and code review
-    result: shorter review cycles
-    technologies:
-    - Generative AI
-    - Spark
-    - Code review
-  - id: bk-hiring
-    text: Reviewed every pull request against a shared testing and naming standard
-    result: the 6 engineers share one way of working
-    technologies:
-    - Code review
-    - Git
-- id: foods
-  employer: Contoso Example Group
-  client: Lucerne Example Foods, Springfield
-  title: Expert Data Engineer
-  start: 2024-09
-  end: 2025-12
+- id: port
+  employer: Harbor and Finch
+  client: Saltmarsh Example Port
+  title: Lead Data Engineer
+  location: Springfield
+  start: 2024-02
+  end: 2025-07
   facts:
-  - id: fd-migration
-    text: Migrated 4 manual desktop workflows that failed almost daily to automated PySpark jobs on Databricks
-    result: sales analysis starts sooner, with results validated across 1,500 cases
+  - id: f-berth
+    text: Rebuilt vessel arrival pipelines with Spark and Delta Lake on Databricks
+    result: shrinking berth report delay from 6 hours to 20 minutes
     technologies:
-    - PySpark
-    - Databricks
-  - id: fd-assets
-    text: Engineered new data assets from raw ingestion to Gold tables in Delta Lake with Airflow scheduling and monitoring
-    result: manual processes became scheduled jobs
-    technologies:
+    - Spark
     - Delta Lake
+    - Databricks
+  - id: f-dags
+    text: Replaced 70 cron scripts with Airflow workflows and monitoring
+    result: so night failures reach the on-call engineer within 5 minutes
+    technologies:
     - Airflow
     - Monitoring
-  - id: fd-ingest
-    text: Built ingestion pipelines for CSV and Parquet files with Azure Data Factory, PySpark and SQL, deployed through CI/CD with Azure DevOps
-    result: new sources reach analysts in 2 days instead of 3 weeks
-    technologies:
-    - Azure Data Factory
-    - PySpark
-    - SQL
-    - CI/CD
-    - Azure DevOps
-  - id: fd-hiring
-    text: Partnered with the talent team to interview engineers and set the hiring bar
-    result: consistent technical interviews
+  - id: f-coach
+    text: Mentored 4 engineers through pairing and code review
+    result: enabling 2 of them to lead their own releases
     technologies:
     - Mentoring
-- id: drinks
-  employer: Contoso Example Group
-  client: Adatum Example Drinks, Springfield
-  title: Lead Data Engineer
-  start: 2023-07
-  end: 2024-08
-  facts:
-  - id: dr-lakehouse
-    text: Built a Lakehouse from scratch on Databricks that integrates 5 data sources into a Medallion architecture
-    result: one governed source for analysts
-    technologies:
-    - Databricks
-    - Medallion architecture
-    - Delta Lake
-  - id: dr-models
-    text: Designed fact and dimension models for Power BI and automated metadata cataloging, workflow orchestration and secret encryption
-    result: reports built on documented tables
-    technologies:
-    - Data modeling
-    - Power BI
-    - Databricks
-  - id: dr-rewards
-    text: Ran daily Azure Cosmos DB ingestion for a loyalty platform used in 18 countries
-    result: daily data available to the loyalty team
-    technologies:
-    - Azure Cosmos DB
-    - Monitoring
-  - id: dr-training
-    text: Delivered internal Lakehouse and data governance training and mentored junior engineers on Spark tuning
-    result: juniors tune their own jobs
-    technologies:
-    - Mentoring
-    - Spark
-  - id: dr-access
-    text: Defined access control and data lineage rules for the finance and loyalty tables
-    result: audits trace every table to its source
-    technologies:
-    - Access control
-    - Data lineage
-- id: pharma
-  employer: Litware Example Consulting
-  client: Proseware Example Pharma
-  title: Lead Data Engineer
-  location: Springfield (Remote)
-  start: 2023-03
-  end: 2023-05
-  facts:
-  - id: ph-stabilize
-    text: Stabilized legacy SQL logic in Databricks as technical lead during a leadership gap
-    result: critical planning data kept flowing
-    technologies:
-    - SQL
-    - Databricks
-  - id: ph-models
-    text: Turned tangled SQL scripts into dimensional data models for reporting
-    result: readable models for analysts
-    technologies:
-    - SQL
-    - Data modeling
-  - id: ph-handover
-    text: Documented the planning tables and handed them over to the permanent team
-    result: handover finished in 2 weeks
-    technologies:
-    - SQL
-  - id: ph-validate
-    text: Compared old and new outputs of the planning logic with the business owners
-    result: owners signed off 12 critical reports
+    - Code review
+  - id: f-customs
+    text: Added SQL data quality checks to customs manifests
+    result: catching 300 malformed records before the first filing season
     technologies:
     - SQL
     - Data quality
-- id: energy
-  employer: Fourth Coffee Example Tech
-  client: Woodgrove Example Energy
+- id: grocer
+  employer: Harbor and Finch
+  client: Pinecrest Example Grocers
   title: Senior Data Engineer
-  location: Springfield (Remote)
-  start: 2022-01
-  end: 2023-02
+  location: Springfield
+  start: 2022-06
+  end: 2024-01
   facts:
-  - id: en-elt
-    text: Engineered a cross-cloud ELT framework that moves incremental data into Azure Data Lake Storage with Azure Data Factory and watermarks
-    result: only new records are loaded each run
+  - id: f-stock
+    text: Designed data models for stock and waste in SQL
+    result: giving 120 store managers one shared view of spoilage
     technologies:
-    - Azure Data Factory
-    - Azure Data Lake Storage
+    - Data modeling
     - SQL
-  - id: en-layers
-    text: Developed Databricks processing for the Silver and Gold layers with schema enforcement and business rules
-    result: self-service aggregates for Power BI users
+  - id: f-forecast
+    text: Developed a Python demand forecast for fresh produce
+    result: lowering weekly waste by 11%
     technologies:
-    - Databricks
-    - PySpark
-    - Delta Lake
+    - Python
+    - Machine learning
+  - id: f-cost
+    text: Tuned Spark cluster sizes and file layouts
+    result: trimming the monthly compute bill by 34%
+    technologies:
+    - Spark
+    - Cost optimization
+  - id: f-docs
+    text: Wrote onboarding guides and ran weekly clinics
+    result: halving the time new analysts need to publish a first report
+    technologies:
+    - Documentation
+    - Mentoring
+- id: transit
+  employer: Harbor and Finch
+  client: Redwillow Example Transit
+  title: Data Engineer
+  location: Springfield
+  start: 2021-01
+  end: 2022-05
+  facts:
+  - id: f-gps
+    text: Streamed bus location events with Apache Kafka and Python
+    result: feeding arrival boards at 85 stops
+    technologies:
+    - Apache Kafka
+    - Python
+  - id: f-fares
+    text: Reconciled fare card records in SQL
+    result: recovering 3% of previously unmatched trips
+    technologies:
+    - SQL
     - Data quality
-  - id: en-alerts
-    text: Added load monitoring and alerts to the daily batches
-    result: failed loads are seen within 15 minutes
+  - id: f-tests
+    text: Introduced pytest suites and CI/CD checks
+    result: stopping broken schedule loads from reaching riders
     technologies:
-    - Monitoring
-  - id: en-schema
-    text: Wrote reusable ingestion templates for new sources with Azure Data Factory
-    result: a new source is added in 1 day
-    technologies:
-    - Azure Data Factory
-- id: fleet
-  employer: Alpine Example Analytics
-  client: Coho Example Buses and Humongous Example Fuel
+    - pytest
+    - CI/CD
+- id: solar
+  employer: Kestrel Works
+  client: Amberline Example Solar
   title: Data Scientist
   location: Remote
-  start: 2021-02
-  end: 2021-12
+  start: 2018-09
+  end: 2020-12
   facts:
-  - id: fl-value
-    text: Built machine learning models that forecast the resale value of used buses with web scraping and Monte Carlo simulations
-    result: informed a new leasing business
+  - id: f-panels
+    text: Trained fault detection models for solar inverters in Python
+    result: flagging failures 3 days earlier than manual rounds
     technologies:
     - Machine learning
     - Python
-    - Web scraping
-    - Monte Carlo simulation
-  - id: fl-treasury
-    text: Automated the main treasury report in R and Power BI and built self-service data products for the board
-    result: processing time fell from 2 weeks to 10 minutes
+  - id: f-weather
+    text: Modeled cloud cover effects in R
+    result: narrowing next-day generation estimates to within 6%
     technologies:
     - R
-    - Power BI
-  - id: fl-risk
-    text: Presented depreciation and risk scenarios from the simulations to leadership
-    result: pricing decisions used explicit risk ranges
+    - Statistics
+  - id: f-field
+    text: Presented fault detection results to field crews and investors
+    result: securing funding for 2 further sites
     technologies:
-    - Monte Carlo simulation
-- id: freelance
-  employer: Independent
-  title: Data Scientist and Analyst (Freelance)
+    - Stakeholder management
+- id: orchard
+  employer: Orchard Metrics
+  title: Data Analyst
   location: Springfield
-  start: 2011-01
-  end: 2021-01
+  start: 2016-03
+  end: 2018-08
   facts:
-  - id: fr-clients
-    text: Delivered exploratory analysis, machine learning and automated reporting to trade clients from 12 countries
-    result: found a fuel theft scheme worth about US$400,000
+  - id: f-harvest
+    text: Automated harvest yield dashboards with SQL and Power BI
+    result: saving agronomists 12 hours each week
     technologies:
-    - Machine learning
-    - R
+    - SQL
     - Power BI
-    - Excel
-  - id: fr-importer
-    text: Built Power BI, Excel and R reporting for a lighting importer during a supply crisis
-    result: owners tracked stock and cash every day
-    technologies:
-    - Power BI
-    - Excel
-    - R
-  - id: fr-teach
-    text: Trained owners and staff of small trading firms to use their reports
-    result: firms updated their own reports
-    technologies:
-    - Excel
-    - Power BI
-projects:
-- id: open-eval
-  name: Open Eval Kit (fictional)
-  url: https://example.com/open-eval-kit
-  facts:
-  - id: oe-library
-    text: Published an open-source Python library for LLM evaluation with 80 worked examples and pytest helpers
-    result: used by 2 internal teams
+  - id: f-soil
+    text: Scripted soil sample imports in Python
+    result: removing manual typing for 2,000 samples per season
     technologies:
     - Python
-    - LLM evaluation
-    - pytest
-  - id: oe-apps
-    text: Also builds unreleased personal software products for budgeting and education with generative AI
-    technologies:
-    - Generative AI
-    - TypeScript
-- id: history
-  name: Earlier career, credentials and publications
+- id: solo
+  employer: Independent
+  title: Freelance Developer
+  location: Springfield
+  start: 2014-01
+  end: 2016-02
   facts:
-  - id: hi-professor
-    text: Undergraduate finance professor at Example State University and Example City College from 2014 to 2017
-    technologies: []
-  - id: hi-contracts
-    text: Contracts manager at Example Hydro Authority from 2013 to 2018
-    technologies: []
-  - id: hi-systems
-    text: Systems technician in Springfield from 2005 to 2010, supporting Linux, MySQL and networks
+  - id: f-shops
+    text: Delivered inventory tools in Python and MySQL to 9 neighborhood shops
+    result: replacing paper ledgers
     technologies:
-    - Linux
+    - Python
     - MySQL
-  - id: hi-certs
-    text: Holds Example Data Cloud Data Engineer Professional 2025 and Spark Developer 2026, Example Cloud Solutions Architect Expert 2022, DevOps Engineer Expert 2022 and Data Engineer Associate 2022, an example brokerage markets certificate 2019 and an English test score of 100 out of 120 in 2019
+projects:
+- id: extras
+  name: Earlier career, community and writing
+  facts:
+  - id: f-earlier
+    text: High school physics teacher at Maple Hill Example School (2011–2013). Astronomy museum guide (2009–2010).
+    technologies: []
+  - id: f-side
+    text: 'Tide Table (example.com/tide-table): open Python library that checks retrieval answers against source pages, with 25 sample notebooks. Volunteer mentor at a weekend coding club for teenagers.'
     technologies:
-    - Spark
-  - id: hi-paper
-    text: Co-authored Doe and Roe 2015, Cash Sources and Investment, in the fictional Example Review of Finance, volume 7, pages 100 to 120
+    - Python
+    - Mentoring
+  - id: f-creds
+    text: 'Cloud: Example Cloud Machine Learning Engineer (2024); Example Data Platform Associate (2022). Writing: Doe, J. (2023), Notes on Honest Chatbots, Example Engineering Magazine, issue 18.'
     technologies: []
 technologies:
-- Python
-- SQL
-- R
-- TypeScript
-- Bash
-- PySpark
-- Spark
-- Delta Lake
-- Apache Kafka
-- Databricks
-- Unity Catalog
-- Medallion architecture
-- Data modeling
-- Azure Data Factory
-- Azure Data Lake Storage
-- Azure Cosmos DB
-- Azure DevOps
-- Amazon S3
-- Amazon Aurora
-- Airflow
-- CI/CD
-- GitHub Actions
-- Git
-- pytest
-- Code review
-- Functional programming
-- Scrum
-- Kanban
 - Agentic AI
-- Multi-agent orchestration
-- RAG
-- LLM evaluation
+- Airflow
+- Apache Kafka
+- CI/CD
+- Code review
+- Cost optimization
+- Data modeling
+- Data quality
+- Databricks
+- Delta Lake
+- Documentation
+- GitHub Actions
 - Guardrails
 - Human-in-the-loop
-- Context engineering
-- Prompt engineering
-- AI-assisted development
-- Generative AI
-- Data quality
-- Data lineage
-- Access control
-- Monitoring
-- Prototyping
-- Stakeholder management
-- Mentoring
-- COBOL migration
+- LLM evaluation
 - Machine learning
-- Monte Carlo simulation
-- Web scraping
-- Power BI
-- Excel
-- Linux
+- Mentoring
+- Monitoring
 - MySQL
+- Power BI
+- Prototyping
+- Python
+- R
+- RAG
+- SQL
+- Spark
+- Stakeholder management
+- Statistics
+- pytest
 education:
-- id: ai-course
-  institution: Example Data Academy
-  degree: Update Course (70h) – AI-Native Engineer (ongoing)
-  start: '2026'
-  end: '2029'
-- id: spark-ext
-  institution: Example Data Academy
-  degree: Academic Extension – Spark and Databricks (160h)
-  start: '2024'
-  end: '2026'
-- id: bsc-software
-  institution: Example Online University
-  degree: BSc in Software Engineering
-  start: '2023'
-  end: '2026'
 - id: msc
-  institution: Example Federal University
-  degree: MSc in Finance
-  start: '2013'
-  end: '2015'
+  institution: Example Institute of Technology
+  degree: MSc in Applied Statistics
+  start: '2019'
+  end: '2021'
+- id: cert
+  institution: Example Evening School
+  degree: Specialization in Cloud Computing
+  start: '2017'
+  end: '2018'
 - id: bsc
-  institution: Example State University
-  degree: BSc in Management
+  institution: Example Coastal University
+  degree: BSc in Physics
   start: '2007'
   end: '2011'
-courses: []
 certifications:
-- id: cloud-de
-  name: Example Data Cloud Data Engineer Professional
-  issuer: Example Data Cloud
-  year: 2025
-- id: architect
-  name: Example Cloud Solutions Architect Expert
+- id: mle
+  name: Example Cloud Machine Learning Engineer
   issuer: Example Cloud
-  year: 2022
+  year: 2024
 languages:
 - id: english
   name: English
@@ -463,10 +264,10 @@ languages:
   level: Intermediate
 action_verbs:
 - Built
-- Migrated
 - Designed
-- Led
-- Automated
+- Shipped
+- Rebuilt
+- Mentored
 target_roles:
 - Forward Deployed Engineer
 - Senior Data Engineer

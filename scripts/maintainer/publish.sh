@@ -147,8 +147,10 @@ JSON
 
   say "Attach the example PDFs so visitors can see a result"
   out="$(mktemp -d)"; TMP_FILES+=("$out")
-  for cv in forward-deployed-engineer:en senior-data-engineer:en senior-data-engineer:pt-br; do
-    run python -m cvkit build --root examples/john-doe --role "${cv%:*}" --lang "${cv#*:}" --out "$out"
+  for role in forward-deployed-engineer senior-data-engineer; do
+    for lang in en pt-br; do
+      run python -m cvkit build --root examples/john-doe --role "$role" --lang "$lang" --out "$out"
+    done
   done
   if [ "${DRY_RUN:-0}" != "1" ]; then
     run gh release upload "$TAG" "$out"/*.pdf --repo "$REPO" --clobber

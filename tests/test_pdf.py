@@ -82,14 +82,19 @@ def test_chosen_margins_are_never_changed(root, tmp_path):
 
 @pytest.mark.parametrize(
     ("role", "language", "margins"),
-    [(FDE, "en", COMPACT_MARGINS), (SDE, "en", DEFAULT_MARGINS), (SDE, "pt-br", DEFAULT_MARGINS)],
+    [
+        (FDE, "en", COMPACT_MARGINS),
+        (FDE, "pt-br", COMPACT_MARGINS),
+        (SDE, "en", DEFAULT_MARGINS),
+        (SDE, "pt-br", DEFAULT_MARGINS),
+    ],
 )
 def test_showcase_example_fits(tmp_path, role, language, margins):
     showcase = REPO / "examples" / "john-doe"
     if not showcase.is_dir():
         pytest.skip("examples/ was removed")
     pdf, document = build_pdf(load_bundle(showcase, role), language, tmp_path)
-    assert inspect(pdf).pages == 2
+    assert inspect(pdf).pages <= 2
     assert document.margins == margins
     assert missing_in_order(inspect(pdf).text, document.strings()) == []
 

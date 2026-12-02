@@ -1,136 +1,99 @@
 language: pt-br
 headline: Engenheiro de Dados Sênior | Spark, SQL e Databricks
-summary: Engenheiro de dados que constrói pipelines Spark e SQL no Databricks com Delta Lake, projeta modelos de dados dimensionais, constrói verificações de qualidade de dados e orienta engenheiros. Mestrado (MSc) em Finanças.
+summary: Engenheiro de dados que constrói pipelines Spark no Databricks, projeta modelos de dados em SQL, adiciona verificações de qualidade de dados e orienta engenheiros.
 skill_groups:
 - name: Linguagens
   skills:
   - Python
-  - PySpark
   - SQL
-- name: Plataforma de Dados
+- name: Plataformas
   skills:
   - Spark
   - Delta Lake
   - Databricks
-  - Unity Catalog
   - Airflow
-  - Azure Data Factory
+  - Apache Kafka
 - name: Práticas
   skills:
   - Data modeling
   - Data quality
   - CI/CD
-  - Azure DevOps
   - pytest
   - Monitoring
+  - Code review
   - Mentoring
+  - Cost optimization
 experiences:
-- id: credit
-  title: Engenheiro de Dados de IA Especialista
+- id: port
+  title: Engenheiro de Dados Líder
   bullets:
-  - id: sde-mainframe
+  - id: sde-berth
     facts:
-    - cr-mainframe
-    text: Migrei bancos de dados COBOL de mainframes locais para o Databricks com PySpark e workflows agendados, com totais validados nos centavos pelas áreas de negócio e por administradores de banco de dados.
-  - id: sde-quality
+    - f-berth
+    text: Reconstruí os pipelines de chegada de navios com Spark e Delta Lake no Databricks, reduzindo o atraso do relatório de atracação de 6 horas para 20 minutos.
+  - id: sde-dags
     facts:
-    - cr-quality
-    text: Construí e documentei uma biblioteca Python interna de verificações de qualidade de dados que os times de engenharia instalam nos clusters em um único passo.
-  tech:
-  - PySpark
-  - Databricks
-  - Data quality
-- id: bank
-  title: Tech Lead de Engenharia de Dados de IA
-  bullets:
-  - id: sde-team
+    - f-dags
+    text: Substituí 70 scripts cron por workflows em Airflow com monitoramento, para que falhas noturnas cheguem ao engenheiro de plantão em até 5 minutos.
+  - id: sde-coach
     facts:
-    - bk-team
-    text: Liderei um time de 6 engenheiros em um banco regulado, orientando-o em programação funcional, pytest e desenvolvimento assistido por IA até que passasse a trabalhar sem direção diária.
-  - id: sde-deploys
+    - f-coach
+    text: Orientei 4 engenheiros com pareamento e revisão de código, capacitando 2 deles a liderar as próprias entregas.
+  - id: sde-customs
     facts:
-    - bk-deploys
-    text: Estruturei o branching Git e os deploys via Azure DevOps em 3 ambientes e automatizei relatórios financeiros manuais com rotinas em lote, reduzindo o risco operacional na conciliação.
-  - id: sde-billions
-    facts:
-    - bk-lakehouse
-    text: Projetei pipelines Spark em arquitetura Medallion com carga incremental por data e dimensões de mudança lenta em tabelas com 2 bilhões de linhas, publicando tabelas Gold governadas com linhagem e controle de acesso.
+    - f-customs
+    text: Adicionei verificações de qualidade de dados em SQL aos manifestos alfandegários, detectando 300 registros malformados antes da primeira temporada de declarações.
   tech:
   - Spark
-  - SQL
-  - Databricks
-  - Delta Lake
-  - Azure DevOps
-- id: foods
-  title: Engenheiro de Dados Especialista
-  bullets:
-  - id: sde-workflows
-    facts:
-    - fd-migration
-    text: Migrei 4 fluxos manuais em desktop que falhavam quase diariamente para rotinas PySpark automatizadas, validadas em 1.500 casos, para que a análise de vendas comece antes.
-  - id: sde-assets
-    facts:
-    - fd-assets
-    text: Desenvolvi novos ativos de dados da ingestão bruta até tabelas Gold em Delta Lake, transformando processos manuais em rotinas Airflow agendadas e monitoradas.
-  - id: sde-ingest
-    facts:
-    - fd-ingest
-    text: Construí a ingestão de CSV e Parquet com Azure Data Factory, PySpark e SQL, com deploy por CI/CD, para que novas fontes cheguem aos analistas em 2 dias em vez de 3 semanas.
-  tech:
-  - PySpark
-  - SQL
   - Delta Lake
   - Airflow
-  - Azure Data Factory
-  - Azure DevOps
-- id: drinks
-  title: Engenheiro de Dados Líder
-  bullets:
-  - id: sde-scratch
-    facts:
-    - dr-lakehouse
-    text: Construí do zero um Lakehouse que integra 5 fontes de dados em arquitetura Medallion, dando aos analistas uma fonte única e governada.
-  - id: sde-models
-    facts:
-    - dr-models
-    text: Projetei modelos de fatos e dimensões para Power BI e automatizei a catalogação de metadados, a orquestração e a criptografia de segredos, para que os relatórios se apoiem em tabelas documentadas.
-  - id: sde-training
-    facts:
-    - dr-training
-    text: Ministrei treinamentos de Lakehouse e governança de dados e orientei engenheiros juniores a ajustar suas próprias rotinas Spark.
-  tech:
   - Databricks
-  - Delta Lake
-  - Azure Cosmos DB
-  - Power BI
-- id: pharma
-  title: Engenheiro de Dados Líder
-  bullets:
-  - id: sde-readable
-    facts:
-    - ph-models
-    text: Transformei scripts SQL emaranhados em modelos de dados dimensionais que os analistas conseguem ler.
-  tech:
-  - SQL
-- id: energy
+- id: grocer
   title: Engenheiro de Dados Sênior
   bullets:
-  - id: sde-layers
+  - id: sde-stock
     facts:
-    - en-layers
-    text: Desenvolvi o processamento das camadas Silver e Gold com validação de schema e regras de negócio, gerando agregados de autoatendimento para usuários de Power BI.
+    - f-stock
+    text: Projetei modelos de dados de estoque e desperdício em SQL, dando a 120 gerentes de loja uma visão compartilhada das perdas por deterioração.
+  - id: sde-cost
+    facts:
+    - f-cost
+    text: Ajustei o tamanho dos clusters Spark e a organização dos arquivos, cortando a conta mensal de computação em 34%.
+  - id: sde-docs
+    facts:
+    - f-docs
+    text: Escrevi guias de integração e conduzi plantões semanais de dúvidas, reduzindo pela metade o tempo para novos analistas publicarem o primeiro relatório.
   tech:
-  - PySpark
-  - Databricks
-  - Delta Lake
+  - SQL
+  - Data modeling
+- id: transit
+  title: Engenheiro de Dados
+  bullets:
+  - id: sde-gps
+    facts:
+    - f-gps
+    text: Transmiti eventos de localização de ônibus com Apache Kafka e Python, alimentando painéis de chegada em 85 pontos.
+  - id: sde-fares
+    facts:
+    - f-fares
+    text: Conciliei registros de bilhetagem em SQL, recuperando 3% das viagens antes sem correspondência.
+  - id: sde-tests
+    facts:
+    - f-tests
+    text: Introduzi suítes pytest e verificações de CI/CD, impedindo que cargas de horários quebradas chegassem aos passageiros.
+  tech:
+  - Apache Kafka
+  - Python
+  - SQL
 education:
 - id: msc
-  title: Mestrado em Finanças
+  title: Mestrado em Estatística Aplicada
+- id: cert
+  title: Especialização em Computação em Nuvem
 - id: bsc
-  title: Bacharelado em Administração
+  title: Bacharelado em Física
 certifications:
-- id: cloud-de
-- id: architect
+- id: mle
 languages:
 - id: english
   title: Inglês

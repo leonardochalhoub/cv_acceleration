@@ -1,376 +1,212 @@
 judgments:
 - item: headline
-  text: Forward Deployed Engineer Principal | Agentic AI | Databricks | Lakehouse
-  fingerprint: f6dc9701dc7df4496aa9d1206f9207bfc19d6a596296c8a326690c96407662f3
+  text: Forward Deployed Engineer | Applied AI | Python
+  fingerprint: 9b5a5cbefac6c0db4196bb47a1d76cb32f9e9a438f5013ebde5ea0d70174554c
   supported: true
 - item: summary
-  text: Forward Deployed Engineer Principal with 15+ years across finance, data science and data engineering,
-    building agentic AI solutions on Databricks. Led a team of 6 engineers to independence while automating
-    financial reporting at a bank, and migrated mainframe COBOL data for a credit client. Skilled in PySpark,
-    Delta Lake, Unity Catalog and Azure; MSc in Finance.
-  fingerprint: 93d58f4f7f41dd4e2aa37efe09509b338d35705062a4cf16dbf08f4c74d745a1
+  text: Forward Deployed Engineer who sits with customers and turns their problems into working software.
+    Built an agentic AI assistant in Python with RAG, designs LLM evaluation and guardrails, and brings
+    data experience from healthcare, ports, retail, transit and solar energy.
+  fingerprint: 13520989267ffd7127539c688887994641cf49913017c00a5049d6d8dd646ba1
   supported: true
 - item: earlier
-  text: Undergraduate finance professor at Example State University and Example City College (2014–2017).
-    Contracts manager at Example Hydro Authority (2013–2018). Systems technician in Springfield, supporting
-    Linux, MySQL and networks (2005–2010).
-  fingerprint: 4dc1626b0f465b90c2bbb010b887ac1ddb454fdeb1447291bc8d13a0773f2f86
+  text: High school physics teacher at Maple Hill Example School (2011–2013). Astronomy museum guide (2009–2010).
+  fingerprint: 79faf48251d4a6160927147f5b5dbc245f71e87d4458af9c7760019ebbc3c3e7
   supported: true
-- item: open-source
-  text: 'Open Eval Kit (example.com/open-eval-kit): open-source Python library for LLM evaluation with
-    80 worked examples and pytest helpers, used by 2 internal teams. . Also builds unreleased personal
-    software products for budgeting and education with generative AI.'
-  fingerprint: 6ffd969a09cc33b6e6eefc12e772caefd920397a18e66ee3f769d74d629e8c0e
+- item: side
+  text: 'Tide Table (example.com/tide-table): open Python library that checks retrieval answers against
+    source pages, with 25 sample notebooks. . Volunteer mentor at a weekend coding club for teenagers.'
+  fingerprint: ae683617bf88ec7fe7fbe12c2df4cd70cb03487c6d1b5831b77d48f205b0110f
   supported: true
-- item: credentials
-  text: 'Example Data Cloud: Data Engineer Professional (2025), Spark Developer (2026). . Example Cloud:
-    Solutions Architect Expert, DevOps Engineer Expert, Data Engineer Associate (all 2022). . Finance
-    and Language: Example brokerage markets certificate (2019); English test score 100/120 (2019). . Publications:
-    Doe and Roe (2015), Cash Sources and Investment, Example Review of Finance 7, 100–120.'
-  fingerprint: 45fa3fe1f4e132d814413ede8a576446f2d9f7500afa97b0de676a0f2c53f895
+- item: creds
+  text: 'Cloud: Example Cloud Machine Learning Engineer (2024); Example Data Platform Associate (2022).
+    . Writing: Doe, J. (2023), Notes on Honest Chatbots, Example Engineering Magazine, issue 18.'
+  fingerprint: 7d877ca5f28d9003f78e3dc061498cff2e4282489d5ca1de20f4a37581319b26
   supported: true
-- item: fde-questions
-  text: Build agentic AI solutions in Python on Databricks with RAG that turn plain-language questions
-    from managers and executives into queries and data stories, with tables and charts suited to each
-    question.
-  fingerprint: 3746df23e66a0118bd8e570485778bd4058fbb774096f0e17f2228df1767c9ea
+- item: fde-clinic
+  text: Built an agentic AI scheduling assistant in Python with RAG over clinic policies, taking it from
+    prototype to 14 clinics in 5 months.
+  fingerprint: fadf0400780ac83fecea64ecaf79ee840d098346bae6ad24ed048a10c31b6147
   supported: true
   action_verb: true
   result: true
   relevant: true
   concise: true
-- item: fde-supervisor
-  text: Design supervisor agents and specialist workers with context engineering, LLM evaluation and guardrails,
-    alongside business stakeholders and 3 data engineers, so risky answers get human-in-the-loop review
-    before release.
-  fingerprint: d5a170646327b4595b6ef30430ed2183343649211fdb79b1e906f02e774d0fd6
+- item: fde-evals
+  text: Designed LLM evaluation suites, guardrails and a human-in-the-loop queue, cutting wrong booking
+    answers from 9% to 2%.
+  fingerprint: d419e7e1afce4428eb283b47c3bd3e06a4b857285724e52ab180dab514e63197
   supported: true
   action_verb: true
   result: true
   relevant: true
   concise: true
-- item: fde-demos
-  text: Presented working prototypes to executive sponsors in weekly demos, taking 2 prototypes to production
-    in the first 8 weeks.
-  fingerprint: cda35ad00998f3c028e0c6781de3fdc6dbff566ae2ac009f9407039022549cca
+- item: fde-onsite
+  text: Worked on site with nurse and clinic manager stakeholders, turning 40 observed pain points into
+    a ranked prototype backlog.
+  fingerprint: 4fb90b3d4d887651985c78fbd2997c6c029e12aa9d2ca28a96613f3465680506
   supported: true
   action_verb: true
   result: true
   relevant: true
   concise: true
-- item: fde-enable
-  text: Coached client analysts to write their own questions and check the agents' answers, leaving 6
-    analysts able to use the solution without help.
-  fingerprint: a57dfcf1a0d0713d74dddc692355ee8b0965bd33c81bfc4c98a6a56d197371aa
+- item: fde-ship
+  text: Shipped releases through CI/CD with GitHub Actions and Databricks jobs, moving from monthly to
+    weekly deliveries.
+  fingerprint: 17805506c10d1f50b6c8d6658fb9259497c8988d335c5cff0b6397922973d5ca
   supported: true
   action_verb: true
   result: true
   relevant: true
   concise: true
-- item: fde-mainframe
-  text: Migrated COBOL databases from on-premises mainframes to Databricks with PySpark and scheduled
-    workflows, with totals validated to the cent by business teams and database administrators.
-  fingerprint: 151db081335a055ce32237dc2e068198c586fa0353ace1c4ff868376071106a6
+- item: fde-berth
+  text: Rebuilt vessel arrival pipelines with Spark and Delta Lake on Databricks, shrinking berth report
+    delay from 6 hours to 20 minutes.
+  fingerprint: 1300d5b0368e9995f4614fa6d1946feba472886efc0648f66b5f234605eb28ce
   supported: true
   action_verb: true
   result: true
   relevant: true
   concise: true
-- item: fde-quality
-  text: Built and documented an internal Python library for data quality checks that engineering teams
-    install on clusters in one step.
-  fingerprint: 8c572552f7a3e576b6dda3118b80e6023178ec78d0498053262f912464823458
+- item: fde-dags
+  text: Replaced 70 cron scripts with Airflow workflows and monitoring, so night failures reach the on-call
+    engineer within 5 minutes.
+  fingerprint: c1611d0df1a83dd6f7e288cd4deffa1970dfcf06ffbd9864f33041bfeac73327
   supported: true
   action_verb: true
   result: true
   relevant: true
   concise: true
-- item: fde-streams
-  text: Built Medallion pipelines that ingest Amazon S3 files into Unity Catalog, stream them through
-    Apache Kafka into Amazon Aurora and model slowly changing dimensions on Silver, keeping dimension
-    history for audit.
-  fingerprint: 250923d57b8deccacc6cf11952071f4cd1f26294bc6f8e370ba6388afc920b83
+- item: fde-coach
+  text: Mentored 4 engineers through pairing and code review, enabling 2 of them to lead their own releases.
+  fingerprint: cac45717d5d706441a84b3ad199461e205c1514b1e38b6f31900d97693a8efbc
   supported: true
-  action_verb: true
-  result: true
-  relevant: true
-  concise: true
-- item: fde-coverage
-  text: Raised code quality with functional PySpark, documented functions and AI-assisted development,
-    reaching 95% pytest coverage.
-  fingerprint: 72746951e55a6e47b23ac1c9d31f752b5435cf58bf309adf7251d6a8822fe961
-  supported: true
-  action_verb: true
-  result: true
-  relevant: true
-  concise: true
-- item: fde-ritual
-  text: Ran Scrum planning and reviews for a data squad of 5 engineers, making delivery dates visible
-    to business teams.
-  fingerprint: c2cd193ef2a37afad91ed3abcc5aaa24068433368911a5e88a233afc3f9ed3cc
-  supported: true
-  reason: 'relevant: routine Scrum facilitation adds little for a forward deployed, agentic AI role.'
+  reason: Internal engineer mentoring does not bear on customer-facing or applied AI delivery.
   action_verb: true
   result: true
   relevant: false
   concise: true
-- item: fde-team
-  text: Led a team of 6 engineers to work without daily direction by coaching functional programming,
-    pytest and AI-assisted development in a regulated bank.
-  fingerprint: 4f8b51edb909c2a5480bd04741a0e0a0b91e1168adbfefba1c3016975b680ae8
+- item: fde-customs
+  text: Added SQL data quality checks to customs manifests, catching 300 malformed records before the
+    first filing season.
+  fingerprint: 2248ddbbd540326621a1963300e5f832b827eb025c76519c80e4edc2b7e99b17
   supported: true
-  action_verb: true
-  result: true
-  relevant: true
-  concise: true
-- item: fde-deploys
-  text: Set up Git branching and Azure DevOps deployments across 3 environments and automated manual financial
-    reporting with batch jobs, lowering operational risk in reconciliation.
-  fingerprint: 4cc4557de8fc35d626d192152df1214240a83575bc05f3a8b7c0dbfe08c46080
-  supported: true
-  action_verb: true
-  result: true
-  relevant: true
-  concise: true
-- item: fde-billions
-  text: Designed Spark pipelines on a Medallion architecture with date-based incremental loading and slowly
-    changing dimensions on tables with 2 billion rows, publishing governed Gold tables with lineage and
-    access control.
-  fingerprint: 12535f4f763fc5db3ecbc1bc238e2284bd480e01253232217a7e9f8c68bef3fd
-  supported: true
-  action_verb: true
-  result: true
-  relevant: true
-  concise: true
-- item: fde-assist
-  text: Added generative AI assistants to code generation, Spark query tuning and code review, shortening
-    review cycles.
-  fingerprint: c114a98904fa73d9981d550dfa5d68626a8c585227612bb22b871aa416d19f9b
-  supported: true
-  action_verb: true
-  result: true
-  relevant: true
-  concise: true
-- item: fde-standard
-  text: Reviewed pull requests against a shared testing and naming standard, giving the 6 engineers one
-    common way of working.
-  fingerprint: c3e13947d629ed6222a27ea4d3b757c541583eca9e47702a97e84332718e7e4e
-  supported: true
-  reason: 'relevant: internal pull request review standard is marginal for this role.'
+  reason: SQL checks on customs manifests have only a weak link to this role and its keywords.
   action_verb: true
   result: true
   relevant: false
   concise: true
-- item: fde-workflows
-  text: Migrated 4 manual desktop workflows that failed almost daily to automated PySpark jobs, validated
-    across 1,500 cases, so sales analysis starts sooner.
-  fingerprint: 78b261f148ae74f0bad593cc427a4d6953595942434a04ac020a87d1bfc66495
+- item: fde-stock
+  text: Designed data models for stock and waste in SQL, giving 120 store managers one shared view of
+    spoilage.
+  fingerprint: 5635b3173bbc826fcb8ce8f22a8671cc72262a6d2cb835e6f8adea9c92db82f1
   supported: true
-  action_verb: true
-  result: true
-  relevant: true
-  concise: true
-- item: fde-assets
-  text: Engineered new data assets from raw ingestion to Gold tables in Delta Lake, turning manual processes
-    into scheduled and monitored Airflow jobs.
-  fingerprint: c1e625468d933a07a43803dcf7ebb035e10fb6333b11cb3e3b6917d326f4ab45
-  supported: true
-  reason: 'relevant: generic pipeline work with no tie to the role focus; concise: "new data assets" is
-    vague.'
-  action_verb: true
-  result: true
-  relevant: false
-  concise: false
-- item: fde-ingest
-  text: Built CSV and Parquet ingestion with Azure Data Factory, PySpark and SQL, deployed through CI/CD,
-    so new sources reach analysts in 2 days instead of 3 weeks.
-  fingerprint: 860fd72649f0e8a98c2962a683e593ed8c6c5a4c77d029bd2d822b30f612398e
-  supported: true
-  action_verb: true
-  result: true
-  relevant: true
-  concise: true
-- item: fde-hiring
-  text: Partnered with the talent team to interview engineers and set a consistent technical hiring bar.
-  fingerprint: f79f590a714989231dd290d9afd79d42dbc7606e5ca22433dadb62491c24a3f8
-  supported: true
-  reason: 'relevant: interviewing and hiring bar do not matter much for a forward deployed engineer role.'
+  reason: SQL data modeling for reporting is only marginally relevant to a forward deployed AI role.
   action_verb: true
   result: true
   relevant: false
   concise: true
-- item: fde-scratch
-  text: Built a Lakehouse from scratch that integrates 5 data sources into a Medallion architecture, giving
-    analysts one governed source.
-  fingerprint: 03d4b2fea516d951aa77a91d3a9e66ec3fc31782149a1c9d0b5299fbc62c1494
+- item: fde-forecast
+  text: Developed a Python demand forecast for fresh produce, lowering weekly waste by 11%.
+  fingerprint: 0cfc99ae5e0e75b088ffbae87c64c89b90c9d1697c15e88ef1fe3369bac4fd2f
   supported: true
   action_verb: true
   result: true
   relevant: true
   concise: true
-- item: fde-models
-  text: Designed fact and dimension models for Power BI and automated metadata cataloging, orchestration
-    and secret encryption, so reports rest on documented tables.
-  fingerprint: 9d763796a3d836c2bba5cefda5139040b047684521d67a3602f79b7e6489b29c
+- item: fde-cost
+  text: Tuned Spark cluster sizes and file layouts, trimming the monthly compute bill by 34%.
+  fingerprint: 76db193a6355d4ed755335f7a0eebb63a8b5222bda76361ee4d60dae7279c6bd
   supported: true
-  reason: 'relevant: BI modeling, cataloging and secret encryption are marginal for this role.'
+  reason: Spark cost tuning is infrastructure optimization with little bearing on this role.
   action_verb: true
   result: true
   relevant: false
   concise: true
-- item: fde-rewards
-  text: Ran daily Azure Cosmos DB ingestion for a loyalty platform used in 18 countries, delivering data
-    to the loyalty team every day.
-  fingerprint: 1ff417a6796b3417d963e131c99b4e3f7c8d3c559ffde230f3f54ac6c3862efd
+- item: fde-docs
+  text: Wrote onboarding guides and ran weekly clinics, halving the time new analysts need to publish
+    a first report.
+  fingerprint: 551941e110083f5bbe805cf6527272a2bd6cff099e8b645b740da87188621160
   supported: true
-  reason: 'relevant: routine daily ingestion operations; concise: "delivering data to the loyalty team
-    every day" repeats "Ran daily ... ingestion".'
-  action_verb: true
-  result: true
-  relevant: false
-  concise: false
-- item: fde-training
-  text: Delivered Lakehouse and data governance training and mentored junior engineers to tune their own
-    Spark jobs.
-  fingerprint: 1284ea5856e87fa6d4f3a11ab801cd7b0ead964f5a36fd61fe61a60b05986453
-  supported: true
-  action_verb: true
-  result: true
-  relevant: true
-  concise: true
-- item: fde-access
-  text: Defined access control and data lineage rules for finance and loyalty tables, so audits trace
-    every table to its source.
-  fingerprint: 89806e402ead5ddf0427908551ae53a8dfd7fe39ab0459ac4875c693fcd0697e
-  supported: true
-  reason: 'relevant: table access and lineage rules are marginal for this role.'
+  reason: Analyst onboarding guides are only marginally relevant to building and deploying AI solutions
+    with customers.
   action_verb: true
   result: true
   relevant: false
   concise: true
-- item: fde-stabilize
-  text: Stabilized legacy SQL logic as technical lead during a leadership gap, keeping critical planning
-    data flowing.
-  fingerprint: 5668be791878b5bd6f4de1fbbb51bffa2ed2943b55518af3251ec03ae8c79d79
+- item: fde-gps
+  text: Streamed bus location events with Apache Kafka and Python, feeding arrival boards at 85 stops.
+  fingerprint: a661916798aa061171263cb98802cba9dfe6058ab51fbd6f25ad662829a34530
   supported: true
   action_verb: true
   result: true
   relevant: true
   concise: true
-- item: fde-readable
-  text: Turned tangled SQL scripts into dimensional data models that analysts can read.
-  fingerprint: 2f58a1feaf541929d48f425be72c3b8a37efd1b0d1162d33b2c04e69f9a58c22
+- item: fde-fares
+  text: Reconciled fare card records in SQL, recovering 3% of previously unmatched trips.
+  fingerprint: a82876ee3893f0a5fb521bc7c1789252bd5d46d9efa467cc6b39b8c6f5b7d867
   supported: true
-  reason: 'relevant: SQL script remodeling for reporting is marginal for this role.'
+  reason: SQL fare record reconciliation has little bearing on this role.
   action_verb: true
   result: true
   relevant: false
   concise: true
-- item: fde-handover
-  text: Documented the planning tables and handed them over to the permanent team, finishing the transfer
-    in 2 weeks.
-  fingerprint: 44563c265c40c9338951b6d012025bb871104aa6e9bee336f5cc07141dec26b0
+- item: fde-tests
+  text: Introduced pytest suites and CI/CD checks, stopping broken schedule loads from reaching riders.
+  fingerprint: eb94d38195e0dd62a9a39753d92c3d2fb55fa40cddb16c2f4145980d2bafcffa
   supported: true
   action_verb: true
   result: true
   relevant: true
   concise: true
-- item: fde-signoff
-  text: Compared old and new outputs of the planning logic with business owners until they signed off
-    12 critical reports.
-  fingerprint: 98e74db3d8907ed7ad2ef664b70513a995f9ca37dc3781dc43047db36ee513ce
+- item: fde-panels
+  text: Trained fault detection models for solar inverters in Python, flagging failures 3 days earlier
+    than manual rounds.
+  fingerprint: 1fcbe1b3a446968b2a8048c1fc421a7eb642c3d25963f57951040bbb60945ae6
   supported: true
   action_verb: true
   result: true
   relevant: true
   concise: true
-- item: fde-elt
-  text: Engineered a cross-cloud ELT framework with Azure Data Factory and watermarks that loads only
-    new records into Azure Data Lake Storage on each run.
-  fingerprint: bc3504fd3e6cff44c291f0a8fef0d50daa2bec67a5660edbfc4531dc153c3d31
+- item: fde-weather
+  text: Modeled cloud cover effects in R, narrowing next-day generation estimates to within 6%.
+  fingerprint: 3780b496e93d35d991128d7556e467671da1a0a3a76814724d0572e942258d49
   supported: true
-  reason: 'relevant: cross-cloud ELT framework has no tie to the role focus.'
+  reason: Statistical modeling of cloud cover in R does not match this role's focus or keywords.
   action_verb: true
   result: true
   relevant: false
   concise: true
-- item: fde-layers
-  text: Developed Silver and Gold processing with schema enforcement and business rules, producing self-service
-    aggregates for Power BI users.
-  fingerprint: 832261685e7c4b205117db8d07bd5dfb691d4300d101fd8cd65cd9eaabb12568
+- item: fde-field
+  text: Presented fault detection results to field crews and investors, securing funding for 2 further
+    sites.
+  fingerprint: b704fe08d0c71b26a34b148660fccbb73b40b59b234263ec98940abe3752105b
   supported: true
-  reason: 'relevant: generic Silver and Gold layer processing is marginal for this role.'
+  action_verb: true
+  result: true
+  relevant: true
+  concise: true
+- item: fde-harvest
+  text: Automated harvest yield dashboards with SQL and Power BI, saving agronomists 12 hours each week.
+  fingerprint: 29de65cc337bd9c2a82fef11f8b6d49b3efb98ba4790d1af2f626628766bc2a8
+  supported: true
+  reason: SQL and Power BI dashboard work is analyst work with little bearing on this role.
   action_verb: true
   result: true
   relevant: false
   concise: true
-- item: fde-alerts
-  text: Added load monitoring and alerts to the daily batches, so failed loads are seen within 15 minutes.
-  fingerprint: 9b01d166948eccea780afdb6776337c73996b673f65480794b48d58867b5f576
+- item: fde-soil
+  text: Scripted soil sample imports in Python, removing manual typing for 2,000 samples per season.
+  fingerprint: 3d887e4586f50968513f88fec1506d4f56f20945ec4b9261621edd7b79f1eb58
   supported: true
-  reason: 'relevant: batch load monitoring is marginal for this role.'
+  reason: A small, old import script adds little for this role beyond naming Python.
   action_verb: true
   result: true
   relevant: false
   concise: true
-- item: fde-templates
-  text: Wrote reusable Azure Data Factory ingestion templates, so each new source is added in 1 day.
-  fingerprint: fde075af7eca745bd43efd2888c1be3ab539670a1c4c091b2ebd6098f48566f5
-  supported: true
-  reason: 'relevant: reusable Azure Data Factory ingestion templates are marginal for this role.'
-  action_verb: true
-  result: true
-  relevant: false
-  concise: true
-- item: fde-resale
-  text: Built machine learning models with web scraping and Monte Carlo simulations to forecast used bus
-    resale value, informing a new leasing business.
-  fingerprint: fe969c576205260a3202adc5e2c5f842fa79ef16eaea296cd5615843aeee4ffd
-  supported: true
-  action_verb: true
-  result: true
-  relevant: true
-  concise: true
-- item: fde-treasury
-  text: Automated the main treasury report in R and Power BI, cutting processing time from 2 weeks to
-    10 minutes, and built self-service data products for the board.
-  fingerprint: 4cfe7ec957952cab265790787e8d23d1f1a268566df04ec93fdfbbd5d4b5c50a
-  supported: true
-  action_verb: true
-  result: true
-  relevant: true
-  concise: true
-- item: fde-risk
-  text: Presented depreciation and risk scenarios from the simulations to leadership, grounding pricing
-    decisions in explicit risk ranges.
-  fingerprint: c8f0d4dd0f123514eec1175ca5a77da4d05545cfc5ebe3bac6acab847957ba9a
-  supported: true
-  action_verb: true
-  result: true
-  relevant: true
-  concise: true
-- item: fde-freelance
-  text: Delivered exploratory analysis, machine learning and automated reporting to trade clients from
-    12 countries and found a fuel theft scheme worth about US$400,000.
-  fingerprint: 73a569f66920ffdf5d1ce391687c39ba1918c60d1b744e98162522a6493d1781
-  supported: true
-  action_verb: true
-  result: true
-  relevant: true
-  concise: true
-- item: fde-importer
-  text: Built Power BI, Excel and R reporting for a lighting importer during a supply crisis, letting
-    owners track stock and cash every day.
-  fingerprint: 57fea4b81418cde899d2c3144b3eb31235422edec8f1c0a7bdd4f2f4cd658684
-  supported: true
-  action_verb: true
-  result: true
-  relevant: true
-  concise: true
-- item: fde-teach
-  text: Trained owners and staff of small trading firms in Excel and Power BI, so each firm could update
-    its own reports.
-  fingerprint: 1f362225e7f7c3873be562c67508848b2090225664216ad396618e6e4ff90592
+- item: fde-shops
+  text: Delivered inventory tools in Python and MySQL to 9 neighborhood shops, replacing paper ledgers.
+  fingerprint: 015d46dcf9e1ea4ce30f0567ef71bf762a0a5c90c323d1fd66e0b939c591378e
   supported: true
   action_verb: true
   result: true
