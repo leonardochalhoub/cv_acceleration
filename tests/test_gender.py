@@ -60,7 +60,7 @@ def test_english_only_users_never_need_it(root):
 def test_skill_names_use_the_labels_file(root):
     bundle = load_bundle(root, FDE)
     line = skills_line(bundle.cvs["pt-br"], labels(), "masculine")
-    assert "Engenharia Agêntica com IA" in line
+    assert "IA Agêntica" in line
 
 
 def test_changing_gender_makes_translated_judgments_stale(root, tmp_path):
