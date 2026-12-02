@@ -23,6 +23,9 @@
 ((* for section in doc.sections *))
 \vspace{4pt}{\bfseries ((( section.heading )))}\par\vspace{1pt}\hrule\vspace{3pt}
 ((* for block in section.blocks *))
+((* if block.rule *))
+\vspace{3pt}\hrule\vspace{5pt}
+((* endif *))
 ((* if block.title *))
 \textbf{((( block.title )))}((* if block.detail *)) ((( block.detail )))((* endif *))\par
 ((* endif *))

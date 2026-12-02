@@ -1,7 +1,10 @@
 from cvkit.models import Cv, load_labels
 from cvkit.render import (
+    Block,
     Document,
     Part,
+    Section,
+    company,
     employer_line,
     latex_escape,
     localized,
@@ -37,3 +40,12 @@ def test_location_and_client_marker_are_translated_but_names_are_not():
     assert localized("Remote", cv, labels, "masculine") == "Remoto"
     line = employer_line("Remote Co (client: Brazil Foods)", cv, labels, "masculine")
     assert line == "Remote Co (cliente: Brazil Foods)"
+
+
+def test_rule_separates_companies_but_not_clients_of_one_company():
+    assert company("Acme (client: Beta)") == company("Acme (client: Gamma)")
+    assert company("Acme") != company("Other (client: Beta)")
+    sections = [Section("s", [Block(title="first"), Block(title="second", rule=True)])]
+    tex = render_tex(Document("n", "h", [], sections))
+    between = tex.split("textbf{first}")[1].split("textbf{second}")[0]
+    assert "hrule" in between

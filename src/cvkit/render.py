@@ -67,6 +67,7 @@ class Block:
     detail: str | None = None
     text: str | None = None
     bullets: list[str] = field(default_factory=list)
+    rule: bool = False
 
 
 @dataclass(frozen=True)
@@ -144,6 +145,11 @@ def employer_line(value: str, cv: Cv, labels: Labels, gender: str | None) -> str
     return re.sub(r"\((clients?):", marker, value)
 
 
+def company(employer: str) -> str:
+    """'Acme (client: Beta)' and 'Acme (client: Gamma)' are the same company."""
+    return employer.split(" (")[0]
+
+
 def skills_line(cv: Cv, labels: Labels, gender: str | None) -> str:
     """English skills print as written; only translations use the labels file."""
     if cv.language == "en":
@@ -202,8 +208,11 @@ def build_document(bundle: RoleBundle, language: str) -> Document:
                     _period(jobs[e.id].start, jobs[e.id].end, labels),
                 ),
                 bullets=bullets(e),
+                rule=i > 0
+                and company(jobs[e.id].employer)
+                != company(jobs[cv.experiences[i - 1].id].employer),
             )
-            for e in cv.experiences
+            for i, e in enumerate(cv.experiences)
         ],
         "projects": [
             Block(
