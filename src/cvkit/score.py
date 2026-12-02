@@ -163,6 +163,9 @@ def items_to_judge(bundle: RoleBundle, language: str) -> dict[str, tuple[str, bo
     add("summary", cv.summary, False, background)
     if cv.courses_summary:
         add("courses-summary", cv.courses_summary, False, background)
+    every = {f.id: f.model_dump() for f in profile.all_facts()}
+    for note in cv.notes:
+        add(note.id, " . ".join(note.lines), False, [every[i] for i in note.facts])
     for entry in [*cv.experiences, *cv.projects]:
         owner = owners[entry.id]
         facts = {f.id: f.model_dump() for f in owner.facts}
@@ -177,7 +180,7 @@ def items_to_judge(bundle: RoleBundle, language: str) -> dict[str, tuple[str, bo
             add(f"title:{item.id}", item.title, False, records[item.id])
     if language != "en":
         labels = load_labels(language)
-        if cv.skills:
+        if cv.skills or cv.skill_groups:
             add("skills", skills_line(cv, labels, person.grammatical_gender), False, None)
         if cv.languages:
             spoken = [s.model_dump() for s in profile.languages]
@@ -365,6 +368,9 @@ def evaluate(
     ]
 
     warnings = []
+    margins = bundle.role.margins
+    if margins and min(margins.side, margins.vertical) < 1.27:
+        warnings.append("role.yaml sets margins below 0.5 in (your choice; not scored)")
     advanced = any(DEGREE.search(e.degree) for e in bundle.profile.education)
     if pdf.pages > 1 and experience_years(bundle.profile) < 10 and not advanced:
         warnings.append(

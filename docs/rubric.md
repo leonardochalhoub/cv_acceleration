@@ -42,6 +42,10 @@ Per-bullet criteria give points in proportion to the bullets that pass.
   which does not prove how a specific ATS behaves.
 - W asks for day-month-year dates; M2 asks for month and year. This project follows M2.
 
+## Margins you choose
+`role.yaml` may set `margins: {side, vertical}` in cm. Values under 1.27 are allowed as your
+own decision; the report warns about them.
+
 ## What the checks cannot catch
 - A tool that is in neither the profile, `keywords` nor `gaps` and is not detected in the
   posting, and numbers written as words, rely on the agent review and on you.

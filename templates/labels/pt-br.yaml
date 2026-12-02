@@ -2,6 +2,7 @@ marks_gender: true
 magnitudes: {mil: 1000, milhão: 1000000, milhões: 1000000, mi: 1000000, bilhão: 1000000000, bilhões: 1000000000, bi: 1000000000}
 percent_words: [por cento]
 headings:
+  tech: Tecnologias
   summary: Resumo
   skills: Competências
   experiences: Experiência Profissional
@@ -18,6 +19,14 @@ levels:
   Fluent: Fluente
   Intermediate: {masculine: Intermediário, feminine: Intermediária}
 terms:
+  "Medallion Architecture": "Arquitetura Medalhão"
+  "Incremental Loading": "Carga Incremental"
+  "Deterministic Deduplication": "Deduplicação Determinística"
+  "Dimensional Modeling (star/snowflake)": "Modelagem Dimensional (star/snowflake)"
+  "Functional Programming": "Programação Funcional"
+  "Git Branching Strategies": "Estratégias de Branching Git"
+  "Multi-Agent Orchestration (Supervisor + specialized workers)": "Orquestração Multiagente (Supervisor + workers especializados)"
+  "AI-Assisted Development (Claude Code, Cursor)": "Desenvolvimento Assistido por IA (Claude Code, Cursor)"
   Remote: Remoto
   Brazil: Brasil
   Paraguay: Paraguai

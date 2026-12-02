@@ -2,6 +2,7 @@ marks_gender: true
 magnitudes: {mil: 1000, milhão: 1000000, milhões: 1000000, mi: 1000000, bilhão: 1000000000, bilhões: 1000000000, bi: 1000000000}
 percent_words: [por cento]
 headings:
+  tech: Tecnologias
   summary: Resumo
   skills: Competências
   experiences: Experiência Profissional

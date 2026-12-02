@@ -278,11 +278,31 @@ def check_facts(bundle: RoleBundle, language: str) -> list[str]:
         ids = {item.id for item in known}
         problems += [f"{section}: unknown id '{p.id}'" for p in picks if p.id not in ids]
     technologies = {t.casefold() for t in profile.all_technologies()}
+    listed = [*cv.skills, *(s for g in cv.skill_groups for s in g.skills)]
     problems += [
-        f"skills: '{s}' is not in the profile"
-        for s in cv.skills
-        if s.casefold() not in technologies
+        f"skills: '{s}' is not in the profile" for s in listed if s.casefold() not in technologies
     ]
+    owners = {e.id: e for e in [*profile.experiences, *profile.projects]}
+    for entry in [*cv.experiences, *cv.projects]:
+        if entry.id in owners:
+            own = {t.casefold() for f in owners[entry.id].facts for t in f.technologies}
+            problems += [
+                f"{entry.id}: tech '{t}' is not in its facts"
+                for t in entry.tech
+                if t.casefold() not in own
+            ]
+    every = {f.id: f for f in profile.all_facts()}
+    for note in cv.notes:
+        unknown = [i for i in note.facts if i not in every]
+        if unknown:
+            problems.append(f"{note.id}: unknown facts {unknown}")
+            continue
+        joined = " . ".join(note.lines)
+        texts.append((note.id, joined))
+        support = _fact_text([every[i] for i in note.facts])
+        found = _unsupported_numbers(joined, support, digit_names) if english else []
+        found += _unsupported_terms(joined, support, vocabulary)
+        problems += [f"{note.id}: unsupported {p}" for p in found]
 
     originals = {
         item.id: " . ".join(_strings(item.model_dump(exclude={"id", "facts"})))
@@ -380,6 +400,12 @@ def check_parity(bundle: RoleBundle, language: str) -> list[str]:
     for section in ("education", "certifications", "courses", "languages"):
         if [p.id for p in getattr(cv, section)] != [p.id for p in getattr(english, section)]:
             problems.append(f"{section}: selection differs from en.yaml")
+    if [len(g.skills) for g in cv.skill_groups] != [len(g.skills) for g in english.skill_groups]:
+        problems.append("skill_groups: must group the same skills as en.yaml")
+    if [(n.id, n.facts) for n in cv.notes] != [(n.id, n.facts) for n in english.notes]:
+        problems.append("notes: ids or fact references differ from en.yaml")
+    if [len(e.tech) for e in cv.experiences] != [len(e.tech) for e in english.experiences]:
+        problems.append("tech: must list the same items as en.yaml")
     if Counter(cv.skills) != Counter(english.skills):
         problems.append("skills: must list the same terms as en.yaml")
     if bool(cv.courses_summary) != bool(english.courses_summary):
@@ -390,6 +416,8 @@ def check_parity(bundle: RoleBundle, language: str) -> list[str]:
         for e in [*cv.experiences, *cv.projects]
         for b in e.bullets
     ]
+    notes = {n.id: " . ".join(n.lines) for n in english.notes}
+    pairs += [(n.id, notes.get(n.id, ""), " . ".join(n.lines)) for n in cv.notes]
     pairs += [
         ("headline", english.headline, cv.headline),
         ("summary", english.summary, cv.summary),

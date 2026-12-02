@@ -15,6 +15,8 @@ from cvkit.models import (
     CvError,
     Entry,
     Labels,
+    Margins,
+    Note,
     Profile,
     RoleBundle,
     load_labels,
@@ -68,6 +70,8 @@ class Block:
     text: str | None = None
     bullets: list[str] = field(default_factory=list)
     rule: bool = False
+    right: str | None = None
+    footer: tuple[str, str] | None = None
 
 
 @dataclass(frozen=True)
@@ -82,6 +86,7 @@ class Document:
     headline: str
     contact: list[list[Part]]
     sections: list[Section]
+    margins: Margins | None = None
 
     def strings(self) -> list[str]:
         """Every visible string, in the order the template prints it."""
@@ -89,8 +94,11 @@ class Document:
         for section in self.sections:
             out.append(section.heading)
             for block in section.blocks:
-                out += [s for s in (block.title, block.detail, block.text) if s]
+                head = (block.title, block.detail, block.right, block.text)
+                out += [s for s in head if s]
                 out += block.bullets
+                if block.footer:
+                    out += [f"{block.footer[0]}:", block.footer[1]]
         return out
 
 
@@ -109,8 +117,8 @@ def _shown(url: str) -> str:
 
 
 def _month(value: str, labels: Labels) -> str:
-    year, month = value.split("-")
-    return f"{labels.months[int(month) - 1]} {year}"
+    year, _, month = value.partition("-")
+    return f"{labels.months[int(month) - 1]} {year}" if month else year
 
 
 def _period(start: str | None, end: str | None, labels: Labels) -> str | None:
@@ -151,10 +159,19 @@ def company(employer: str) -> str:
 
 
 def skills_line(cv: Cv, labels: Labels, gender: str | None) -> str:
-    """English skills print as written; only translations use the labels file."""
+    """Everything in the skills section as one string."""
+    if cv.skill_groups:
+        return "; ".join(
+            f"{g.name}: {_terms(g.skills, cv, labels, gender)}" for g in cv.skill_groups
+        )
+    return _terms(cv.skills, cv, labels, gender)
+
+
+def _terms(values: list[str], cv: Cv, labels: Labels, gender: str | None) -> str:
+    """English terms print as written; only translations use the labels file."""
     if cv.language == "en":
-        return ", ".join(cv.skills)
-    return ", ".join(pick_label(labels.terms.get(s, s), gender, cv.language) for s in cv.skills)
+        return ", ".join(values)
+    return ", ".join(pick_label(labels.terms.get(s, s), gender, cv.language) for s in values)
 
 
 def languages_line(profile: Profile, cv: Cv, labels: Labels) -> str:
@@ -193,27 +210,64 @@ def build_document(bundle: RoleBundle, language: str) -> Document:
     certifications = {c.id: c for c in profile.certifications}
     courses = {c.id: c for c in profile.courses}
 
+    gender = person.grammatical_gender
+    tech_label = labels.headings.get("tech", "Tech")
+
+    def experience_blocks() -> list[Block]:
+        """Jobs with a client sit under one employer header; others stay on one line."""
+        found: list[Block] = []
+        chosen = [(e, jobs[e.id]) for e in cv.experiences]
+        for i, (entry, job) in enumerate(chosen):
+            new = i == 0 or company(job.employer) != company(chosen[i - 1][1].employer)
+            name = employer_line(job.employer, cv, labels, gender)
+            place = localized(job.location, cv, labels, gender)
+            period = _period(job.start, job.end, labels)
+            tech = (tech_label, _terms(entry.tech, cv, labels, gender)) if entry.tech else None
+            if job.client:
+                if new:
+                    group = []
+                    for _, other in chosen[i:]:
+                        if company(other.employer) != company(job.employer):
+                            break
+                        group.append(other)
+                    ends = [o.end for o in group]
+                    latest = None if None in ends else max(e for e in ends if e)
+                    span = _period(min(o.start for o in group), latest, labels)
+                    found.append(
+                        Block(
+                            title=name,
+                            detail=f"| {place}" if place else None,
+                            right=span,
+                            rule=i > 0,
+                        )
+                    )
+                title, detail, rule = entry.title or job.title, f"| {job.client}", False
+                alone = (
+                    len([o for _, o in chosen if company(o.employer) == company(job.employer)]) == 1
+                )
+                period = None if alone else period
+            else:
+                title, rule = entry.title or job.title, i > 0 and new
+                detail = "| " + _joined(name, place)
+            found.append(
+                Block(
+                    title=title,
+                    detail=detail,
+                    right=period,
+                    rule=rule,
+                    bullets=bullets(entry),
+                    footer=tech,
+                )
+            )
+        return found
+
     blocks = {
         "summary": [Block(text=cv.summary)],
-        "skills": [Block(text=skills_line(cv, labels, person.grammatical_gender))]
-        if cv.skills
-        else [],
-        "experiences": [
-            Block(
-                title=e.title or jobs[e.id].title,
-                detail="| "
-                + _joined(
-                    employer_line(jobs[e.id].employer, cv, labels, person.grammatical_gender),
-                    localized(jobs[e.id].location, cv, labels, person.grammatical_gender),
-                    _period(jobs[e.id].start, jobs[e.id].end, labels),
-                ),
-                bullets=bullets(e),
-                rule=i > 0
-                and company(jobs[e.id].employer)
-                != company(jobs[cv.experiences[i - 1].id].employer),
-            )
-            for i, e in enumerate(cv.experiences)
-        ],
+        "skills": [
+            Block(footer=(g.name, _terms(g.skills, cv, labels, gender))) for g in cv.skill_groups
+        ]
+        or ([Block(text=skills_line(cv, labels, gender))] if cv.skills else []),
+        "experiences": experience_blocks(),
         "projects": [
             Block(
                 title=e.title or projects[e.id].name,
@@ -250,8 +304,22 @@ def build_document(bundle: RoleBundle, language: str) -> Document:
     missing = [key for key in blocks if key not in labels.headings]
     if missing:
         raise CvError(f"templates/labels/{language}.yaml: headings missing: {missing}")
-    sections = [Section(labels.headings[key], value) for key, value in blocks.items() if value]
-    return Document(person.name, cv.headline, contact, sections)
+
+    def note_section(note: Note) -> Section:
+        """A line such as "Databricks: ..." prints its label in bold."""
+        found = []
+        for line in note.lines:
+            label = re.match(r"([^:.()]{2,32}): (.+)", line)
+            found.append(Block(footer=(label[1], label[2])) if label else Block(text=line))
+        return Section(note.heading, found)
+
+    sections = []
+    for key, value in blocks.items():
+        if value:
+            sections.append(Section(labels.headings[key], value))
+        sections += [note_section(n) for n in cv.notes if n.after == key]
+    sections += [note_section(n) for n in cv.notes if n.after is None]
+    return Document(person.name, cv.headline, contact, sections, bundle.role.margins)
 
 
 def render_tex(document: Document) -> str:

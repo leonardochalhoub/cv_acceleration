@@ -2,7 +2,11 @@
 \usepackage{fontspec}
 \setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,
   ItalicFont=lmroman10-italic.otf, Ligatures=NoCommon]
+((* if doc.margins *))
+\usepackage[hmargin=((( doc.margins.side )))cm,vmargin=((( doc.margins.vertical )))cm]{geometry}
+((* else *))
 \usepackage[margin=1.3cm]{geometry}
+((* endif *))
 \usepackage[hidelinks]{hyperref}
 \usepackage{enumitem}
 \pagestyle{empty}
@@ -11,7 +15,14 @@
 \raggedright
 \setlength{\parskip}{2pt}
 \setlist[itemize]{leftmargin=*,topsep=0pt,itemsep=0pt,parsep=1pt}
+((* if doc.margins *))
+\setlength{\parskip}{1pt}
+\setlist[itemize]{leftmargin=*,topsep=0pt,partopsep=0pt,itemsep=0pt,parsep=0pt}
+((* endif *))
 \begin{document}
+((* if doc.margins *))
+\rightskip=0pt \parfillskip=0pt plus 1fil \sloppy
+((* endif *))
 \begin{center}
 {\Huge\bfseries \MakeUppercase{((( doc.name )))}}\\[3pt]
 {\large ((( doc.headline )))}\\[4pt]
@@ -21,13 +32,17 @@
 ((* endfor *))
 \end{center}
 ((* for section in doc.sections *))
+((* if doc.margins *))
+\vspace{2pt}{\bfseries\MakeUppercase{((( section.heading )))}}\par\vspace{1pt}\hrule\vspace{2pt}
+((* else *))
 \vspace{4pt}{\bfseries ((( section.heading )))}\par\vspace{1pt}\hrule\vspace{3pt}
+((* endif *))
 ((* for block in section.blocks *))
 ((* if block.rule *))
 \vspace{3pt}\hrule\vspace{5pt}
 ((* endif *))
 ((* if block.title *))
-\textbf{((( block.title )))}((* if block.detail *)) ((( block.detail )))((* endif *))\par
+\textbf{((( block.title )))}((* if block.detail *)) ((( block.detail )))((* endif *))((* if block.right *))\quad\textit{((( block.right )))}((* endif *))\par
 ((* endif *))
 ((* if block.text *))
 ((( block.text )))\par
@@ -38,6 +53,9 @@
 \item{} ((( bullet )))
 ((* endfor *))
 \end{itemize}
+((* endif *))
+((* if block.footer *))
+\textbf{((( block.footer[0] ))):} ((( block.footer[1] )))\par
 ((* endif *))
 ((* endfor *))
 ((* endfor *))

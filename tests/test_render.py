@@ -1,9 +1,10 @@
-from cvkit.models import Cv, load_labels
+from cvkit.models import Cv, Margins, load_labels
 from cvkit.render import (
     Block,
     Document,
     Part,
     Section,
+    _month,
     company,
     employer_line,
     latex_escape,
@@ -49,3 +50,12 @@ def test_rule_separates_companies_but_not_clients_of_one_company():
     tex = render_tex(Document("n", "h", [], sections))
     between = tex.split("textbf{first}")[1].split("textbf{second}")[0]
     assert "hrule" in between
+
+
+def test_year_only_dates_and_chosen_margins_render():
+    labels = load_labels("en")
+    assert _month("2014", labels) == "2014"
+    margins = Margins(side=1.2, vertical=0.6)
+    tex = render_tex(Document("n", "h", [], [], margins))
+    assert "hmargin=1.2cm,vmargin=0.6cm" in tex
+    assert "margin=1.3cm" in render_tex(Document("n", "h", [], []))

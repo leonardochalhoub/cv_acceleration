@@ -26,6 +26,7 @@ Line = Annotated[
 ]
 Id = Annotated[str, StringConstraints(pattern=SLUG)]
 Month = Annotated[str, StringConstraints(pattern=r"^\d{4}-(0[1-9]|1[0-2])$")]
+YearOrMonth = Annotated[str, StringConstraints(pattern=r"^\d{4}(-(0[1-9]|1[0-2]))?$")]
 Email = Annotated[str, StringConstraints(pattern=r"^[^@\s]+@[^@\s]+\.[^@\s]+$")]
 Url = Annotated[str, StringConstraints(pattern=r"^https://[A-Za-z0-9._~:/?#@!&=+,;%-]+$")]
 Language = Annotated[str, StringConstraints(pattern=LANG)]
@@ -78,6 +79,7 @@ class WithFacts(Record):
 
 class Experience(WithFacts):
     employer: Line
+    client: Line | None = Field(default=None, exclude_if=lambda v: v is None)
     title: Line
     location: Line | None = None
     start: Month
@@ -92,8 +94,8 @@ class Project(WithFacts):
 class Education(Record):
     institution: Line
     degree: Line
-    start: Month | None = None
-    end: Month | None = None
+    start: YearOrMonth | None = None
+    end: YearOrMonth | None = None
 
 
 class Course(Record):
@@ -177,8 +179,16 @@ class Keyword(Strict):
     translations: dict[Language, Line] = {}
 
 
+class Margins(Strict):
+    """Page margins in cm. Below 1.27 (0.5 in) is the user's own choice and is warned about."""
+
+    side: float = Field(ge=0.5, le=3)
+    vertical: float = Field(ge=0.5, le=3)
+
+
 class Role(Strict):
     label: Line
+    margins: Margins | None = Field(default=None, exclude_if=lambda v: v is None)
     keywords: list[Keyword] = Field(min_length=8)
     gaps: list[Keyword] = []
 
@@ -201,10 +211,26 @@ class Selected(Strict):
 
 class Entry(Selected):
     bullets: list[Bullet] = Field(min_length=1)
+    tech: list[Line] = []
 
 
 class Pick(Selected):
     pass
+
+
+class SkillGroup(Strict):
+    name: Line
+    skills: list[Line] = Field(min_length=1)
+
+
+class Note(Strict):
+    """A short titled paragraph (earlier career, publications) backed by profile facts."""
+
+    id: Id
+    heading: Line
+    after: Literal["experiences", "education"] | None = None
+    lines: list[Line] = Field(min_length=1)
+    facts: list[Id] = Field(min_length=1)
 
 
 class Cv(Strict):
@@ -212,6 +238,8 @@ class Cv(Strict):
     headline: Line
     summary: Line
     skills: list[Line] = []
+    skill_groups: list[SkillGroup] = []
+    notes: list[Note] = []
     experiences: list[Entry] = Field(min_length=1)
     projects: list[Entry] = []
     education: list[Pick] = []
@@ -227,7 +255,9 @@ class Cv(Strict):
         _unique((item.id for item in [*entries, *picks]), "selected id")
         bullet_ids = [b.id for e in entries for b in e.bullets]
         reserved = ["headline", "summary", "courses-summary", "skills", "languages"]
-        _unique([*bullet_ids, *reserved], "bullet id")
+        _unique([*bullet_ids, *(n.id for n in self.notes), *reserved], "bullet id")
+        if self.skills and self.skill_groups:
+            raise ValueError("use either skills or skill_groups")
         fixed = [p.id for p in [*self.certifications, *self.courses] if p.title]
         if fixed:
             raise ValueError(f"certification and course names cannot be overridden: {fixed}")
