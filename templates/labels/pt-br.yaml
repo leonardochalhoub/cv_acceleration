@@ -14,9 +14,15 @@ months: [jan, fev, mar, abr, mai, jun, jul, ago, set, out, nov, dez]
 present: Atual
 first_person: [eu, meu, minha, meus, minhas, nós, nosso, nossa, nossos, nossas]
 levels:
+  Native: {masculine: Nativo, feminine: Nativa}
   Fluent: Fluente
   Intermediate: {masculine: Intermediário, feminine: Intermediária}
 terms:
+  Remote: Remoto
+  Brazil: Brasil
+  Paraguay: Paraguai
+  client: cliente
+  clients: clientes
   Agentic AI: Engenharia Agêntica com IA
   Data modeling: Modelagem de dados
   Data quality: Qualidade de dados

@@ -17,6 +17,11 @@ levels:
   Fluent: Fluente
   Intermediate: {masculine: Intermediário, feminine: Intermediária}
 terms:
+  Remote: Remoto
+  Brazil: Brasil
+  Paraguay: Paraguai
+  client: cliente
+  clients: clientes
   Agentic AI: Engenharia Agêntica com IA
   Data modeling: Modelagem de dados
   Data quality: Qualidade de dados

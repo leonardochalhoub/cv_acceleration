@@ -122,6 +122,28 @@ def _joined(*parts: str | None) -> str:
     return " | ".join(p for p in parts if p)
 
 
+def localized(value: str | None, cv: Cv, labels: Labels, gender: str | None) -> str | None:
+    """Translate the words of a profile line (a location, "(client: ...)") listed in the
+    labels' terms; names that are not listed print as written."""
+    if value is None or cv.language == "en":
+        return value
+
+    def word(match: re.Match[str]) -> str:
+        found = labels.terms.get(match[0])
+        return pick_label(found, gender, cv.language) if found else match[0]
+
+    return re.sub(r"[^\s,/|():]+", word, value)
+
+
+def employer_line(value: str, cv: Cv, labels: Labels, gender: str | None) -> str:
+    """Only the "(client:" marker is translated; employer and client names never are."""
+
+    def marker(match: re.Match[str]) -> str:
+        return f"({localized(match[1], cv, labels, gender)}:"
+
+    return re.sub(r"\((clients?):", marker, value)
+
+
 def skills_line(cv: Cv, labels: Labels, gender: str | None) -> str:
     """English skills print as written; only translations use the labels file."""
     if cv.language == "en":
@@ -150,7 +172,8 @@ def build_document(bundle: RoleBundle, language: str) -> Document:
     profile, cv, labels = bundle.profile, bundle.cvs[language], load_labels(language)
     person = profile.person
     plain_email = re.fullmatch(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+", person.email)
-    reach = [Part(v) for v in (person.location, person.phone) if v]
+    place = localized(person.location, cv, labels, person.grammatical_gender)
+    reach = [Part(v) for v in (place, person.phone) if v]
     reach.append(Part(person.email, f"mailto:{person.email}" if plain_email else None))
     online = [Part(link.label or _shown(link.url), link.url) for link in person.links]
     contact = [line for line in (reach, online) if line]
@@ -174,8 +197,8 @@ def build_document(bundle: RoleBundle, language: str) -> Document:
                 title=e.title or jobs[e.id].title,
                 detail="| "
                 + _joined(
-                    jobs[e.id].employer,
-                    jobs[e.id].location,
+                    employer_line(jobs[e.id].employer, cv, labels, person.grammatical_gender),
+                    localized(jobs[e.id].location, cv, labels, person.grammatical_gender),
                     _period(jobs[e.id].start, jobs[e.id].end, labels),
                 ),
                 bullets=bullets(e),
