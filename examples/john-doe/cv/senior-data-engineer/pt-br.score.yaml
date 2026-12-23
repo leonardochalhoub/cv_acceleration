@@ -132,8 +132,8 @@ judgments:
 - item: skills
   text: 'Linguagens: Python, SQL; Plataformas: Spark, Delta Lake, Databricks, Airflow, Apache Kafka; Práticas:
     Modelagem de dados, Qualidade de dados, CI/CD, pytest, Monitoramento, Revisão de código, Mentoria,
-    Cost optimization'
-  fingerprint: d74f045b66605c2db44800193f5536102f4454b050ec856407823ae081b05925
+    Otimização de custos'
+  fingerprint: d3cfc0b7dcb971f3f91914d13580d76e681654a5b05cec2455edb828417db34f
   supported: true
 - item: languages
   text: 'Inglês: Fluente; Português: Intermediário'

@@ -275,8 +275,8 @@ judgments:
   text: 'IA Aplicada: IA Agêntica, RAG, LLM evaluation, Guardrails, Human-in-the-loop, Machine learning;
     Engenharia: Python, SQL, R, CI/CD, GitHub Actions, pytest; Plataformas de Dados: Databricks, Spark,
     Delta Lake, Airflow, Apache Kafka, Power BI, MySQL; Trabalho com Clientes: Prototipagem, Gestão de
-    partes interessadas, Documentation, Mentoria'
-  fingerprint: a3b75e065a6270443937251f6dffcae625daa2981ffb1e50da57b48b4ef33536
+    partes interessadas, Documentação, Mentoria'
+  fingerprint: 7cd53e5571341b94265ccc3ce113f8c88b11ac276b49903e85b58417459ac936
   supported: true
 - item: languages
   text: 'Inglês: Fluente; Português: Intermediário'
