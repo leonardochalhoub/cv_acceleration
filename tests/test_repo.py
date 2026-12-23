@@ -5,6 +5,9 @@ import pytest
 import yaml
 from conftest import REPO
 
+from cvkit.models import load_bundle, load_labels
+from cvkit.render import skills_line
+
 SKILLS = ["cv-interview", "cv-tailor", "cv-score", "cv-translate", "cv-release"]
 TEMPLATE_PARTS = {
     "src",
@@ -52,6 +55,16 @@ def test_agents_run_on_sonnet(agent):
 )
 def test_required_files_exist(path):
     assert (REPO / path).is_file()
+
+
+@pytest.mark.parametrize(
+    "role, term",
+    [("forward-deployed-engineer", "Documentation"), ("senior-data-engineer", "Cost optimization")],
+)
+def test_example_translation_prints_the_skill_in_portuguese(role, term):
+    bundle = load_bundle(REPO / "examples" / "john-doe", role)
+    gender = bundle.profile.person.grammatical_gender
+    assert term not in skills_line(bundle.cvs["pt-br"], load_labels("pt-br"), gender)
 
 
 def test_no_binaries_are_published():
