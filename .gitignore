@@ -11,3 +11,36 @@ __pycache__/
 .DS_Store
 *.egg-info/
 .ruff_cache/
+/cvg/tasks/_metrics.jsonl
+*.pyc
+.venv/
+mlruns/
+
+# Credenciais e chaves: nunca entram no git. Sem exceção para .env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.jks
+*.keystore
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+credentials.json
+credentials.*.json
+*-credentials.json
+service-account*.json
+client_secret*.json
+token.json
+tokens.json
+*.token
+.netrc
+.npmrc
+.pypirc
+
+# Esqueleto do plugin e sessões locais, fora de qualquer entrega
+.claude/agents/README.md
+.claude/sdd/

@@ -2,6 +2,10 @@
 
 Guidance for Claude Code in this repository. The README is for users; this file is for whoever changes the code or helps a user run the workflow.
 
+## Factory
+
+This checkout is the Factory `cv-acceleration`, in the public repository `cv_acceleration`. Its tools and policy come from the central Factory `$HOME/fabrica`, not from this repository's origin. Before any task, read `factory/GUIDELINES.md`: bootstrap, normal flow (`/factory`), `dev-env` for Python engineering (the `cvkit` env below is the product's setup), JUIZ off, and privacy. Scope rules: `.claude/rules/limites.md`.
+
 ## What this is
 
 A template people copy into a **private** repository. Skills and agents in `.claude/` interview the user, tailor a CV per role, score it, translate it and release dated PDFs (at most 2 pages). GitHub Actions builds and publishes without any LLM key. The Python package `cvkit` (`src/cvkit/`) does every check and computation; agents only write text and give yes/no judgments.
