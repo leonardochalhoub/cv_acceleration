@@ -2,7 +2,7 @@
 id: T-20261229-cv-factory
 title: "Bootstrap the cv_acceleration Factory"
 titulo: "Integrar o cv_acceleration à Factory principal"
-status: ready
+status: done
 format_version: 3
 profile: standard
 effort: L
@@ -59,6 +59,13 @@ tests:
 signed_off_by: supervisor:Vera
 signed_off_at: 2026-12-29T16:05:05Z
 signed_off_sig: hmac-sha256-v3:0a854da3:90341211b71f893f299decefd0df85eb7ec50cac30a0fec0193c0caef3cb8ab1
+accepted: true
+accepted_by: supervisor:Vera
+accepted_at: 2026-12-29T16:08:22Z
+accepted_tier: 1
+accepted_attempt_id: e19c549b-4290-413e-aec5-37f4683de8ab
+accepted_authorization_ref: hmac-sha256-v3:0a854da3:90341211b71f893f299decefd0df85eb7ec50cac30a0fec0193c0caef3cb8ab1
+acceptance_record_digest: sha256:3ef4f160b1f96a72cb6b8f95f90aa3071b6cfb3efa41f5728129f13a975a10b8
 ---
 
 # Integrar o cv_acceleration à Factory principal
